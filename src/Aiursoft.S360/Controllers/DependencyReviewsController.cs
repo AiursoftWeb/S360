@@ -11,13 +11,14 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.S360.Controllers;
 
 [Authorize(Policy = AppPermissionNames.CanReadSupplyChain)]
 [LimitPerMin]
 public class DependencyReviewsController(TemplateDbContext db, UserManager<User> users, TrustService trust,
-    IConfiguration configuration) : Controller
+    IConfiguration configuration, IStringLocalizer<DependencyReviewsController> localizer) : Controller
 {
     [RenderInNavBar(NavGroupName = "Supply chain", NavGroupOrder = 10,
         CascadedLinksGroupName = "Requests", CascadedLinksIcon = "inbox", CascadedLinksOrder = 3,
@@ -25,7 +26,7 @@ public class DependencyReviewsController(TemplateDbContext db, UserManager<User>
     public async Task<IActionResult> Index(string filter = "pending", int page = 1)
         => await VulnerabilityAuditSnapshot.ReadAsync(db, () => IndexSnapshotAsync(filter, page));
 
-    private async Task<IActionResult> IndexSnapshotAsync(string filter, int page)
+    private async Task<IActionResult> IndexSnapshotAsync(string filter, int page, int? applicationId = null)
     {
         if (filter is not ("pending" or "expiring" or "expired" or "all") || page is < 1 or > 10000)
             return BadRequest();
@@ -47,12 +48,15 @@ public class DependencyReviewsController(TemplateDbContext db, UserManager<User>
             _ => applications.Where(a => a.Status == ApplicationStatus.ReadyForReview ||
                 a.Status == ApplicationStatus.Approved || a.Status == ApplicationStatus.Revoked)
         };
+        if (applicationId.HasValue)
+            filtered = filtered.Where(a => a.Id == applicationId.Value);
         var total = await filtered.CountAsync();
         page = Math.Min(page, Math.Max(1, (total + 49) / 50));
         var model = new ReviewApplicationsViewModel
         {
             Filter = filter,
             Page = page,
+            ReviewerUserId = users.GetUserId(User),
             PendingCount = await pending.CountAsync(),
             ExpiringCount = await expiring.CountAsync(),
             ExpiredCount = await expired.CountAsync(),
@@ -122,16 +126,49 @@ public class DependencyReviewsController(TemplateDbContext db, UserManager<User>
 
     [Authorize(Policy = AppPermissionNames.CanReviewDependencyRequests)]
     [HttpPost, ValidateAntiForgeryToken]
-    public async Task<IActionResult> Approve(int id, string reportHash,
-        DateTime expiresAtUtc, string reason)
-        => await VulnerabilityAuditSnapshot.ExecuteAsync(db, () => ApproveSnapshotAsync(id, reportHash, expiresAtUtc, reason));
+    public async Task<IActionResult> Approve(int id, string reportHash, DateTime? expiresAtUtc, string? reason)
+    {
+        var expiry = expiresAtUtc.HasValue ? UtcExpiry.Normalize(expiresAtUtc.Value) : (DateTime?)null;
+        var now = DateTime.UtcNow;
+        string? expiryError = null;
+        if (expiry == null || expiry <= now)
+            expiryError = localizer["Enter a valid UTC date and time in the future."];
+        else if (expiry > now.AddYears(2))
+            expiryError = localizer["The UTC expiration date can be at most two years from now."];
+
+        string? reasonError = null;
+        if (string.IsNullOrWhiteSpace(reason))
+            reasonError = localizer["Enter a reason for approving these packages."];
+        else if (reason.Length > 2000)
+            reasonError = localizer["The approval reason must be 2000 characters or fewer."];
+
+        IActionResult result = BadRequest();
+        if (ModelState.IsValid && expiryError == null && reasonError == null && expiry.HasValue && reason != null)
+            result = await VulnerabilityAuditSnapshot.ExecuteAsync(db,
+                () => ApproveSnapshotAsync(id, reportHash, expiry.Value, reason));
+
+        if (result is not (BadRequestResult or BadRequestObjectResult))
+            return result;
+
+        var view = (ViewResult)await VulnerabilityAuditSnapshot.ReadAsync(db, () => IndexSnapshotAsync("all", 1, id));
+        var model = (ReviewApplicationsViewModel)view.Model!;
+        model.ApprovalError = (result as BadRequestObjectResult)?.Value as string;
+        model.SubmittedExpiry = ModelState.TryGetValue(nameof(expiresAtUtc), out var expiryState)
+            ? expiryState.AttemptedValue : null;
+        model.SubmittedReason = reason;
+        model.SubmittedReportHash = reportHash ?? string.Empty;
+        model.ApprovalExpiryError = expiryError;
+        model.ApprovalReasonError = reasonError;
+        if (model.ApprovalError == null && (model.Applications.Count == 0 || expiryError == null && reasonError == null))
+            model.ApprovalError = localizer["The review report is unavailable or has changed."];
+        view.ViewName = nameof(Index);
+        view.StatusCode = StatusCodes.Status400BadRequest;
+        return view;
+    }
 
     private async Task<IActionResult> ApproveSnapshotAsync(int id, string reportHash,
         DateTime expiresAtUtc, string reason)
     {
-        expiresAtUtc = UtcExpiry.Normalize(expiresAtUtc);
-        if (string.IsNullOrWhiteSpace(reason) || reason.Length > 2000 ||
-            expiresAtUtc <= DateTime.UtcNow || expiresAtUtc > DateTime.UtcNow.AddYears(2)) return BadRequest();
         var application = await db.DependencyApplications.Include(a => a.Packages)
             .ThenInclude(p => p.PackageVersion).FirstOrDefaultAsync(a => a.Id == id);
         if (application == null) return NotFound();
@@ -150,7 +187,8 @@ public class DependencyReviewsController(TemplateDbContext db, UserManager<User>
         }
         var userId = users.GetUserId(User);
         if (userId == null) return Unauthorized();
-        if (userId == application.RequestedByUserId) return BadRequest("Applicants cannot approve their own requests.");
+        if (userId == application.RequestedByUserId)
+            return BadRequest(localizer["Applicants cannot approve their own requests."].Value);
 
         var now = DateTime.UtcNow;
         var audit = await db.VulnerabilitySyncStates.AsNoTracking()

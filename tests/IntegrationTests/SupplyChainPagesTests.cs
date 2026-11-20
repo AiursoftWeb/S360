@@ -3198,13 +3198,38 @@ public class SupplyChainPagesTests : TestBase
         }
 
         await LoginAsAdmin();
-        using var response = await PostForm("/DependencyReviews/Approve", new Dictionary<string, string>
+        async Task<HttpResponseMessage> Approve(string expiry, string reason) =>
+            await PostForm("/DependencyReviews/Approve", new Dictionary<string, string>
+            {
+                ["id"] = applicationId.ToString(),
+                ["reportHash"] = reportHash,
+                ["expiresAtUtc"] = expiry,
+                ["reason"] = reason
+            }, tokenUrl: "/DependencyReviews/Index?filter=all");
+
+        const string validReason = "Attempt to approve conflicting verified archives";
+        var tooLate = DateTime.UtcNow.AddYears(3).ToString("yyyy-MM-dd'T'HH:mm",
+            System.Globalization.CultureInfo.InvariantCulture);
+        using (var invalidExpiry = await Approve(tooLate, validReason))
         {
-            ["id"] = applicationId.ToString(),
-            ["reportHash"] = reportHash,
-            ["expiresAtUtc"] = DateTime.UtcNow.AddDays(1).ToString("O"),
-            ["reason"] = "Attempt to approve conflicting verified archives"
-        }, tokenUrl: "/DependencyReviews/Index?filter=all");
+            Assert.AreEqual(HttpStatusCode.BadRequest, invalidExpiry.StatusCode);
+            var page = await invalidExpiry.Content.ReadAsStringAsync();
+            StringAssert.Contains(page, "The UTC expiration date can be at most two years from now.");
+            StringAssert.Contains(page, $"value=\"{tooLate}\"");
+            StringAssert.Contains(page, $"value=\"{validReason}\"");
+            StringAssert.Contains(page, $"id=\"s360-expiry-error-{applicationId}\"");
+        }
+
+        using (var invalidFields = await Approve("invalid-date", "   "))
+        {
+            Assert.AreEqual(HttpStatusCode.BadRequest, invalidFields.StatusCode);
+            var page = await invalidFields.Content.ReadAsStringAsync();
+            StringAssert.Contains(page, "Enter a valid UTC date and time in the future.");
+            StringAssert.Contains(page, "Enter a reason for approving these packages.");
+            StringAssert.Contains(page, $"id=\"s360-reason-error-{applicationId}\"");
+        }
+
+        using var response = await Approve(DateTime.UtcNow.AddDays(1).ToString("O"), validReason);
         Assert.AreEqual(HttpStatusCode.Redirect, response.StatusCode);
         using var verifyScope = Server!.Services.CreateScope();
         var verifyDb = verifyScope.ServiceProvider.GetRequiredService<TemplateDbContext>();

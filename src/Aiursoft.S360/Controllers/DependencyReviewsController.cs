@@ -126,7 +126,7 @@ public class DependencyReviewsController(TemplateDbContext db, UserManager<User>
 
     [Authorize(Policy = AppPermissionNames.CanReviewDependencyRequests)]
     [HttpPost, ValidateAntiForgeryToken]
-    public async Task<IActionResult> Approve(int id, string reportHash, DateTime? expiresAtUtc, string? reason)
+    public async Task<IActionResult> Approve(int id, string? reportHash, DateTime? expiresAtUtc, string? reason)
     {
         var expiry = expiresAtUtc.HasValue ? UtcExpiry.Normalize(expiresAtUtc.Value) : (DateTime?)null;
         var now = DateTime.UtcNow;
@@ -166,7 +166,7 @@ public class DependencyReviewsController(TemplateDbContext db, UserManager<User>
         return view;
     }
 
-    private async Task<IActionResult> ApproveSnapshotAsync(int id, string reportHash,
+    private async Task<IActionResult> ApproveSnapshotAsync(int id, string? reportHash,
         DateTime expiresAtUtc, string reason)
     {
         var application = await db.DependencyApplications.Include(a => a.Packages)

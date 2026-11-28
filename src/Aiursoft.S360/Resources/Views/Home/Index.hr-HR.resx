@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name=".NET packages" xml:space="preserve">
+    <value>.NET paketi</value>
+  </data>
+  <data name="A blocked package stays blocked even when it appears only as a transitive dependency or matches a broader trust rule." xml:space="preserve">
+    <value>Blokirani paket ostaje blokiran čak i kada se pojavljuje samo kao transitivna ovisnost ili kada odgovara širem pravilu povjerenja.</value>
+  </data>
+  <data name="A practical workflow" xml:space="preserve">
+    <value>Praktičan radni postupak</value>
+  </data>
+  <data name="A searchable allowed catalog" xml:space="preserve">
+    <value>Pretraživa katalog odobrenih paketa</value>
+  </data>
+  <data name="An absolute blocklist" xml:space="preserve">
+    <value>Apsolutna lista zabrana</value>
+  </data>
+  <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
+    <value>Odobrite seriju potkrepljenu izvještajem uz zadržavanje pojedinačnih odluka o paketima i njihove povijesti pregleda.</value>
+  </data>
+  <data name="Approve package names and version ranges. S360 checks vulnerability data; package servers download and cache files." xml:space="preserve">
+    <value>Odobrite imena paketa i raspone verzija. S360 provjerava podatke o ranjivostima; poslužitelji paketa preuzimaju i keširaju datoteke.</value>
+  </data>
+  <data name="Approved package" xml:space="preserve">
+    <value>Odobreni paket</value>
+  </data>
+  <data name="Audit" xml:space="preserve">
+    <value>Auditorat</value>
+  </data>
+  <data name="Authorized mirrors" xml:space="preserve">
+    <value>Odobreni ogledala</value>
+  </data>
+  <data name="Blocklist first" xml:space="preserve">
+    <value>Prvo crna lista</value>
+  </data>
+  <data name="Build inputs prepared before the network is closed." xml:space="preserve">
+    <value>Ulazni podaci za izgradnju pripremljeni prije zatvaranja mreže.</value>
+  </data>
+  <data name="Built for clear decisions" xml:space="preserve">
+    <value>Izgrađeno za jasne odluke</value>
+  </data>
+  <data name="Built to grow safely" xml:space="preserve">
+    <value>Izgrađeno za siguran rast</value>
+  </data>
+  <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
+    <value>CI prijavljuje svoj popis ovisnosti. S360 ga koristi za identifikaciju projekata pogođenih ranjivošću.</value>
+  </data>
+  <data name="Check CVEs" xml:space="preserve">
+    <value>Provjeri CVE-ove</value>
+  </data>
+  <data name="Choose NuGet or npm, list the direct packages, and explain the intended use. No separate request command is needed." xml:space="preserve">
+    <value>Odaberite NuGet ili npm, navedite izravne pakete i objasnite namjeravanu upotrebu. Nije potreban zasebni naredbeni zahtjev.</value>
+  </data>
+  <data name="Current mirrors" xml:space="preserve">
+    <value>Trenutni ogledala</value>
+  </data>
+  <data name="Dependency review" xml:space="preserve">
+    <value>Pregled ovisnosti</value>
+  </data>
+  <data name="Direct request" xml:space="preserve">
+    <value>Direktni zahtjev</value>
+  </data>
+  <data name="Each package is checked against approval rules and known vulnerabilities." xml:space="preserve">
+    <value>Svaki paket se provjerava prema pravilima odobrenja i poznatim ranjivostima.</value>
+  </data>
+  <data name="Employees can discover current approvals and matching rules before starting another request." xml:space="preserve">
+    <value>Zaposlenici mogu otkriti trenutna odobrenja i pravila podudaranja prije nego što pokrenu novi zahtjev.</value>
+  </data>
+  <data name="Existing package access continues." xml:space="preserve">
+    <value>Postojeći pristup paketima ostaje nepromijenjen.</value>
+  </data>
+  <data name="Expiry, revocation, and newly published advisories remain visible after the original approval." xml:space="preserve">
+    <value>Istečnost, opoziv i novo objavljene obavijesti ostaju vidljive nakon prvotnog odobrenja.</value>
+  </data>
+  <data name="Explore available dependencies" xml:space="preserve">
+    <value>Pregledajte dostupne ovisnosti</value>
+  </data>
+  <data name="Find what is already allowed, request what is missing, and follow every decision back to its evidence." xml:space="preserve">
+    <value>Pronađite što je već dopušteno, zatražite ono što nedostaje i pratite svaku odluku do njezinih dokaza.</value>
+  </data>
+  <data name="From package request to policy evidence." xml:space="preserve">
+    <value>Od zahtjeva za paket do dokaza o politici.</value>
+  </data>
+  <data name="Go to dashboard" xml:space="preserve">
+    <value>Idi na nadzornu ploču</value>
+  </data>
+  <data name="Human review at the right scale" xml:space="preserve">
+    <value>Ljudska provjera u odgovarajućem obimu</value>
+  </data>
+  <data name="Illustration of a dependency review" xml:space="preserve">
+    <value>Ilustracija pregleda ovisnosti</value>
+  </data>
+  <data name="JavaScript packages" xml:space="preserve">
+    <value>JavaScript paketi</value>
+  </data>
+  <data name="Keep watch" xml:space="preserve">
+    <value>Ostani na oprezu</value>
+  </data>
+  <data name="Know every dependency." xml:space="preserve">
+    <value>Poznajte svaku ovisnost.</value>
+  </data>
+  <data name="Less guesswork for employees. More context for reviewers." xml:space="preserve">
+    <value>Manje nagađivanja za zaposlenike. Više konteksta za pregledače.</value>
+  </data>
+  <data name="Made for the dependencies your teams actually use." xml:space="preserve">
+    <value>Izrađeno za ovisnosti koje vaši timovi stvarno koriste.</value>
+  </data>
+  <data name="Make the next package decision an informed one." xml:space="preserve">
+    <value>Uzmite sljedeću odluku o paketima na temelju pouzdanih informacija.</value>
+  </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Potrebna provjera</value>
+  </data>
+  <data name="NuGet and npm" xml:space="preserve">
+    <value>NuGet i npm</value>
+  </data>
+  <data name="NuGet and npm have different version and installation rules. S360 keeps their package identities distinct while presenting one consistent approval experience." xml:space="preserve">
+    <value>NuGet i npm imaju različita pravila za verzije i instalaciju. S360 zadržava njihove identitete paketa razdvojenima, a istovremeno nudi dosljedno iskustvo odobrenja.</value>
+  </data>
+  <data name="Offline builds" xml:space="preserve">
+    <value>Izgradnje bez mreže</value>
+  </data>
+  <data name="One coherent workflow" xml:space="preserve">
+    <value>Jedna koherentna radna tijek</value>
+  </data>
+  <data name="One request, the whole graph" xml:space="preserve">
+    <value>Jedna zahtjev, cijeli graf</value>
+  </data>
+  <data name="Ongoing vulnerability visibility" xml:space="preserve">
+    <value>Neprekidna vidljivost ranjivosti</value>
+  </data>
+  <data name="Only approved package versions are served." xml:space="preserve">
+    <value>Poslužuju se samo odobrene verzije paketa.</value>
+  </data>
+  <data name="Open your workspace" xml:space="preserve">
+    <value>Otvorite svoj radni prostor</value>
+  </data>
+  <data name="Package rules and CVE alerts" xml:space="preserve">
+    <value>Pravila paketa i CVE upozorenja</value>
+  </data>
+  <data name="Project dependency records" xml:space="preserve">
+    <value>Zapisi o ovisnostima projekta</value>
+  </data>
+  <data name="Request" xml:space="preserve">
+    <value>Zahtjev</value>
+  </data>
+  <data name="Request in the browser" xml:space="preserve">
+    <value>Zahtjev u pregledniku</value>
+  </data>
+  <data name="Requests, policy, audit, and approval." xml:space="preserve">
+    <value>Zahtjevi, politika, revizija i odobrenje.</value>
+  </data>
+  <data name="Review" xml:space="preserve">
+    <value>Pregled</value>
+  </data>
+  <data name="Review and approve" xml:space="preserve">
+    <value>Pregled i odobrenje</value>
+  </data>
+  <data name="Review locked package versions and known vulnerabilities from CI dependency reports." xml:space="preserve">
+    <value>Pregledajte zaključane verzije paketa i poznane ranjivosti iz CI izvještaja o ovisnostima.</value>
+  </data>
+  <data name="Review package versions used by your applications and track known vulnerabilities." xml:space="preserve">
+    <value>Pregledajte verzije paketa koje koriste vaše aplikacije i pratite poznane ranjivosti.</value>
+  </data>
+  <data name="Review the requested package names and versions. CI reports dependency relationships for project alerts." xml:space="preserve">
+    <value>Pregledajte zatražene nazive i verzije paketa. CI izvještava o ovisnostima za upozorenja projekta.</value>
+  </data>
+  <data name="Review with guardrails" xml:space="preserve">
+    <value>Pregled uz smjernice</value>
+  </data>
+  <data name="Reviewers see what is already trusted and what is new. Blacklist and vulnerability checks cannot be hidden by a root approval." xml:space="preserve">
+    <value>Preglednici vide što je već pouzdano, a što je novo. Provjere crne liste i ranjivosti ne mogu se sakriti odobrenjem na razini roota.</value>
+  </data>
+  <data name="Rules and vulnerability checks" xml:space="preserve">
+    <value>Pravila i provjere ranjivosti</value>
+  </data>
+  <data name="S360 Web and review" xml:space="preserve">
+    <value>S360 Web i pregled</value>
+  </data>
+  <data name="S360 connects the people approving dependencies with the exact packages, versions, sources, and risks behind each decision." xml:space="preserve">
+    <value>S360 povezuje osobe koje odobravaju ovisnosti s točnim paketima, verzijama, izvorima i rizicima iza svake odluke.</value>
+  </data>
+  <data name="S360 is being prepared as the Web approval center. Runner enforcement, authorization-only package mirrors, and fully offline builds are later rollout stages—not guarantees of this deployment." xml:space="preserve">
+    <value>S360 se priprema kao središte web odobrenja. Primjena na runnerima, ogledala paketa s isključivo ovlaštenjem i potpuno offline izgradnje su kasnije faze uvođenja – ne garancije ovog razvoja.</value>
+  </data>
+  <data name="S360 records allowed NuGet and npm packages, checks known vulnerabilities, and alerts affected projects." xml:space="preserve">
+    <value>S360 bilježi dopuštene NuGet i npm pakete, provjerava poznane ranjivosti i upozorava pogođene projekte.</value>
+  </data>
+  <data name="See how it works" xml:space="preserve">
+    <value>Pogledajte kako radi</value>
+  </data>
+  <data name="See known advisories for used versions and for vulnerable versions still permitted by a wildcard rule." xml:space="preserve">
+    <value>Pogledajte poznata obavještenja za korištene verzije i za ranjive verzije koje su i dalje dopuštene pravilom sa zamjenskim znakom.</value>
+  </data>
+  <data name="Software supply chain, in focus" xml:space="preserve">
+    <value>Lanac opskrbe softvera, u fokusu</value>
+  </data>
+  <data name="Start with visibility and review. Tighten the boundary in stages." xml:space="preserve">
+    <value>Započnite s vidljivošću i pregledom. Postupno zategnite granice.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>Transitivna ovisnost</value>
+  </data>
+  <data name="Trust every decision." xml:space="preserve">
+    <value>Povjeravajte se svakoj odluci.</value>
+  </data>
+  <data name="Two ecosystems, one policy language" xml:space="preserve">
+    <value>Dva ekosustava, jedan jezik politike</value>
+  </data>
+  <data name="Your dependency workspace" xml:space="preserve">
+    <value>Vaše radno okruženje za ovisnosti</value>
+  </data>
+
+</root>

@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A complete solution graph was not recorded in this report. Run the latest CLI to populate it; the package list remains available." xml:space="preserve">
+    <value>U ovom izvještaju nije zabilježen potpun graf rješenja. Pokrenite najnoviji CLI da biste ga popunili; popis paketa ostaje dostupan.</value>
+  </data>
+  <data name="A newer report is incomplete." xml:space="preserve">
+    <value>Noviji izvještaj nije potpun.</value>
+  </data>
+  <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
+    <value>Noviji izvještaj je nepotpun. Prikazan je zadnji potpuni snimak; trenutna pokrivenost nije verificirana.</value>
+  </data>
+  <data name="All projects" xml:space="preserve">
+    <value>Svi projekti</value>
+  </data>
+  <data name="All reported dependencies" xml:space="preserve">
+    <value>Sve prijavljene ovisnosti</value>
+  </data>
+  <data name="All statuses" xml:space="preserve">
+    <value>Svi statusi</value>
+  </data>
+  <data name="Approval rules and tools" xml:space="preserve">
+    <value>Pravila odobrenja i alati</value>
+  </data>
+  <data name="Browse all dependencies for this project" xml:space="preserve">
+    <value>Pregledajte sve ovisnosti za ovaj projekt</value>
+  </data>
+  <data name="Browse approval rules" xml:space="preserve">
+    <value>Pregledaj pravila odobrenja</value>
+  </data>
+  <data name="Check record" xml:space="preserve">
+    <value>Zapis provjere</value>
+  </data>
+  <data name="Click to expand" xml:space="preserve">
+    <value>Kliknite za proširenje</value>
+  </data>
+  <data name="Company overview" xml:space="preserve">
+    <value>Pregled tvrtke</value>
+  </data>
+  <data name="Compliance explorer" xml:space="preserve">
+    <value>Preglednik usklađenosti</value>
+  </data>
+  <data name="Copied!" xml:space="preserve">
+    <value>Kopirano!</value>
+  </data>
+  <data name="Copy Markdown" xml:space="preserve">
+    <value>Kopiraj Markdown</value>
+  </data>
+  <data name="Counts describe the selected report scope. Status is evaluated against current policy and stored vulnerability data." xml:space="preserve">
+    <value>Brojevi opisuju odabrani opseg izvještaja. Status se procjenjuje prema trenutnoj politici i pohranjenim podacima o ranjivostima.</value>
+  </data>
+  <data name="Current baseline" xml:space="preserve">
+    <value>Trenutna početna linija</value>
+  </data>
+  <data name="Current check passed" xml:space="preserve">
+    <value>Trenutna provjera je uspješna</value>
+  </data>
+  <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
+    <value>Odbijanje drugog preuzimanja neće popraviti postojeću implementaciju. Nadogradite pogođene projekte i podnesite nove bazne linije.</value>
+  </data>
+  <data name="Dependencies" xml:space="preserve">
+    <value>Ovisnosti</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Ekosustav</value>
+  </data>
+  <data name="Ecosystem status summary" xml:space="preserve">
+    <value>Sažetak statusa ekosustava</value>
+  </data>
+  <data name="Evidence needs verification" xml:space="preserve">
+    <value>Dokazi zahtijevaju provjeru</value>
+  </data>
+  <data name="Explore" xml:space="preserve">
+    <value>Istraži</value>
+  </data>
+  <data name="Filter packages in this project" xml:space="preserve">
+    <value>Filtriraj pakete u ovom projektu</value>
+  </data>
+  <data name="Filter packages in this project..." xml:space="preserve">
+    <value>Filtriraj pakete u ovom projektu...</value>
+  </data>
+  <data name="Find a project or package, inspect its compliance, and trace why it is used." xml:space="preserve">
+    <value>Pronađite projekt ili paket, pregledajte njegovu usklađenost i pratite razlog njegove upotrebe.</value>
+  </data>
+  <data name="Interactive dependency graph" xml:space="preserve">
+    <value>Interaktivni graf ovisnosti</value>
+  </data>
+  <data name="Inventory views" xml:space="preserve">
+    <value>Pogledi inventara</value>
+  </data>
+  <data name="Known vulnerabilities" xml:space="preserve">
+    <value>Poznate ranjivosti</value>
+  </data>
+  <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
+    <value>Poznati rizici od ranjivosti prihvaćeni politikom</value>
+  </data>
+  <data name="Known vulnerability risks have been accepted by policy. Inspect the rules and their expiry dates in the package details." xml:space="preserve">
+    <value>Poznati rizici od ranjivosti prihvaćeni su politikom. Pregledajte pravila i njihove datume isteka u detaljima paketa.</value>
+  </data>
+  <data name="Latest complete baselines. These are reported dependencies, not proof of deployment." xml:space="preserve">
+    <value>Najnovije potpune početne verzije. Ovo su prijavljene ovisnosti, a ne dokaz implementacije.</value>
+  </data>
+  <data name="Markdown" xml:space="preserve">
+    <value>Markdown</value>
+  </data>
+  <data name="Needs attention" xml:space="preserve">
+    <value>Zahtijeva pažnju</value>
+  </data>
+  <data name="Needs attention only" xml:space="preserve">
+    <value>Samo one koje zahtijevaju pažnju</value>
+  </data>
+  <data name="No complete report available." xml:space="preserve">
+    <value>Nema dostupnog potpunog izvještaja.</value>
+  </data>
+  <data name="No complete report for this ecosystem. Its compliance is unknown." xml:space="preserve">
+    <value>Nema potpunog izvještaja za ovaj ekosustav. Njegova usklađenost je nepoznata.</value>
+  </data>
+  <data name="No matching records" xml:space="preserve">
+    <value>Nema podudjnih zapisa</value>
+  </data>
+  <data name="Not included in this audit" xml:space="preserve">
+    <value>Nije uključeno u ovaj audit</value>
+  </data>
+  <data name="Not verified" xml:space="preserve">
+    <value>Neprovjereno</value>
+  </data>
+  <data name="NuGet and npm" xml:space="preserve">
+    <value>NuGet i npm</value>
+  </data>
+  <data name="NuGet: not included in this audit." xml:space="preserve">
+    <value>NuGet: nije uključen u ovaj audit.</value>
+  </data>
+  <data name="Observed packages" xml:space="preserve">
+    <value>Promatrani paketi</value>
+  </data>
+  <data name="Older reports without a declared purpose. Current use cannot be inferred from these records." xml:space="preserve">
+    <value>Stariji izvještaji bez deklariranog svrhe. Trenutna upotreba ne može se zaključiti iz ovih zapisa.</value>
+  </data>
+  <data name="Package, project, purpose or approval reason" xml:space="preserve">
+    <value>Paket, projekt, svrha ili razlog odobrenja</value>
+  </data>
+  <data name="Packages needing attention" xml:space="preserve">
+    <value>Paketi koji zahtijevaju pažnju</value>
+  </data>
+  <data name="Pipeline" xml:space="preserve">
+    <value>Pipeline</value>
+  </data>
+  <data name="Production baseline reports an affected version" xml:space="preserve">
+    <value>Producijska bazna linija izvještava o pogođenoj verziji</value>
+  </data>
+  <data name="Projects" xml:space="preserve">
+    <value>Projekti</value>
+  </data>
+  <data name="Projects with reports" xml:space="preserve">
+    <value>Projekti s izvještajima</value>
+  </data>
+  <data name="Quick compliance filters" xml:space="preserve">
+    <value>Brzi filtri usklađenosti</value>
+  </data>
+  <data name="README badge" xml:space="preserve">
+    <value>README značka</value>
+  </data>
+  <data name="Reading project inventory requires supply-chain read permission. You can still browse the approval rules." xml:space="preserve">
+    <value>Pregled inventara projekata zahtijeva dopuštenje za čitanje lanca opskrbe. I dalje možete pregledavati pravila odobrenja.</value>
+  </data>
+  <data name="Reported use is outside current authorization" xml:space="preserve">
+    <value>Prijavljena uporaba je izvan trenutne ovlasti</value>
+  </data>
+  <data name="Reports" xml:space="preserve">
+    <value>Izvještaji</value>
+  </data>
+  <data name="Reset filters" xml:space="preserve">
+    <value>Poništi filtre</value>
+  </data>
+  <data name="Results apply to these report dates and the stored audit data. Changes after a report are not verified." xml:space="preserve">
+    <value>Rezultati se odnose na ove datume izvještaja i pohranjene podatke o reviziji. Promjene nakon izvještaja ne provjeravaju se.</value>
+  </data>
+  <data name="Review checks are not saved as project inventory." xml:space="preserve">
+    <value>Provjeri pregleda ne spremaju se kao inventar projekta.</value>
+  </data>
+  <data name="Review the reported version and current approval. Request an appropriate approval or upgrade to an approved, unaffected version; do not downgrade into a vulnerability." xml:space="preserve">
+    <value>Pregledajte prijavljenu verziju i trenutno odobrenje. Zatražite odgovarajuće odobrenje ili nadogradite na odobrenu, nepogođenu verziju; ne smanjujte verziju na onu koja ima ranjivost.</value>
+  </data>
+  <data name="Risk accepted" xml:space="preserve">
+    <value>Rizik prihvaćen</value>
+  </data>
+  <data name="S360 compliance badge" xml:space="preserve">
+    <value>S360 značka usklađenosti</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Pretraži</value>
+  </data>
+  <data name="Search and inspect every package" xml:space="preserve">
+    <value>Pretražite i pregledajte svaki paket</value>
+  </data>
+  <data name="Search inventory" xml:space="preserve">
+    <value>Pretraži zalihe</value>
+  </data>
+  <data name="Select and copy the Markdown above." xml:space="preserve">
+    <value>Odaberite i kopirajte Markdown iznad.</value>
+  </data>
+  <data name="Share your latest baseline compliance on GitHub or GitLab. The badge is public and requires no sign-in. It covers reported ecosystems, not production deployment." xml:space="preserve">
+    <value>Podijelite svoju najnoviju usklađenost s osnovicom na GitHubu ili GitLabu. Bedž je javan i ne zahtijeva prijavu. Obuhvaća prijavljene ekosustave, a ne produkcijsko razvrstavanje.</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Status covers only the reported ecosystems." xml:space="preserve">
+    <value>Status obuhvaća samo prijavljene ekosustave.</value>
+  </data>
+  <data name="Supply chain" xml:space="preserve">
+    <value>Lanac opskrbe</value>
+  </data>
+  <data name="The complete report contains no dependencies for this ecosystem." xml:space="preserve">
+    <value>Potpuni izvještaj ne sadrži ovisnosti za ovaj ekosustav.</value>
+  </data>
+  <data name="This report is incomplete. No complete snapshot is available; current coverage is not verified." xml:space="preserve">
+    <value>Ovaj izvještaj nije potpun. Nema dostupnog potpunog snimka; trenutna pokrivenost nije verificirana.</value>
+  </data>
+  <data name="Try a different search or report scope. An approval rule alone is not evidence that a project uses a package." xml:space="preserve">
+    <value>Pokušajte s drugačitim upitom ili opsegom izvještaja. Samo odobrenje pravila nije dokaz da projekt koristi paket.</value>
+  </data>
+  <data name="Unclassified history" xml:space="preserve">
+    <value>Povijest bez klasifikacije</value>
+  </data>
+  <data name="Update the CLI report to see dependency relationships." xml:space="preserve">
+    <value>Ažurirajte izvještaj CLI-ja da biste vidjeli ovisnosti.</value>
+  </data>
+  <data name="npm: not included in this audit." xml:space="preserve">
+    <value>npm: nije uključen u ovaj audit.</value>
+  </data>
+  <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
+    <value>{0} artefakata paketa · {1} zahtijeva pažnju</value>
+  </data>
+  <data name="{0} results · Page {1} of {2}" xml:space="preserve">
+    <value>{0} rezultata · Stranica {1} od {2}</value>
+  </data>
+  <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
+    <value>{0} ranjivih paketa · {1} drugih paketa koji zahtijevaju pažnju</value>
+  </data>
+
+</root>

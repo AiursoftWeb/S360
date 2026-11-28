@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A bounded portion of the dependency list sent to the API. An accepted batch is not the same as a complete accepted run." xml:space="preserve">
+    <value>Ograničeni dio popisa ovisnosti poslanog API-ju. Prihvaćena serija nije isto što i potpuno prihvaćeno izvršenje.</value>
+  </data>
+  <data name="API Key ID" xml:space="preserve">
+    <value>ID API ključa</value>
+  </data>
+  <data name="Accepted" xml:space="preserve">
+    <value>Prihvaćeno</value>
+  </data>
+  <data name="Accepted means S360 accepted the reported package evidence for this check. It does not mean every batch arrived or that a GitLab Runner was configured to stop the build." xml:space="preserve">
+    <value>“Prihvaćeno” znači da je S360 prihvačio prijavljene dokaze o paketima za ovaj provjeri. To ne znači da su sve serije stigle niti da je GitLab Runner konfiguriran za zaustavljanje izgradnje.</value>
+  </data>
+  <data name="Accepted versus enforced" xml:space="preserve">
+    <value>Prihvaćeno u odnosu na nametnuto</value>
+  </data>
+  <data name="Anonymous review" xml:space="preserve">
+    <value>Anonimna recenzija</value>
+  </data>
+  <data name="Audit purpose" xml:space="preserve">
+    <value>Svrha revizije</value>
+  </data>
+  <data name="Authenticated account" xml:space="preserve">
+    <value>Potvrđeni račun</value>
+  </data>
+  <data name="Batch" xml:space="preserve">
+    <value>Serijski</value>
+  </data>
+  <data name="Build check records" xml:space="preserve">
+    <value>Zapisi provjera izgradnje</value>
+  </data>
+  <data name="Commit" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="Complete run accepted" xml:space="preserve">
+    <value>Potpuna izvedba prihvaćena</value>
+  </data>
+  <data name="Complete run rejected" xml:space="preserve">
+    <value>Završena izvođenja odbijena</value>
+  </data>
+  <data name="Currently blocked" xml:space="preserve">
+    <value>Trenutno blokirano</value>
+  </data>
+  <data name="Decision reason" xml:space="preserve">
+    <value>Razlog odluke</value>
+  </data>
+  <data name="Default branch" xml:space="preserve">
+    <value>Zadana grana</value>
+  </data>
+  <data name="Each row is one API batch. Only a complete run with every batch accepted can pass the CLI check. The recorded result is historical; a current blocklist warning is shown separately." xml:space="preserve">
+    <value>Svaki red je jedan API batch. Samo potpuno izvršavanje u kojem je svaki batch prihvaćen može proći CLI provjeru. Zabilježeni rezultat je povijesni; upozorenje o trenutnom blocklistu prikazuje se odvojeno.</value>
+  </data>
+  <data name="Incomplete run" xml:space="preserve">
+    <value>Nepotpuno izvršavanje</value>
+  </data>
+  <data name="Local check" xml:space="preserve">
+    <value>Lokalna provjera</value>
+  </data>
+  <data name="Merge request" xml:space="preserve">
+    <value>Zahtjev za spajanje</value>
+  </data>
+  <data name="No external dependencies were found in the reported supported projects." xml:space="preserve">
+    <value>U prijavljenim podržanim projektima nisu pronađene vanjske ovisnosti.</value>
+  </data>
+  <data name="One reported check attempt. Its batches share a run identifier so you can inspect the complete result." xml:space="preserve">
+    <value>Jedna prijavljena provjera. Njezine serije dijele identifikator izvršavanja, pa možete pregledati kompletan rezultat.</value>
+  </data>
+  <data name="Other branch" xml:space="preserve">
+    <value>Druga grana</value>
+  </data>
+  <data name="Package" xml:space="preserve">
+    <value>Paket</value>
+  </data>
+  <data name="Pipeline" xml:space="preserve">
+    <value>Pipeline</value>
+  </data>
+  <data name="Production baseline" xml:space="preserve">
+    <value>Produkcijska referentna verzija</value>
+  </data>
+  <data name="Project" xml:space="preserve">
+    <value>Projekt</value>
+  </data>
+  <data name="Read a check record" xml:space="preserve">
+    <value>Čitaj zapis provjere</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Razlog</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Odbijeno</value>
+  </data>
+  <data name="Reported source" xml:space="preserve">
+    <value>Prijavljeni izvor</value>
+  </data>
+  <data name="Review only" xml:space="preserve">
+    <value>Samo pregled</value>
+  </data>
+  <data name="Review returns a policy decision without saving a project report. Baseline declares production use and updates the project inventory only when every batch has arrived, even if the dependencies are rejected. Older records without a purpose never update production usage." xml:space="preserve">
+    <value>Pregled vraća odluku o politici bez spremanja izvještaja o projektu. Osnovnica proglašava upotrebu u produkciji i ažurira inventar projekta samo kada je svaka serija stigla, čak i ako su ovisnosti odbijene. Starije zapise bez svrhe nikada ne ažuriraju upotrebu u produkciji.</value>
+  </data>
+  <data name="Run" xml:space="preserve">
+    <value>Izvođenje</value>
+  </data>
+  <data name="Scanned projects" xml:space="preserve">
+    <value>Pregledani projekti</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Pretraži</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Izvor</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Tag build" xml:space="preserve">
+    <value>Gradnja oznake</value>
+  </data>
+  <data name="The number of supported projects the CLI recognized. A zero-dependency check still contacts S360 and records this count." xml:space="preserve">
+    <value>Broj podržanih projekata koje je CLI prepoznao. Provjera s nulom ovisnosti i dalje kontaktira S360 i bilježi taj broj.</value>
+  </data>
+  <data name="The policy explanation recorded when that check ran. A current blocklist warning is separate and never rewrites this history." xml:space="preserve">
+    <value>Objašnjenje politike zabilježeno kada je ta provjera izvršena. Trenutno upozorenje o popisu blokiranja odvojeno je i nikada ne prepisuje ovaj zapis.</value>
+  </data>
+  <data name="The project and pipeline identifiers are supplied by an unauthenticated caller." xml:space="preserve">
+    <value>Identifikatori projekta i cijevovoda opremljeni su od strane neautentificiranog pozivača.</value>
+  </data>
+  <data name="These are reported checks; Runner enforcement is a separate rollout step and is not implied by a record here." xml:space="preserve">
+    <value>Ovo su prijavljene provjere; primjena Runnera zasebna je faza uvođenja i ne podrazumijeva se iz zapisa ovdje.</value>
+  </data>
+  <data name="Unclassified" xml:space="preserve">
+    <value>Neklasificirano</value>
+  </data>
+  <data name="Undeclared purpose" xml:space="preserve">
+    <value>Neopisana svrha</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Verzija</value>
+  </data>
+  <data name="Vulnerability data" xml:space="preserve">
+    <value>Podaci o ranjivosti</value>
+  </data>
+  <data name="Vulnerability data time" xml:space="preserve">
+    <value>Vrijeme podataka o ranjivosti</value>
+  </data>
+  <data name="When the advisory data behind this decision was last checked; a blank value is not a clean bill of health." xml:space="preserve">
+    <value>Kad su podaci o sigurnosnim obavijestima iza ove odluke zadnji put provjereni; prazna vrijednost nije jamstvo da je sve u redu.</value>
+  </data>
+  <data name="batch records" xml:space="preserve">
+    <value>partikalnih zapisa</value>
+  </data>
+
+</root>

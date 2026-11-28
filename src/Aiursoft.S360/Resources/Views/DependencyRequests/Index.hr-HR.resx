@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+    <value>Nakon završetka rješavanja, kontaktirajte bilo kojeg preglednika navedenog ispod kako biste odobrili svoj zahtjev.</value>
+  </data>
+  <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
+    <value>Odaberite registar za odabrani ekosustav. Izvor je dio dokaza za pregled.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Kreirano</value>
+  </data>
+  <data name="Currently blocked" xml:space="preserve">
+    <value>Trenutno blokirano</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Detalji</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Ekosustav</value>
+  </data>
+  <data name="Enter exact names and versions. CI reports transitive dependencies; S360 does not restore them." xml:space="preserve">
+    <value>Unesite točne nazive i verzije. CI izvještava o tranzitivnim ovisnostima; S360 ih ne vraća.</value>
+  </data>
+  <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
+    <value>Primjer: Microsoft.EntityFrameworkCore@10.0.12. Unesite svaki paket koji zahtijeva odobrenje.</value>
+  </data>
+  <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
+    <value>Trenutno nije konfiguriran nijedan preglednik s dopuštenjem za odobravanje. Kontaktirajte svog sustavskog administratora.</value>
+  </data>
+  <data name="NuGet is for .NET packages; npm is for JavaScript packages. Choose the one your project actually installs." xml:space="preserve">
+    <value>NuGet je namijenjen .NET paketima; npm je namijenjen JavaScript paketima. Odaberite onaj koji vaš projekt zapravo instalira.</value>
+  </data>
+  <data name="Package details" xml:space="preserve">
+    <value>Podaci o paketu</value>
+  </data>
+  <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
+    <value>Izvor paketa više nije dopušten za S360 provjere.</value>
+  </data>
+  <data name="Packages, one name@version per line" xml:space="preserve">
+    <value>Paketi, jedan naziv@verzija po retku</value>
+  </data>
+  <data name="Project" xml:space="preserve">
+    <value>Projekt</value>
+  </data>
+  <data name="Project (optional)" xml:space="preserve">
+    <value>Projekt (neobavezno)</value>
+  </data>
+  <data name="Recent requests" xml:space="preserve">
+    <value>Nedavne zahtjeve</value>
+  </data>
+  <data name="Request a new dependency" xml:space="preserve">
+    <value>Zatraži novu ovisnost</value>
+  </data>
+  <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
+    <value>Zatražite odobrenje za točne verzije paketa prije nego što ih dodate u svoj projekt.</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Izvor</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Submit request" xml:space="preserve">
+    <value>Pošalji zahtjev</value>
+  </data>
+  <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
+    <value>Registracija koja opskrbljuje arhivu paketa. Paket iz druge registracije zahtijeva vlastitu provjeru.</value>
+  </data>
+  <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
+    <value>Pratite napredak pregleda i odluke za ovisnosti koje ste zatražili.</value>
+  </data>
+  <data name="Who can approve your request" xml:space="preserve">
+    <value>Tko može odobriti vaš zahtjev</value>
+  </data>
+  <data name="Why is this dependency needed?" xml:space="preserve">
+    <value>Zašto je ova ovisnost potrebna?</value>
+  </data>
+  <data name="You — cannot self-approve" xml:space="preserve">
+    <value>Vi — ne možete sami odobriti</value>
+  </data>
+
+</root>

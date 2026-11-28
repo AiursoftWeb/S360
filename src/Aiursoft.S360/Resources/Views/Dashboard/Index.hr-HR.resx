@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Across reported projects" xml:space="preserve">
+    <value>Preko prijavljenih projekata</value>
+  </data>
+  <data name="Across the organization" xml:space="preserve">
+    <value>Cijela organizacija</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Odobreno</value>
+  </data>
+  <data name="Awaiting review" xml:space="preserve">
+    <value>Čeka pregled</value>
+  </data>
+  <data name="Company overview" xml:space="preserve">
+    <value>Pregled tvrtke</value>
+  </data>
+  <data name="Compliant" xml:space="preserve">
+    <value>U skladu</value>
+  </data>
+  <data name="Compliant means current checks passed for the reported ecosystems. Not verified includes incomplete reports and missing or stale evidence." xml:space="preserve">
+    <value>Usklađeno znači da su trenutne provjere prošle za prijavljene ekosustave. Ne verificirano uključuje nepotpune izvještaje te nedostajuće ili zastarjele dokaze.</value>
+  </data>
+  <data name="Current baseline reports only; review checks and projects that have not reported are not included. This is not a live production inventory." xml:space="preserve">
+    <value>Samo trenutna izvješća o osnovnom stanju; provjere pregleda i projekti koji nisu prijavljeni nisu uključeni. Ovo nije inventar uživo u produkcijskom okruženju.</value>
+  </data>
+  <data name="Explore compliance" xml:space="preserve">
+    <value>Pregledaj usklađenost</value>
+  </data>
+  <data name="Failed" xml:space="preserve">
+    <value>Neuspjelo</value>
+  </data>
+  <data name="Incomplete report" xml:space="preserve">
+    <value>Nepotpuni izvještaj</value>
+  </data>
+  <data name="Known vulnerabilities" xml:space="preserve">
+    <value>Poznate ranjivosti</value>
+  </data>
+  <data name="Known vulnerabilities first, then other audit issues. Open a package to see who uses it and the recorded reasons." xml:space="preserve">
+    <value>Prvo poznate ranjivosti, zatim ostali problemi nadzora. Otvorite paket da biste vidjeli tko ga koristi i zabilježene razloge.</value>
+  </data>
+  <data name="Last successful OSV sync" xml:space="preserve">
+    <value>Zadnje uspješno OSV usklađivanje</value>
+  </data>
+  <data name="Latest baseline per project" xml:space="preserve">
+    <value>Najnovija referentna verzija po projektu</value>
+  </data>
+  <data name="Latest baseline report" xml:space="preserve">
+    <value>Najnoviji izvještaj o referentnoj točki</value>
+  </data>
+  <data name="Missing or stale" xml:space="preserve">
+    <value>Nedostaje ili zastarjelo</value>
+  </data>
+  <data name="My requests" xml:space="preserve">
+    <value>Moje zahtjevi</value>
+  </data>
+  <data name="Needs attention" xml:space="preserve">
+    <value>Zahtijeva pažnju</value>
+  </data>
+  <data name="No baseline data" xml:space="preserve">
+    <value>Nema podataka o osnovnoj liniji</value>
+  </data>
+  <data name="No baseline reports yet. Run a baseline check from a project&apos;s official pipeline to populate this overview." xml:space="preserve">
+    <value>Još nema izvještaja o početnom stanju. Pokrenite provjeru početnog stanja iz službene cijevne linije projekta kako biste popunili ovaj pregled.</value>
+  </data>
+  <data name="No complete baseline report" xml:space="preserve">
+    <value>Nema potpunog izvještaja o početnom stanju</value>
+  </data>
+  <data name="No package issues found in the available baseline data." xml:space="preserve">
+    <value>U dostupnim podacima o osnovnoj razini nisu pronađene nijedne probleme s paketima.</value>
+  </data>
+  <data name="No project issues found in the available baseline data." xml:space="preserve">
+    <value>U dostupnim podacima o osnovnoj razini nisu pronađene nijedne projektno probleme.</value>
+  </data>
+  <data name="No requests yet. Request a new dependency when your project needs a package that is not approved." xml:space="preserve">
+    <value>Nema zahtjeva. Zatražite novu ovisnost kada vaš projekt treba paket koji nije odobren.</value>
+  </data>
+  <data name="Not verified" xml:space="preserve">
+    <value>Neprovjereno</value>
+  </data>
+  <data name="Open a project to trace the dependency path and inspect the exact versions." xml:space="preserve">
+    <value>Otvorite projekt da biste pratili putanju ovisnosti i pregledali točne verzije.</value>
+  </data>
+  <data name="Open approval center" xml:space="preserve">
+    <value>Otvori centar za odobrenja</value>
+  </data>
+  <data name="Package compliance" xml:space="preserve">
+    <value>Usklađenost paketa</value>
+  </data>
+  <data name="Packages are counted by ecosystem, name, and source; versions are grouped." xml:space="preserve">
+    <value>Paketi se broje prema ekosustavu, imenu i izvoru; verzije su grupirane.</value>
+  </data>
+  <data name="Packages in use" xml:space="preserve">
+    <value>Paketi u upotrebi</value>
+  </data>
+  <data name="Packages with known vulnerabilities" xml:space="preserve">
+    <value>Paketi s poznatim ranjivostima</value>
+  </data>
+  <data name="Priority packages" xml:space="preserve">
+    <value>Prioritetni paketi</value>
+  </data>
+  <data name="Project compliance" xml:space="preserve">
+    <value>Usklađenost projekata</value>
+  </data>
+  <data name="Projects needing attention" xml:space="preserve">
+    <value>Projekti koji zahtijevaju pažnju</value>
+  </data>
+  <data name="Projects, dependencies, and the risks that need attention." xml:space="preserve">
+    <value>Projekti, ovisnosti i rizici koji zahtijevaju pažnju.</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Odbijeno</value>
+  </data>
+  <data name="Reported projects" xml:space="preserve">
+    <value>Prijavljeni projekti</value>
+  </data>
+  <data name="Request #{0}" xml:space="preserve">
+    <value>Zahtjev #{0}</value>
+  </data>
+  <data name="Request a new dependency" xml:space="preserve">
+    <value>Zatražite novu ovisnost</value>
+  </data>
+  <data name="Resolving" xml:space="preserve">
+    <value>Rješavanje</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Opozvana</value>
+  </data>
+  <data name="View all" xml:space="preserve">
+    <value>Prikaži sve</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Povučeno</value>
+  </data>
+  <data name="{0} affected projects" xml:space="preserve">
+    <value>{0} pogođenih projekata</value>
+  </data>
+  <data name="{0} package versions needing attention" xml:space="preserve">
+    <value>{0} verzija paketa zahtijeva pažnju</value>
+  </data>
+  <data name="{0} total · {1} in progress · {2} approved" xml:space="preserve">
+    <value>{0} ukupno · {1} u tijeku · {2} odobreno</value>
+  </data>
+
+</root>

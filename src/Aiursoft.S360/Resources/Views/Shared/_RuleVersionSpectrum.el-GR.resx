@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Absolute blocklist override" xml:space="preserve">
+    <value>Απόλυτη υπέρβαση λίστας αποκλεισμών</value>
+  </data>
+  <data name="Active CVE" xml:space="preserve">
+    <value>Ενεργό CVE</value>
+  </data>
+  <data name="Active advisory ranges" xml:space="preserve">
+    <value>Ενεργές διαμερίσεις συμβουλών</value>
+  </data>
+  <data name="Active risk acceptances" xml:space="preserve">
+    <value>Ενεργές αποδεκτές ρισκ</value>
+  </data>
+  <data name="Admission" xml:space="preserve">
+    <value>Δέχουσα</value>
+  </data>
+  <data name="Admitted" xml:space="preserve">
+    <value>Εγκριμένο</value>
+  </data>
+  <data name="Advisories" xml:space="preserve">
+    <value>Ειδοποιήσεις</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Όλα</value>
+  </data>
+  <data name="Approval scope" xml:space="preserve">
+    <value>Περίοδος έγκρισης</value>
+  </data>
+  <data name="Audit warning" xml:space="preserve">
+    <value>Προειδοποίηση ελέγχου</value>
+  </data>
+  <data name="Authorization" xml:space="preserve">
+    <value>Εξουσιοδότηση</value>
+  </data>
+  <data name="Authorized and passes current admission checks" xml:space="preserve">
+    <value>Εξουσιοδοτημένο και περνά τα τρέχοντα ελέγχους εισαγωγής</value>
+  </data>
+  <data name="Blocking advisories" xml:space="preserve">
+    <value>Αποκλειστικά συμβουλές</value>
+  </data>
+  <data name="Blocklisted" xml:space="preserve">
+    <value>Σε λίστα αποκλεισμού</value>
+  </data>
+  <data name="Combines approval patterns, absolute blocklist cuts, vulnerability exclusions, active advisory intervals, risk acceptances, and recorded versions." xml:space="preserve">
+    <value>Συνδυάζει μοτίβα έγκρισης, απόλυτες περικοπές λίστας αποκλεισμού, εξαιρέσεις ευπαθειών, ενεργά διαστήματα συμβουλών, αποδοχές κινδύνου και καταγεγραμμένες εκδόσεις.</value>
+  </data>
+  <data name="Current rule" xml:space="preserve">
+    <value>Τρέχων κανόνας</value>
+  </data>
+  <data name="Evidence &amp; usage details" xml:space="preserve">
+    <value>Απόδειξη &amp; λεπτομέρειες χρήσης</value>
+  </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Εξαιρέθηκε</value>
+  </data>
+  <data name="Excluded from rule" xml:space="preserve">
+    <value>Εξαιρέθηκε από κανόνα</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Λήξη</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Λήγει</value>
+  </data>
+  <data name="Filter versions by status" xml:space="preserve">
+    <value>Φιλτράρισμα εκδόσεων κατά κατάσταση</value>
+  </data>
+  <data name="Fixed" xml:space="preserve">
+    <value>Διόρθωση</value>
+  </data>
+  <data name="Fixed in" xml:space="preserve">
+    <value>Διόρθωση σε</value>
+  </data>
+  <data name="In this rule" xml:space="preserve">
+    <value>Σε αυτόν τον κανόνα</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Αναγραφόμενες</value>
+  </data>
+  <data name="Needs verification" xml:space="preserve">
+    <value>Απαιτείται επαλήθευση</value>
+  </data>
+  <data name="No approval rules recorded for this source." xml:space="preserve">
+    <value>Δεν έχουν καταγραφεί κανόνες έγκρισης για αυτή την πηγή.</value>
+  </data>
+  <data name="No concrete versions recorded yet for this source. The range layers above show policy boundaries; recorded versions appear here once reported by CI or observed in the registry." xml:space="preserve">
+    <value>Δεν έχουν καταγραφεί ακόμη συγκεκριμένες εκδόσεις για αυτή την πηγή. Οι στρώσεις διαστήματος παραπάνω δείχνουν τα όρια πολιτικής· οι καταγεγραμμένες εκδόσεις εμφανίζονται εδώ μόλις αναφερθούν από CI ή παρατηρηθούν στο αποθετήριο.</value>
+  </data>
+  <data name="No stored active advisory ranges overlap this pattern. This is not proof that all covered versions are vulnerability-free." xml:space="preserve">
+    <value>Καμία αποθηκευμένη ενεργή περιοχή συμβουλών δεν επικαλύπτει αυτό το μοτίβο. Αυτό δεν αποτελεί απόδειξη ότι όλες οι καλυπτόμενες εκδόσεις είναι απαλλαγμένες από ευάλωτες.</value>
+  </data>
+  <data name="Observed versions spectrum" xml:space="preserve">
+    <value>Φάσμα παρατηρούμενων εκδόσεων</value>
+  </data>
+  <data name="One or more advisory ranges could not be parsed." xml:space="preserve">
+    <value>Μία ή περισσότερες συμβουλευτικές εξάπλωσεις δεν μπόρεσαν να αναλυθούν.</value>
+  </data>
+  <data name="Ordered from oldest to newest version. Click a segment to inspect." xml:space="preserve">
+    <value>Ταξινομημένα από την παλαιότερη στην νεότερη έκδοση. Κάντε κλικ σε ένα τμήμα για έλεγχο.</value>
+  </data>
+  <data name="Outside authorization" xml:space="preserve">
+    <value>Εκτός εξουσιοδότησης</value>
+  </data>
+  <data name="Outside rule" xml:space="preserve">
+    <value>Εκτός κανόνα</value>
+  </data>
+  <data name="Overridden by absolute blocklist" xml:space="preserve">
+    <value>Παρεκκλίνει από απόλυτο κατάλογο αποκλεισμών</value>
+  </data>
+  <data name="Partial unparsed range" xml:space="preserve">
+    <value>Μερικό μη αναλυμένο εύρος</value>
+  </data>
+  <data name="Policy range layers" xml:space="preserve">
+    <value>Στρώσεις εμβέλειας πολιτικής</value>
+  </data>
+  <data name="Prerelease" xml:space="preserve">
+    <value>Προεπισκόπηση</value>
+  </data>
+  <data name="Range could not be evaluated" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αξιολόγηση του εύρους</value>
+  </data>
+  <data name="Recorded version breakdown" xml:space="preserve">
+    <value>Κατανομή καταγεγραμμένων εκδόσεων</value>
+  </data>
+  <data name="Reported projects" xml:space="preserve">
+    <value>Αναφερόμενα έργα</value>
+  </data>
+  <data name="Risk acceptance exists" xml:space="preserve">
+    <value>Υπάρχει αποδοχή κινδύνου</value>
+  </data>
+  <data name="Risk accepted" xml:space="preserve">
+    <value>Αποδεκτός κίνδυνος</value>
+  </data>
+  <data name="Rule" xml:space="preserve">
+    <value>Κανόνας</value>
+  </data>
+  <data name="Subtracted from approval by exclusion" xml:space="preserve">
+    <value>Αφαιρέθηκε από την έγκριση λόγω εξαιρέσεων</value>
+  </data>
+  <data name="This source is not currently configured for package checks." xml:space="preserve">
+    <value>Αυτή η πηγή δεν έχει ρυθμιστεί επί του παρόντος για ελέγχους πακέτων.</value>
+  </data>
+  <data name="Unparsed range" xml:space="preserve">
+    <value>Μη αναλυμένο εύρος</value>
+  </data>
+  <data name="Unparsed ranges are treated conservatively (fail-closed) and are never assumed safe." xml:space="preserve">
+    <value>Οι μη ερμηνευόμενες εμβέλειες αντιμετωπίζονται συντηρητικά (fail-closed) και δεν θεωρούνται ποτέ ασφαλείς.</value>
+  </data>
+  <data name="Version spectrum &amp; policy layers" xml:space="preserve">
+    <value>Φάσμα εκδόσεων &amp; στρώσεις πολιτικής</value>
+  </data>
+  <data name="Version spectrum and policy layers" xml:space="preserve">
+    <value>Φάσμα εκδόσεων και στρώσεις πολιτικής</value>
+  </data>
+  <data name="Versions" xml:space="preserve">
+    <value>Εκδόσεις</value>
+  </data>
+  <data name="Visual version status spectrum" xml:space="preserve">
+    <value>Οπτικό φάσμα κατάστασης εκδόσεων</value>
+  </data>
+  <data name="Vulnerability exclusions" xml:space="preserve">
+    <value>Εξαιρέσεις ευρωστίας</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Εκκαθαρίστηκε</value>
+  </data>
+
+</root>

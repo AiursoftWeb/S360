@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Absolute blocklist override" xml:space="preserve">
+    <value>Apsolutno prekrivanje liste blokiranja</value>
+  </data>
+  <data name="Active CVE" xml:space="preserve">
+    <value>Aktivni CVE</value>
+  </data>
+  <data name="Active advisory ranges" xml:space="preserve">
+    <value>Aktivni opsezi savjeta</value>
+  </data>
+  <data name="Active risk acceptances" xml:space="preserve">
+    <value>Aktivna prihvaćanja rizika</value>
+  </data>
+  <data name="Admission" xml:space="preserve">
+    <value>Dopuštenje</value>
+  </data>
+  <data name="Admitted" xml:space="preserve">
+    <value>Odobreno</value>
+  </data>
+  <data name="Advisories" xml:space="preserve">
+    <value>Obavijesti</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Sve</value>
+  </data>
+  <data name="Approval scope" xml:space="preserve">
+    <value>Opseg odobrenja</value>
+  </data>
+  <data name="Audit warning" xml:space="preserve">
+    <value>Upozorenje o reviziji</value>
+  </data>
+  <data name="Authorization" xml:space="preserve">
+    <value>Ovlastivanje</value>
+  </data>
+  <data name="Authorized and passes current admission checks" xml:space="preserve">
+    <value>Odobreno i prolazi trenutne provjere dopuštenja</value>
+  </data>
+  <data name="Blocking advisories" xml:space="preserve">
+    <value>Blokirajuća savjetovanja</value>
+  </data>
+  <data name="Blocklisted" xml:space="preserve">
+    <value>Na popisu blokiranih</value>
+  </data>
+  <data name="Combines approval patterns, absolute blocklist cuts, vulnerability exclusions, active advisory intervals, risk acceptances, and recorded versions." xml:space="preserve">
+    <value>Spaja obrasce odobrenja, apsolutna iskopavanja s popisa blokiranih, isključenja ranjivosti, aktivne intervale savjeta, prihvaćanja rizika i zabilježene verzije.</value>
+  </data>
+  <data name="Current rule" xml:space="preserve">
+    <value>Trenutno pravilo</value>
+  </data>
+  <data name="Evidence &amp; usage details" xml:space="preserve">
+    <value>Dokazi i detalji korištenja</value>
+  </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Izuzeto</value>
+  </data>
+  <data name="Excluded from rule" xml:space="preserve">
+    <value>Isključeno iz pravila</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Istječe</value>
+  </data>
+  <data name="Filter versions by status" xml:space="preserve">
+    <value>Filtriraj verzije prema statusu</value>
+  </data>
+  <data name="Fixed" xml:space="preserve">
+    <value>Ispravljeno</value>
+  </data>
+  <data name="Fixed in" xml:space="preserve">
+    <value>Ispravljeno u</value>
+  </data>
+  <data name="In this rule" xml:space="preserve">
+    <value>U ovom pravilu</value>
+  </data>
+  <data name="Listed" xml:space="preserve">
+    <value>Navedeni</value>
+  </data>
+  <data name="Needs verification" xml:space="preserve">
+    <value>Potrebna provjera</value>
+  </data>
+  <data name="No approval rules recorded for this source." xml:space="preserve">
+    <value>Za ovaj izvor nije zabilježeno nijedno pravilo odobrenja.</value>
+  </data>
+  <data name="No concrete versions recorded yet for this source. The range layers above show policy boundaries; recorded versions appear here once reported by CI or observed in the registry." xml:space="preserve">
+    <value>Još nema evidentiranih konkretnih verzija za ovaj izvor. Slojevi raspona iznad prikazuju granice politike; evidentirane verzije pojavit će se ovdje čim ih CI prijavi ili se promatraju u registru.</value>
+  </data>
+  <data name="No stored active advisory ranges overlap this pattern. This is not proof that all covered versions are vulnerability-free." xml:space="preserve">
+    <value>Nijedno spremljeno aktivno opseg savjeta se ne preklapa s ovim obrazcem. To nije dokaz da su sve pokrivene verzije bez ranjivosti.</value>
+  </data>
+  <data name="Observed versions spectrum" xml:space="preserve">
+    <value>Spektrum opaženih verzija</value>
+  </data>
+  <data name="One or more advisory ranges could not be parsed." xml:space="preserve">
+    <value>Jedno ili više savjetodavnih raspona nije moglo biti obrađeno.</value>
+  </data>
+  <data name="Ordered from oldest to newest version. Click a segment to inspect." xml:space="preserve">
+    <value>Poređano od najstarije do najnovije verzije. Kliknite na segment za pregled.</value>
+  </data>
+  <data name="Outside authorization" xml:space="preserve">
+    <value>Izvan ovlaštenja</value>
+  </data>
+  <data name="Outside rule" xml:space="preserve">
+    <value>Izvan pravila</value>
+  </data>
+  <data name="Overridden by absolute blocklist" xml:space="preserve">
+    <value>Prevađeno apsolutnim popiskom blokiranih</value>
+  </data>
+  <data name="Partial unparsed range" xml:space="preserve">
+    <value>Djelomičan nerazrađeni raspon</value>
+  </data>
+  <data name="Policy range layers" xml:space="preserve">
+    <value>Slojevi raspona politike</value>
+  </data>
+  <data name="Prerelease" xml:space="preserve">
+    <value>Prerelease</value>
+  </data>
+  <data name="Range could not be evaluated" xml:space="preserve">
+    <value>Raspon nije mogut ocijeniti</value>
+  </data>
+  <data name="Recorded version breakdown" xml:space="preserve">
+    <value>Raspodjela zabilježenih verzija</value>
+  </data>
+  <data name="Reported projects" xml:space="preserve">
+    <value>Prijavljeni projekti</value>
+  </data>
+  <data name="Risk acceptance exists" xml:space="preserve">
+    <value>Postoji prihvaćanje rizika</value>
+  </data>
+  <data name="Risk accepted" xml:space="preserve">
+    <value>Rizik prihvaćen</value>
+  </data>
+  <data name="Rule" xml:space="preserve">
+    <value>Pravilo</value>
+  </data>
+  <data name="Subtracted from approval by exclusion" xml:space="preserve">
+    <value>Izuzeto od odobrenja isključivanjem</value>
+  </data>
+  <data name="This source is not currently configured for package checks." xml:space="preserve">
+    <value>Ovaj izvor trenutno nije konfiguriran za provjere paketa.</value>
+  </data>
+  <data name="Unparsed range" xml:space="preserve">
+    <value>Nerazrađeni raspon</value>
+  </data>
+  <data name="Unparsed ranges are treated conservatively (fail-closed) and are never assumed safe." xml:space="preserve">
+    <value>Neparsirani opsezi se tretiraju konzervativno (fail-closed) i nikada se ne smatraju sigurnima.</value>
+  </data>
+  <data name="Version spectrum &amp; policy layers" xml:space="preserve">
+    <value>Spektrum verzija i slojevi politike</value>
+  </data>
+  <data name="Version spectrum and policy layers" xml:space="preserve">
+    <value>Spektrum verzija i slojevi politike</value>
+  </data>
+  <data name="Versions" xml:space="preserve">
+    <value>Verzije</value>
+  </data>
+  <data name="Visual version status spectrum" xml:space="preserve">
+    <value>Vizualni spektar statusa verzija</value>
+  </data>
+  <data name="Vulnerability exclusions" xml:space="preserve">
+    <value>Isključenja ranjivosti</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Povučeno</value>
+  </data>
+
+</root>

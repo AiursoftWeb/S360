@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
+      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+    <value>Μόλις ολοκληρωθεί η επίλυση, επικοινωνήστε με οποιονδήποτε από τους εξεταστές παρακάτω για την έγκριση του αιτήματός σας.</value>
+  </data>
+  <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Επιλέξτε ένα αποθετήριο πακέτων για το επιλεγμένο οικοσύστημα. Η πηγή αποτελεί μέρος των τεκμηρίων αξιολόγησης.</value>
   </data>
   <data name="Created" xml:space="preserve">
@@ -57,6 +60,9 @@
   <data name="New request" xml:space="preserve">
     <value>Νέο αίτημα</value>
   </data>
+  <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
+    <value>Δεν έχουν ρυθμιστεί προς το παρόν αξιολογητές με άδεια έγκρισης. Επικοινωνήστε με τον διαχειριστή συστήματος.</value>
+  </data>
   <data name="NuGet is for .NET packages; npm is for JavaScript packages. Choose the one your project actually installs." xml:space="preserve">
     <value>Το NuGet είναι για πακέτα .NET· το npm είναι για πακέτα JavaScript. Επιλέξτε αυτό που εγκαθιστά πράγματι το έργο σας.</value>
   </data>
@@ -84,6 +90,9 @@
   <data name="Request approval before adding a new package to your project. Enter its exact name and version, and explain why it is needed." xml:space="preserve">
     <value>Ζητήστε έγκριση πριν προσθέσετε ένα νέο πακέτο στο έργο σας. Καταχωρίστε το ακριβές όνομα και την έκδοσή του και εξηγήστε γιατί το χρειάζεστε.</value>
   </data>
+  <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
+    <value>Ζητήστε έγκριση για ακριβείς εκδόσεις πακέτων πριν τα προσθέσετε στο έργο σας.</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Πηγή</value>
   </data>
@@ -102,8 +111,14 @@
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>Παρακολουθήστε την πρόοδο της αξιολόγησης και τις αποφάσεις για τις εξαρτήσεις που ζητήσατε.</value>
   </data>
+  <data name="Who can approve your request" xml:space="preserve">
+    <value>Ποιος μπορεί να εγκρίνει το αίτημά σας</value>
+  </data>
   <data name="Why is this dependency needed?" xml:space="preserve">
     <value>Γιατί χρειάζεται αυτή η εξάρτηση;</value>
+  </data>
+  <data name="You — cannot self-approve" xml:space="preserve">
+    <value>Εσείς — δεν μπορείτε να εγκρίνετε τον εαυτό σας</value>
   </data>
 
 </root>

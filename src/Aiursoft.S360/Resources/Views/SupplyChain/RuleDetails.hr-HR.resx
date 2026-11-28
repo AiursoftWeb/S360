@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="A rule grants permission to use packages. It does not prove that a project uses them or that permitted versions are vulnerability-free." xml:space="preserve">
+    <value>Pravilo dodjeljuje dopuštenje za korištenje paketa. Ne dokazuje da ih projekt koristi niti da su dopuštene verzije bez ranjivosti.</value>
+  </data>
+  <data name="Advisory details" xml:space="preserve">
+    <value>Detalji obavijesti</value>
+  </data>
+  <data name="All version grants for this package" xml:space="preserve">
+    <value>Sva odobrenja verzija za ovaj paket</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Odobreno</value>
+  </data>
+  <data name="Authorization" xml:space="preserve">
+    <value>Ovlaštenje</value>
+  </data>
+  <data name="Back to existing rule set" xml:space="preserve">
+    <value>Natrag na postojeći skup pravila</value>
+  </data>
+  <data name="Current status and reported versions" xml:space="preserve">
+    <value>Trenutni status i prijavljene verzije</value>
+  </data>
+  <data name="Detailed authorization zones &amp; full version evidence" xml:space="preserve">
+    <value>Detaljne zone ovlaštenja i puni dokazi verzija</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Ekosustav</value>
+  </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Isključeno</value>
+  </data>
+  <data name="Exclusions subtract affected versions from authorization. They do not hide an affected version already reported by a production baseline." xml:space="preserve">
+    <value>Izuzeci oduzimaju pogođene verzije od ovlaštenja. Ne skrivaju pogođenu verziju već prijavljenu od strane produkcijske baze.</value>
+  </data>
+  <data name="Expand" xml:space="preserve">
+    <value>Proširi</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Istječe</value>
+  </data>
+  <data name="Historical package-name pattern. This rule no longer grants access." xml:space="preserve">
+    <value>Povijesni obrazac imena paketa. Ovo pravilo više ne dodjeljuje pristup.</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Uključeno</value>
+  </data>
+  <data name="Known affected versions are blocked at admission. A range overlap alone is not evidence of affected production use." xml:space="preserve">
+    <value>Poznate zahvaćene verzije blokirane su pri prijemu. Samo preklapanje raspona nije dokaz o zahvaćenoj proizvodnoj upotrebi.</value>
+  </data>
+  <data name="Migrated concrete grants" xml:space="preserve">
+    <value>Pomaknute konkretne ovlasti</value>
+  </data>
+  <data name="No exclusions recorded." xml:space="preserve">
+    <value>Nema zabilježenih isključenja.</value>
+  </data>
+  <data name="No expiry" xml:space="preserve">
+    <value>Bez isteka</value>
+  </data>
+  <data name="No related ranges in stored active advisories. This is not proof that the entire rule is safe." xml:space="preserve">
+    <value>Nema povezanih raspona u spremljenim aktivnim savjetima. To nije dokaz da je cijelo pravilo sigurno.</value>
+  </data>
+  <data name="No review records. This rule may have been imported directly." xml:space="preserve">
+    <value>Nema zapisa o pregledima. Ovo pravilo možda je uvezeno izravno.</value>
+  </data>
+  <data name="Only the first 100 grants are shown." xml:space="preserve">
+    <value>Prikazano je samo prvih 100 odobrenja.</value>
+  </data>
+  <data name="Original rule and approval history" xml:space="preserve">
+    <value>Izvorno pravilo i povijest odobrenja</value>
+  </data>
+  <data name="Package pattern" xml:space="preserve">
+    <value>Uzorak paketa</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>U tijeku</value>
+  </data>
+  <data name="Prerelease versions" xml:space="preserve">
+    <value>Verzije predizdanja</value>
+  </data>
+  <data name="Range could not be evaluated" xml:space="preserve">
+    <value>Opseg nije mogut ocijeniti</value>
+  </data>
+  <data name="Range overlaps pattern" xml:space="preserve">
+    <value>Opseg preklapa obrazac</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Razlog</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Odbijeno</value>
+  </data>
+  <data name="Related advisory ranges" xml:space="preserve">
+    <value>Povezani opsezi savjeta</value>
+  </data>
+  <data name="Requested at" xml:space="preserve">
+    <value>Zatraženo u</value>
+  </data>
+  <data name="Review history" xml:space="preserve">
+    <value>Povijest pregleda</value>
+  </data>
+  <data name="Reviewer" xml:space="preserve">
+    <value>Preglednik</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Opozvana</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Izvor</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="These published ranges overlap the rule pattern or could not be evaluated. This is not a claim that the rule currently permits every listed version: status, expiry, exclusions, other rules, and the blocklist also apply. Production impact is shown on the vulnerability audit page." xml:space="preserve">
+    <value>Ove objavljene rasponi preklapaju se s uzorkom pravila ili nisu mogli biti procijenjeni. Ovo nije tvrdnja da pravilo trenutačno dopušta svaku navedenu verziju: status, istek, isključenja, druga pravila i popis blokiranja također se primjenjuju. Utjecaj na produkcijsko okruženje prikazan je na stranici revizije ranjivosti.</value>
+  </data>
+  <data name="Trust rule details" xml:space="preserve">
+    <value>Detalji pravila pouzdanja</value>
+  </data>
+  <data name="Version pattern" xml:space="preserve">
+    <value>Uzorak verzije</value>
+  </data>
+  <data name="View current vulnerability audit" xml:space="preserve">
+    <value>Pogledajte trenutni pregled ranjivosti</value>
+  </data>
+  <data name="Vulnerability exclusions" xml:space="preserve">
+    <value>Izuzimanja ranjivosti</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Povučeno</value>
+  </data>
+
+</root>

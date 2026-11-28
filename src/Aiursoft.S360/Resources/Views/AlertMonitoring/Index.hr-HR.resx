@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Actions" xml:space="preserve">
+    <value>Radnje</value>
+  </data>
+  <data name="AlertCenter monitoring" xml:space="preserve">
+    <value>AlertCenter nadzor</value>
+  </data>
+  <data name="Application API key" xml:space="preserve">
+    <value>API ključ aplikacije</value>
+  </data>
+  <data name="Automatically mitigate incidents when the complete baseline is confirmed compliant" xml:space="preserve">
+    <value>Automatski ublažiti incidente kada se potvrdi usklađenost s kompletnom referentnom točkom</value>
+  </data>
+  <data name="Baseline review stopped" xml:space="preserve">
+    <value>Zastavljeno pregledavanje referentne točke</value>
+  </data>
+  <data name="Configured" xml:space="preserve">
+    <value>Podešeno</value>
+  </data>
+  <data name="Confirmed compliant" xml:space="preserve">
+    <value>Potvrđeno usklađeno</value>
+  </data>
+  <data name="Confirmed findings · sev2" xml:space="preserve">
+    <value>Potvrđene nalaze · sev2</value>
+  </data>
+  <data name="Connection settings" xml:space="preserve">
+    <value>Postavke povezivanja</value>
+  </data>
+  <data name="Current assessment" xml:space="preserve">
+    <value>Trenutna procjena</value>
+  </data>
+  <data name="Current company baselines" xml:space="preserve">
+    <value>Trenutne korporativne reference</value>
+  </data>
+  <data name="Enabled" xml:space="preserve">
+    <value>Omogućeno</value>
+  </data>
+  <data name="Failed. Check the connection settings and server logs." xml:space="preserve">
+    <value>Neuspješno. Provjerite postavke veze i dnevnik poslužitelja.</value>
+  </data>
+  <data name="GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence." xml:space="preserve">
+    <value>GitLab zasebno prijavljuje neuspjelu cijev (pipeline) zadane grane. Oba incidenta mogu dijeliti isti problem ovisnosti, ali svaki zadržava vlastite dokaze o oporavku.</value>
+  </data>
+  <data name="Incident" xml:space="preserve">
+    <value>Incident</value>
+  </data>
+  <data name="Integration status" xml:space="preserve">
+    <value>Status integracije</value>
+  </data>
+  <data name="Last synchronization" xml:space="preserve">
+    <value>Zadnja sinkronizacija</value>
+  </data>
+  <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
+    <value>Pregled MR-ova, zastarjeli podaci o ranjivostima, neuspješna skeniranja i djelomični izvještaji nikada automatski ne uklanjaju sigurnosne incidente. Konačno rješavanje ostaje ručno.</value>
+  </data>
+  <data name="Monitoring checks every minute. Vulnerability discovery follows the existing six-hour audit schedule. Credentials and enablement use Global Settings, with environment overrides supported." xml:space="preserve">
+    <value>Praćenje provjerava svake minute. Otkrivanje ranjivosti prati postojeći šestosatni raspored revizije. Povjerenja i omogućavanje koriste Globalne postavke, uz podršku za nadogradnje okruženja.</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>Ne</value>
+  </data>
+  <data name="No eligible company production baselines are available." xml:space="preserve">
+    <value>Nema dostupnih relevantnih produkcijskih baznih linija tvrtke.</value>
+  </data>
+  <data name="Not configured" xml:space="preserve">
+    <value>Nije konfigurirano</value>
+  </data>
+  <data name="Not synchronized in this process yet" xml:space="preserve">
+    <value>Još nije sinkronizirano u ovom procesu</value>
+  </data>
+  <data name="Open incident" xml:space="preserve">
+    <value>Otvori incident</value>
+  </data>
+  <data name="Pending verification" xml:space="preserve">
+    <value>Na čekanju provjere</value>
+  </data>
+  <data name="Preview the current assessment before enabling notifications. Missing or incomplete evidence never proves recovery." xml:space="preserve">
+    <value>Pregledajte trenutnu procjenu prije omogućavanja obavijesti. Nedostajući ili nepotpuni dokazi nikada ne dokazuju oporavak.</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Repozitorij</value>
+  </data>
+  <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
+    <value>Nastavlja se pri sljedećoj potpunoj bazi podataka zadane grane.</value>
+  </data>
+  <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
+    <value>S360 izvještava o potvrđenim CVE-ovima ili kršenjima politike u najnovijoj potpunoj produkcijskoj bazi ovisnosti. Novi CVE može pokrenuti incident bez ponovnog izgradnje projekta.</value>
+  </data>
+  <data name="Save recovery policy" xml:space="preserve">
+    <value>Spremi politiku oporavka</value>
+  </data>
+  <data name="Security incidents for company production dependency baselines." xml:space="preserve">
+    <value>Sigurnosni incidenti za proizvodne ovisnosti tvrtke.</value>
+  </data>
+  <data name="Severity" xml:space="preserve">
+    <value>Ozbiljnost</value>
+  </data>
+  <data name="Stop baseline review" xml:space="preserve">
+    <value>Zaustavi pregled baze</value>
+  </data>
+  <data name="Succeeded" xml:space="preserve">
+    <value>Uspjelo</value>
+  </data>
+  <data name="Synchronize now" xml:space="preserve">
+    <value>Sinhroniziraj odmah</value>
+  </data>
+  <data name="This setting is overridden by configuration." xml:space="preserve">
+    <value>Ova postavka je nadjačana konfiguracijom.</value>
+  </data>
+  <data name="Two incidents, independent recovery" xml:space="preserve">
+    <value>Dva incidenta, neovisno oporavak</value>
+  </data>
+  <data name="Upgrade the dependency and run the default-branch pipeline. S360 mitigates after the complete baseline is confirmed compliant; GitLab mitigates only after the entire pipeline succeeds." xml:space="preserve">
+    <value>Ažurirajte ovisnost i pokrenite pipeline zadane grane. S360 ublažava nakon što se potvrdi da je kompletna baza usklađena; GitLab ublažava tek nakon što cijeli pipeline uspije.</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Da</value>
+  </data>
+
+</root>

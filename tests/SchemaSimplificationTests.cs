@@ -38,7 +38,7 @@ public class SchemaSimplificationTests
         {
             try
             {
-                var previous = db.Database.GetMigrations().Last(m => !m.EndsWith("_SimplifyComplianceRules", StringComparison.Ordinal));
+                var previous = db.Database.GetMigrations().TakeWhile(m => !m.EndsWith("_SimplifyComplianceRules", StringComparison.Ordinal)).Last();
                 await db.GetService<IMigrator>().MigrateAsync(previous);
                 // Insert historical schema directly. The new entities must never write old tables.
                 await db.Database.ExecuteSqlRawAsync("""

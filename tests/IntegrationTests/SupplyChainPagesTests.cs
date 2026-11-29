@@ -104,16 +104,16 @@ public class SupplyChainPagesTests : TestBase
             using var response = await PostForm("/ApiKeys/Create", new Dictionary<string, string>
             {
                 ["Name"] = name,
-                ["IsEnabled"] = "true",
                 ["CanPublishBaselines"] = baseline.ToString(),
-                ["ExpirationTime"] = DateTime.UtcNow.AddDays(30).ToString("s")
+                ["ExpirationDays"] = "30"
             });
-            Assert.AreEqual(HttpStatusCode.Found, response.StatusCode);
-            var page = await Http.GetStringAsync("/ApiKeys");
-            var match = System.Text.RegularExpressions.Regex.Match(page, "value=\"([A-F0-9]{64})\"");
+            AssertRedirect(response, "/ApiKeys/Usage/", exact: false);
+            var usageUrl = response.Headers.Location!.OriginalString;
+            var page = await Http.GetStringAsync(usageUrl);
+            var match = System.Text.RegularExpressions.Regex.Match(page, @"id=""new-api-key""[^>]*>([A-F0-9]{64})<");
             Assert.IsTrue(match.Success);
             var secret = match.Groups[1].Value;
-            Assert.DoesNotContain(secret, await Http.GetStringAsync("/ApiKeys"));
+            Assert.DoesNotContain(secret, await Http.GetStringAsync(usageUrl));
             return secret;
         }
         var oldKey = await CreateKey("CI old", true);
@@ -152,7 +152,7 @@ public class SupplyChainPagesTests : TestBase
             Assert.AreNotEqual("forged", context.ApiKeyId);
         }
         using (var deleted = await PostForm("/ApiKeys/Delete", new Dictionary<string, string>
-        { ["id"] = oldId.ToString() }, tokenUrl: "/ApiKeys"))
+        { ["id"] = oldId.ToString() }, tokenUrl: "/ApiKeys/Create"))
             Assert.AreEqual(HttpStatusCode.Found, deleted.StatusCode);
         Assert.AreEqual(HttpStatusCode.Unauthorized, await Check(oldKey));
         Assert.AreEqual(HttpStatusCode.OK, await Check(newKey));
@@ -240,7 +240,7 @@ public class SupplyChainPagesTests : TestBase
         Guid foreignId;
         using (var scope = Server!.Services.CreateScope())
             foreignId = (await scope.ServiceProvider.GetRequiredService<TemplateDbContext>().ApiKeys.SingleAsync(k => k.Name == "other-owner-key")).Id;
-        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/ApiKeys");
+        await PostForm("/Account/LogOff", new Dictionary<string, string>(), tokenUrl: "/ApiKeys/Create");
         var account = await RegisterAndLoginAsync();
         using (var denied = await Http.GetAsync("/ApiKeys"))
             AssertRedirect(denied, "/Error/Code403", exact: false);
@@ -266,7 +266,7 @@ public class SupplyChainPagesTests : TestBase
         { ["id"] = foreignId.ToString() }, tokenUrl: "/ApiKeys/Create"))
             Assert.AreEqual(HttpStatusCode.NotFound, delete.StatusCode);
         using (var escalate = await PostForm("/ApiKeys/Create", new Dictionary<string, string>
-        { ["Name"] = "escalation", ["CanPublishBaselines"] = "true", ["ExpirationTime"] = DateTime.UtcNow.AddDays(1).ToString("s") }))
+        { ["Name"] = "escalation", ["CanPublishBaselines"] = "true", ["ExpirationDays"] = "1" }))
             AssertRedirect(escalate, "/Error/Code403", exact: false);
         using (var scope = Server!.Services.CreateScope())
         {

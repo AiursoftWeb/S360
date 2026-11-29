@@ -37,8 +37,25 @@ public class S360CheckKeyHandler(
                 new Claim(AppPermissions.Type, AppPermissionNames.CanCheckDependencies)], SchemeName);
         if (key.CanPublishBaselines && await permissions.HasAsync(key.UserId, AppPermissionNames.CanPublishBaselines))
             identity.AddClaim(new Claim(BaselineClaim, "true"));
-        key.LastUsed = DateTime.UtcNow;
-        await db.SaveChangesAsync();
+        await RecordUsageAsync(key);
         return AuthenticateResult.Success(new AuthenticationTicket(new ClaimsPrincipal(identity), SchemeName));
+    }
+
+    private async Task RecordUsageAsync(ApiKey key)
+    {
+        var now = DateTime.UtcNow;
+        if (db.Database.IsRelational())
+        {
+            await db.ApiKeys
+                .Where(k => k.Id == key.Id)
+                .ExecuteUpdateAsync(setters => setters
+                    .SetProperty(k => k.LastUsed, now)
+                    .SetProperty(k => k.TotalUses, k => k.TotalUses + 1));
+            return;
+        }
+
+        key.LastUsed = now;
+        key.TotalUses++;
+        await db.SaveChangesAsync();
     }
 }

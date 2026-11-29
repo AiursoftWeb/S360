@@ -165,4 +165,28 @@ public class SqliteMigrationTests
         Assert.IsNull(states[2].LastSuccessfulAttemptAtUtc);
     }
 
+    [TestMethod]
+    public async Task ApiKeyTelemetryMigrationPreservesExistingKeysWithDefaults()
+    {
+        await using var connection = new Microsoft.Data.Sqlite.SqliteConnection("Data Source=:memory:");
+        await connection.OpenAsync();
+        await using var db = new SqliteContext(new DbContextOptionsBuilder<SqliteContext>()
+            .UseSqlite(connection).Options);
+        await db.GetService<IMigrator>().MigrateAsync("20261114153852_SimplifyComplianceRules");
+        var userId = Guid.NewGuid().ToString("D");
+        var keyId = Guid.NewGuid().ToString("D").ToUpperInvariant();
+        await db.Database.ExecuteSqlInterpolatedAsync($"""
+            INSERT INTO AspNetUsers (Id, DisplayName, AvatarRelativePath, CreationTime, AccessFailedCount, EmailConfirmed, LockoutEnabled, PhoneNumberConfirmed, TwoFactorEnabled)
+            VALUES ({userId}, 'Legacy User', 'avatar/default.png', '2026-11-14 00:00:00', 0, 1, 0, 0, 0);
+            INSERT INTO ApiKeys (Id, Name, SecretHash, UserId, IsEnabled, CanPublishBaselines, CreatedAt, ExpirationTime, LastUsed)
+            VALUES ({keyId}, 'Legacy Pre-Telemetry Key', '0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF', {userId}, 1, 0, '2026-11-14 00:00:00', '2027-11-14 00:00:00', NULL);
+            """);
+        await db.Database.MigrateAsync();
+        var migrated = await db.ApiKeys.SingleAsync();
+        Assert.AreEqual("Legacy Pre-Telemetry Key", migrated.Name);
+        Assert.AreEqual(string.Empty, migrated.Prefix);
+        Assert.AreEqual(0L, migrated.TotalUses);
+        Assert.AreEqual(0, (await db.Database.GetPendingMigrationsAsync()).Count());
+    }
+
 }

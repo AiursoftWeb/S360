@@ -1,0 +1,209 @@
+@using Aiursoft.WebTools
+@model Aiursoft.S360.Models.ApiKeysViewModels.UsageViewModel
+@{
+    var now = DateTime.UtcNow;
+    var isDisabled = !Model.Key.IsEnabled;
+    var isExpired = !isDisabled && Model.Key.ExpirationTime <= now;
+    var isExpiringSoon = !isDisabled && !isExpired && Model.Key.ExpirationTime <= now.AddDays(14);
+    var displayPrefix = !string.IsNullOrEmpty(Model.Key.Prefix) ? Model.Key.Prefix : "****";
+    var secretPlaceholder = Model.RawKey ?? $"{displayPrefix}...<YOUR_API_KEY>";
+    var purposeFlag = Model.Key.CanPublishBaselines ? "baseline" : "review";
+    var cliSnippet = $"export S360_SERVER=\"{Model.BaseUrl}\"\nexport S360_CHECK_KEY=\"{secretPlaceholder}\"\ns360 check --path ./MyApp.sln --purpose {purposeFlag}";
+    var ciSnippet = $"s360_check:\n  variables:\n    S360_SERVER: \"{Model.BaseUrl}\"\n    # Configure S360_CHECK_KEY as a masked CI/CD variable\n  script:\n    - s360 check --path ./MyApp.sln --purpose {purposeFlag}";
+    var curlSnippet = $"curl -fsS -X POST \"{Model.BaseUrl}/api/check\" \\\n  -H \"X-S360-Key: {secretPlaceholder}\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{{\"project\":\"my-repo\",\"runId\":\"0123456789abcdef0123456789abcdef\",\"batchIndex\":0,\"batchCount\":1,\"scannedProjectCount\":1,\"dependencies\":[],\"context\":{{\"purpose\":\"{purposeFlag}\"}}}}'";
+}
+
+<div class="container-fluid p-0">
+    <div class="row mb-3 align-items-center g-2">
+        <div class="col">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                <h1 class="h3 mb-0 text-break">@Model.Key.Name</h1>
+                @if (isDisabled)
+                {
+                    <span class="badge bg-secondary">@Localizer["Disabled"]</span>
+                }
+                else if (isExpired)
+                {
+                    <span class="badge bg-danger">@Localizer["Expired"]</span>
+                }
+                else if (isExpiringSoon)
+                {
+                    <span class="badge bg-warning text-dark">@Localizer["Expiring Soon"]</span>
+                }
+                else
+                {
+                    <span class="badge bg-success">@Localizer["Active"]</span>
+                }
+                @if (Model.Key.CanPublishBaselines)
+                {
+                    <span class="badge bg-primary">@Localizer["Production Baseline"]</span>
+                }
+                else
+                {
+                    <span class="badge bg-secondary">@Localizer["Review Only"]</span>
+                }
+            </div>
+            <p class="text-muted mb-0">
+                @Localizer["Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI."]
+            </p>
+        </div>
+        <div class="col-auto d-flex flex-wrap gap-2">
+            <a asp-action="Edit" asp-route-id="@Model.Key.Id" class="btn btn-outline-secondary">
+                <i class="align-middle me-1" data-lucide="edit" aria-hidden="true"></i>
+                @Localizer["Edit"]
+            </a>
+            <a asp-action="Index" class="btn btn-outline-secondary">
+                <i class="align-middle me-1" data-lucide="arrow-left" aria-hidden="true"></i>
+                @Localizer["Back to API Keys"]
+            </a>
+        </div>
+    </div>
+
+    @if (Model.RawKey != null)
+    {
+        <div class="alert alert-success" role="status">
+            <div class="alert-icon">
+                <i data-lucide="check-circle" aria-hidden="true"></i>
+            </div>
+            <div class="alert-message">
+                <strong>@Localizer["API Key Created!"]</strong>
+                @Localizer["Please copy your new API key now. You won't be able to see it again!"]
+            </div>
+        </div>
+
+        <div class="card border-success mb-3">
+            <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                <h5 class="card-title mb-0">@Localizer["Your New API Key"]</h5>
+                <span class="badge bg-success">@Localizer["Shown Once"]</span>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center gap-2">
+                    <span class="small text-muted">@Localizer["Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs."]</span>
+                    <button type="button" class="btn btn-sm btn-success flex-shrink-0" id="copy-new-api-key">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <pre class="bg-body-tertiary text-body border rounded p-3 mt-2 mb-0"><code id="new-api-key" tabindex="-1">@Model.RawKey</code></pre>
+                <p id="new-api-key-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+            </div>
+        </div>
+    }
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <div class="row g-3 small">
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Key Prefix"]</div>
+                    <code>@(displayPrefix)&#8230;</code>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Expires"]</div>
+                    <label class="mb-0" data-utc-time="@Model.Key.ExpirationTime.ToHtmlDateTime()"></label>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Last Used"]</div>
+                    @if (Model.Key.LastUsed.HasValue)
+                    {
+                        <label class="mb-0" data-utc-time="@Model.Key.LastUsed.Value.ToHtmlDateTime()"></label>
+                    }
+                    else
+                    {
+                        <span class="text-muted">@Localizer["Never"]</span>
+                    }
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="text-muted mb-1">@Localizer["Total Calls"]</div>
+                    <span class="fw-semibold">@Model.Key.TotalUses.ToString("N0")</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-3">
+        <div class="col-lg-6">
+            <div class="card h-100 mb-0">
+                <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                    <h5 class="card-title mb-0">@Localizer["S360 CLI Quickstart"]</h5>
+                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                            data-copy-target="#s360-cli-snippet"
+                            data-copy-status="#s360-cli-copy-status">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check."]</p>
+                    <pre class="bg-body-tertiary text-body border rounded p-3 mb-0"><code id="s360-cli-snippet">@cliSnippet</code></pre>
+                    <p id="s360-cli-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <div class="card h-100 mb-0">
+                <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                    <h5 class="card-title mb-0">@Localizer["GitLab CI Pipeline"]</h5>
+                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                            data-copy-target="#s360-ci-snippet"
+                            data-copy-status="#s360-ci-copy-status">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline."]</p>
+                    <pre class="bg-body-tertiary text-body border rounded p-3 mb-0"><code id="s360-ci-snippet">@ciSnippet</code></pre>
+                    <p id="s360-ci-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12">
+            <div class="card mb-0">
+                <div class="card-header d-flex align-items-center justify-content-between gap-2">
+                    <h5 class="card-title mb-0">@Localizer["Direct HTTP API (curl)"]</h5>
+                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                            data-copy-target="#s360-curl-snippet"
+                            data-copy-status="#s360-curl-copy-status">
+                        <i class="align-middle me-1" data-lucide="copy" aria-hidden="true"></i>
+                        @Localizer["Copy"]
+                    </button>
+                </div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["Authenticate direct HTTP requests to /api/check using the X-S360-Key request header."]</p>
+                    <pre class="bg-body-tertiary text-body border rounded p-3 mb-0"><code id="s360-curl-snippet">@curlSnippet</code></pre>
+                    <p id="s360-curl-copy-status" class="small text-muted mb-0 mt-1" role="status"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/command-copy.js" asp-append-version="true"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const copyKeyBtn = document.getElementById('copy-new-api-key');
+            const keyEl = document.getElementById('new-api-key');
+            const statusEl = document.getElementById('new-api-key-copy-status');
+            if (copyKeyBtn && keyEl) {
+                copyKeyBtn.addEventListener('click', async function () {
+                    try {
+                        await navigator.clipboard.writeText(keyEl.textContent.trim());
+                        if (statusEl) statusEl.textContent = '@Localizer["Copied to clipboard."]';
+                    } catch {
+                        if (statusEl) statusEl.textContent = '@Localizer["Select and copy the key manually."]';
+                    }
+                });
+            }
+            if (window.initCommandCopyButtons) {
+                window.initCommandCopyButtons({
+                    copiedText: '@Localizer["Copied to clipboard."]',
+                    failedText: '@Localizer["Copy failed. Please copy manually."]'
+                });
+            }
+        });
+    </script>
+}

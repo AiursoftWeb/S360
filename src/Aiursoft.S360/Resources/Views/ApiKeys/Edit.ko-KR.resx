@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1년</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10년</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100년</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30일</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>프로덕션 기준선 보고서 게시 허용</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>API 키로 돌아가기</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>베이스라인 보고는 현재 프로덕션 베이스라인 권한도 필요합니다.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>API 키 생성</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>생성됨</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>비활성화하면 이 키를 삭제하지 않고 일시적으로 중단할 수 있습니다.</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>API 키 편집</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>만료 일시(UTC)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>만료 시간</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>만료일은 필수이며, 현재 시점부터 100년을 초과할 수 없습니다.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>표시 이름</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>키 상세 정보</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>키 접두사</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>키 요약</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>키 이름</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>마지막 사용</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>사용 기록 없음</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>검토용 키로는 프로덕션 기준선을 게시할 수 없습니다. 기준선 보고에는 현재 프로덕션 기준선 권한도 필요합니다.</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>저장</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>변경 사항 저장</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>저장 시 동일한 키가 유지됩니다. 파이프라인 및 CLI 클라이언트는 자격 증명을 업데이트할 필요가 없습니다.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>총 호출 수</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>시크릿을 회전하지 않고 키 메타데이터, 사용 가능 상태, 범위 또는 만료 시간을 업데이트합니다.</value>
   </data>
 
 </root>

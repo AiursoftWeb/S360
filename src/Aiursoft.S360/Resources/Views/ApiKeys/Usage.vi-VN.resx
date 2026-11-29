@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Đã tạo API Key!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="Authenticate direct HTTP requests to /api/check using the X-S360-Key request header." xml:space="preserve">
+    <value>Xác thực các yêu cầu HTTP trực tiếp đến /api/check bằng cách sử dụng tiêu đề yêu cầu X-S360-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Quay lại API Keys</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Đã sao chép vào bộ nhớ tạm.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Sao chép thất bại. Vui lòng sao chép thủ công.</value>
+  </data>
+  <data name="Direct HTTP API (curl)" xml:space="preserve">
+    <value>API HTTP trực tiếp (curl)</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Đã vô hiệu hóa</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Chỉnh sửa</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Đã hết hạn</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Hết hạn</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Sắp hết hạn</value>
+  </data>
+  <data name="GitLab CI Pipeline" xml:space="preserve">
+    <value>Pipeline CI GitLab</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Tiền tố khóa</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Lần cuối sử dụng</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Chưa bao giờ</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Vui lòng sao chép khóa API mới của bạn ngay bây giờ. Bạn sẽ không thể xem lại nó nữa!</value>
+  </data>
+  <data name="Production Baseline" xml:space="preserve">
+    <value>Đường cơ sở sản xuất</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Chỉ xem xét</value>
+  </data>
+  <data name="S360 CLI Quickstart" xml:space="preserve">
+    <value>Bắt đầu nhanh CLI S360</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Chọn và sao chép khóa thủ công.</value>
+  </data>
+  <data name="Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI." xml:space="preserve">
+    <value>Gửi khóa này trong tiêu đề X-S360-Key hoặc thông qua biến môi trường S360_CHECK_KEY cho S360 CLI.</value>
+  </data>
+  <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
+    <value>Đặt S360_SERVER và S360_CHECK_KEY trong shell của bạn trước khi chạy s360 check.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Chỉ hiển thị một lần</value>
+  </data>
+  <data name="Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline." xml:space="preserve">
+    <value>Lưu S360_CHECK_KEY dưới dạng biến CI/CD được che và chạy xác minh phụ thuộc trên mọi pipeline.</value>
+  </data>
+  <data name="Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Lưu trữ bí mật này trong các biến bị che (masked) của CI/CD hoặc trình quản lý mật khẩu. Không bao giờ đưa khóa vào URL, kiểm soát mã nguồn hoặc nhật ký.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Tổng số cuộc gọi</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Chìa khóa API mới của bạn</value>
+  </data>
+
+</root>

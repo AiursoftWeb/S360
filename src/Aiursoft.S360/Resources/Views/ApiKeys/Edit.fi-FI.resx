@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 vuosi</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 vuotta</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 vuotta</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 päivää</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>Salli tuotantopohjaraportit</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>Takaisin API-avaimiin</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>Perusviiva-raportointi edellyttää myös nykyistä tuotantoperusviivalupaasi.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Luo API-avain</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Luotu</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>Poista käytöstä keskeyttääksesi tämän avaimen toiminnan tilapäisesti ilman, että se poistetaan.</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>Muokkaa API-avainta</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>Vanheneminen (UTC)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Vanhentumisaika</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Vanhentumisaika on pakollinen ja ei voi ylittää 100 vuotta nykyhetkestä.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Ystävällinen nimi</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>Avain tiedot</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Avainetuli</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>Avainyhteenveto</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>Avaimen nimi</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Viimeksi käytetty</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ei koskaan</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>Tarkistusavaimilla ei voi julkaista tuotannon vertailutasotietoja. Vertailutason raportointi edellyttää myös, että sinulla on tällä hetkellä oikeus tuotannon vertailutasoon.</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>Tallenna</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Tallenna muutokset</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>Tallennus säilyttää saman avaimen. Putkistot ja CLI-asiakkaat eivät tarvitse uusia todennustietoja.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Kutsujen kokonaismäärä</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>Päivitä avaimen metatiedot, käyttötila, alue tai vanhentumisaika ilman salaisuuden kiertämistä.</value>
   </data>
 
 </root>

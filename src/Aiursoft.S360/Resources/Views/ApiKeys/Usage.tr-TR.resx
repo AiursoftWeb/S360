@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API Anahtarı Oluşturuldu!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Authenticate direct HTTP requests to /api/check using the X-S360-Key request header." xml:space="preserve">
+    <value>/api/check adresine yapılan doğrudan HTTP isteklerini X-S360-Key istek başlığı kullanarak kimlik doğrulayın.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API Anahtarlarına Dön</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Panoya kopyalandı.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Kopyalama başarısız oldu. Lütfen manuel olarak kopyalayın.</value>
+  </data>
+  <data name="Direct HTTP API (curl)" xml:space="preserve">
+    <value>Doğrudan HTTP API (curl)</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Devre Dışı</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Süresi Doldu</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Son Kullanma Tarihi</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Yakında Son Kullanma Tarihi Dolacak</value>
+  </data>
+  <data name="GitLab CI Pipeline" xml:space="preserve">
+    <value>GitLab CI Hattı</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Anahtar Öneki</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Son Kullanım</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Asla</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Lütfen yeni API anahtarınızı şimdi kopyalayın. Tekrar göremeyeceksiniz!</value>
+  </data>
+  <data name="Production Baseline" xml:space="preserve">
+    <value>Üretim Taban Çizgisi</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Yalnızca İnceleme</value>
+  </data>
+  <data name="S360 CLI Quickstart" xml:space="preserve">
+    <value>S360 CLI Hızlı Başlangıç</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Anahtarı elle seçip kopyalayın.</value>
+  </data>
+  <data name="Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI." xml:space="preserve">
+    <value>Bu anahtarı, S360 CLI için X-S360-Key başlığında veya S360_CHECK_KEY ortam değişkeni üzerinden gönderin.</value>
+  </data>
+  <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
+    <value>s360 check çalıştırmadan önce S360_SERVER ve S360_CHECK_KEY değerlerini kabuğunuza (shell) tanımlayın.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Bir Kez Gösterildi</value>
+  </data>
+  <data name="Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline." xml:space="preserve">
+    <value>S360_CHECK_KEY değerini maskelenmiş bir CI/CD değişkeni olarak saklayın ve her boru hattında bağımlılık doğrulaması çalıştırın.</value>
+  </data>
+  <data name="Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Bu sırrı CI/CD maskeli değişkenlerinizde veya parola yöneticinizde saklayın. Anahtarları asla URL&apos;lerde, kaynak kodu denetiminde veya günlüklerde bulundurmaktan kaçının.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Toplam Çağrı</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Yeni API Anahtarınız</value>
+  </data>
+
+</root>

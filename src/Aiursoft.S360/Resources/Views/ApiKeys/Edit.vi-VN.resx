@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 Năm</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 Năm</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 Năm</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 Ngày</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>Cho phép báo cáo đường cơ sở sản xuất</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>Quay lại danh sách khóa API</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>Báo cáo baseline cũng yêu cầu quyền baseline sản xuất hiện tại của bạn.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Tạo API Key</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Đã tạo</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>Tắt để tạm dừng khóa này mà không xóa nó.</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>Chỉnh sửa khóa API</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>Thời gian hết hạn (UTC)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Thời gian hết hạn</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Thời gian hết hạn là bắt buộc và không được vượt quá 100 năm kể từ bây giờ.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Tên thân thiện</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>Chi tiết khóa</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Tiền tố khóa</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>Tóm tắt khóa</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>Tên khóa</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Lần sử dụng cuối</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Chưa bao giờ</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>Khóa xem xét không thể xuất bản cơ sở chuẩn sản xuất. Báo cáo cơ sở chuẩn cũng yêu cầu quyền cơ sở chuẩn sản xuất hiện tại của bạn.</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>Lưu</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Lưu thay đổi</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>Lưu giữ sẽ giữ nguyên khóa. Các pipeline và client CLI không cần phải cập nhật thông tin xác thực của chúng.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Tổng số lần gọi</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>Cập nhật thông tin mô tả, trạng thái bật/tắt, phạm vi hoặc thời gian hết hạn của khóa mà không cần xoay vòng bí mật.</value>
   </data>
 
 </root>

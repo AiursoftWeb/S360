@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>API-nycklar</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API-nyckel återskaffad.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API-nyckel uppdaterad.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API-nycklar paginering</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Åtgärder</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktiva nycklar</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alla</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>Automatisera leveranskedjekontroller med personliga API-nycklar</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Rensa filter</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Stäng</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sortera kolumn</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Skapa API-nyckel</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Skapa ny nyckel</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Skapa din första nyckel</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>Skapa en personlig API-nyckel för att autentisera S360 CLI eller CI-pipelines med hjälp av X-S360-Key eller S360_CHECK_KEY.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Skapad</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>Ta bort</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Inaktiverad</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Redigera</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>Aktiverad</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Utgången</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>Utgångna / Inaktiverade</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Förfaller</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Utgår snart</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Snart utgående</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrera efter status</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>Nycklar tillhör ditt konto. Om du tar bort din API-tillgång eller låser ditt konto inaktiveras också dina nycklar. Tider visas i din lokala tidszon.</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>Nycklar tillhör ditt konto; om du tar bort din API-tillgång eller låser ditt konto inaktiveras de också. För att rotera en nyckel utan driftstopp, skapa en ersättare, uppdatera din integration och ta sedan bort den gamla nyckeln.</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>Senast använd</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>Hantera personliga S360-checkautentiseringsuppgifter för CI-pipelines, S360 CLI och HTTP API-anrop.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Flest anrop</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Namn</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Namn / Nyckel</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>Ny API-nyckel</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Nyast först</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Nästa</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Inga API-nycklar matchar ditt aktuella filter.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Föregående</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>Produktionsbaseline</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Senast använda</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Endast granskning</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Sök API-nycklar</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Sök namn eller prefix...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>Skicka nyckeln med X-S360-Key eller ställ in S360_CHECK_KEY för CLI:en. Inkludera aldrig nycklar i URL:er, versionshantering eller loggar.</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortera API-nycklar</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Utgår</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>Denna nyckel visas endast en gång. Spara den i din privata konfiguration.</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>För att rotera en nyckel, skapa en ny, uppdatera din integration och verifiera att den fungerar, ta sedan bort den gamla nyckeln. Befintliga nycklar fortsätter att fungera under övergången.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Totalt antal anrop</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Användning</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Dina API-nycklar</value>
   </data>
 
 </root>

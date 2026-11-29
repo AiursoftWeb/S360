@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 年</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 年</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 年</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 天</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>允许发布生产基线报告</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>返回 API 密钥</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>基线报告还需要您当前的生产基线权限。</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>创建 API 密钥</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>创建时间</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>禁用可临时暂停此密钥，而无需将其删除。</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>编辑 API 密钥</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>到期时间（UTC）</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>过期时间</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>必须设置过期时间，且不能超过当前时间 100 年。</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>友好名称</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>密钥详情</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>密钥前缀</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>密钥摘要</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>密钥名称</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>最后使用</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>从未</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>审查密钥无法发布生产基线。基线报告还需要您当前拥有生产基线权限。</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>保存</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>保存更改</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>保存后密钥保持不变。管道和 CLI 客户端无需更新其凭据。</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>总调用次数</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>在不轮换密钥的情况下，更新密钥的元数据、启用状态、作用域或过期时间。</value>
   </data>
 
 </root>

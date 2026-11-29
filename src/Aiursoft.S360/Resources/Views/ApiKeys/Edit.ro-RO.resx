@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 an</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 Ani</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 de ani</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 de zile</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>Permite rapoartele de bază de producție</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>Înapoi la cheile API</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>Raportarea bazelinelor necesită, de asemenea, permisiunea dvs. actuală de bazelină de producție.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anulare</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Creare cheie API</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Creat</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>Dezactivați pentru a pune temporar această cheie în pauză fără a o șterge.</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>Editează cheia API</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>Expirare (UTC)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Timp de expirare</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Expirarea este obligatorie și nu poate depăși 100 de ani de la data curentă.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Denumire prietenoasă</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>Detalii cheie</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefix cheie</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>Rezumat cheie</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>Numele cheii</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Ultima utilizare</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Niciodată</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>Cheile de analiză nu pot publica liniile de bază de producție. Raportarea liniilor de bază necesită, de asemenea, permisiunea dvs. actuală pentru liniile de bază de producție.</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>Salvează</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Salvează modificările</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>Salvarea păstrează aceeași cheie. Pipeline-urile și clienții CLI nu trebuie să își actualizeze credențialele.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Număr total de apeluri</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>Actualizați metadatele cheii, starea de activare, domeniul sau data expirării, fără a roti secretul.</value>
   </data>
 
 </root>

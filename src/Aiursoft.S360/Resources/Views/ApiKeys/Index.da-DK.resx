@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>API-nøgler</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API-nøgle tilbagekaldt.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API-nøgle opdateret.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API-nøgler paginering</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Handlinger</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktive nøgler</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>Automatisér leverandørkæde-tjek med personlige API-nøgler</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Ryd filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Kolonne-sortering</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Opret API-nøgle</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Opret ny nøgle</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Opret din første nøgle</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>Opret en personlig API-nøgle til at godkende S360 CLI eller CI-pipelines ved hjælp af X-S360-Key eller S360_CHECK_KEY.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Oprettet</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>Slet</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Deaktiveret</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Rediger</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>Aktiveret</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Udløbet</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>Udløbet / Deaktiveret</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Udløber</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Udløber snart</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Udløber først</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrér efter status</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>Nøglerne er knyttet til din konto. Hvis du fjerner din API-tilladelse eller låser din konto, deaktiveres dine nøgler også. Tidspunkter vises i din lokale tidszone.</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>Nøgler tilhører din konto; fjernelse af din API-tilladelse eller låsning af din konto deaktiverer dem også. For at rotere en nøgle uden nedetid, opret en erstatning, opdater din integration og slet derefter den gamle nøgle.</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>Sidst brugt</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>Administrer personlige S360-checktilladelser til CI-pipelines, S360 CLI og HTTP-API-anmodninger.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Flest opkald</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Navn</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Navn / Nøgle</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>Ny API-nøgle</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Nyeste først</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Næste</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Ingen API-nøgler matcher dit aktuelle filter.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Forrige</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>Produktionsbaseline</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Senest anvendt</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Kun gennemgang</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Søg API-nøgler</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Søg på navn eller prefix...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>Send nøglen med X-S360-Key, eller angiv S360_CHECK_KEY til CLI&apos;en. Medtag aldrig nøgler i URL&apos;er, versionsstyring eller logfiler.</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortér API-nøgler</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Udløber</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>Denne nøgle vises kun én gang. Gem den i din private konfiguration.</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>Hvis du vil udskifte en nøgle, skal du oprette en ny, opdatere din integration og kontrollere, at den fungerer, og derefter slette den gamle nøgle. Eksisterende nøgler fortsætter med at fungere under overgangen.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Samlede opkald</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Brug</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Dine API-nøgler</value>
   </data>
 
 </root>

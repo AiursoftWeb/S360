@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="1 Day" xml:space="preserve">
+    <value>يوم واحد</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>شهر واحد</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>أسبوع واحد</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>سنة واحدة</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 سنوات</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 سنوات</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>اسم يساعدك على تحديد مكان استخدام هذا المفتاح.</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
+    <value>السماح بتقارير خط الأساس الإنتاجي</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>إنشاء مفتاح API جديد</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>انتهاء الصلاحية</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>الاسم الوصفي</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>توليد المفتاح</value>
+  </data>
+  <data name="Generate a personal credential for S360 CLI checks, CI pipelines, or HTTP API requests." xml:space="preserve">
+    <value>أنشئ بيانات اعتماد شخصية لفحوصات S360 CLI، وخطوط CI، أو طلبات HTTP API.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>تنتهي صلاحية المفاتيح تلقائيًا (بحد أقصى 100 سنوات). يمكنك تعديل وقت انتهاء الصلاحية لاحقًا دون الحاجة إلى تدوير المفتاح.</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>تفاصيل المفتاح الجديد</value>
+  </data>
+  <data name="Review keys cannot publish production baselines. Leave unchecked for PR or merge-request checks." xml:space="preserve">
+    <value>لا يمكن مفاتيح المراجعة نشر الخطوط الأساسية للإنتاج. اتركه غير محدد للفحوصات الخاصة بطلبات السحب أو طلبات الدمج.</value>
+  </data>
+  <data name="Your account does not currently hold the production baseline permission, so this key will be review-only." xml:space="preserve">
+    <value>لا تتمتع حسابك حاليًا بإذن خط الأساس للإنتاج، لذلك ستكون هذه المفتاح للمراجعة فقط.</value>
+  </data>
+  <data name="e.g. GitLab CI Runner, Release Baseline Bot" xml:space="preserve">
+    <value>مثال: GitLab CI Runner، روبوت إصدار الأساس</value>
+  </data>
+
+</root>

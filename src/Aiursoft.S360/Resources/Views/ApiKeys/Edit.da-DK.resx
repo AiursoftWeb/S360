@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 år</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 år</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 år</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 dage</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>Tillad produktion baseline-rapporter</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>Tilbage til API-nøgler</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>Baseline-rapportering kræver også din aktuelle produktionsbaseline-tilladelse.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Opret API-nøgle</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Oprettet</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>Deaktiver for midlertidigt at sætte denne nøgle på pause uden at slette den.</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>Rediger API-nøgle</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>Udløbsdato (UTC)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Udløbstid</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Udløb er påkrævet og kan ikke overstige 100 år fra nu.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Vennligt navn</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>Nøgleoplysninger</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Nøglepræfiks</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>Nøgleoversigt</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>Nøgle navn</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Sidst brugt</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Aldrig</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>Review-nøgler kan ikke publicere produktionsbaser. Rapportering af baselines kræver også din nuværende tilladelse til produktionsbaser.</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>Gem</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Gem ændringer</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>Ved gemming bevares den samme nøgle. Pipelines og CLI-klienter behøver ikke at opdatere deres legitimationsoplysninger.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Samlede opkald</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>Opdater nøglemetadata, aktiveret status, omfang eller udløbstidspunkt uden at rotere hemmeligheden.</value>
   </data>
 
 </root>

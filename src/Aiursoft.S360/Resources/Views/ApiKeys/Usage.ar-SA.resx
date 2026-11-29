@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>تم إنشاء مفتاح API!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Authenticate direct HTTP requests to /api/check using the X-S360-Key request header." xml:space="preserve">
+    <value>قم بمصادقة طلبات HTTP المباشرة إلى /api/check باستخدام ترويسة الطلب X-S360-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>العودة إلى مفاتيح API</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>تم النسخ إلى الحافظة.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>نسخ</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>فشل النسخ. يرجى النسخ يدويًا.</value>
+  </data>
+  <data name="Direct HTTP API (curl)" xml:space="preserve">
+    <value>واجهة HTTP المباشرة (curl)</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>معطل</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>منتهي الصلاحية</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>تنتهي صلاحيته</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>قريب الانتهاء</value>
+  </data>
+  <data name="GitLab CI Pipeline" xml:space="preserve">
+    <value>خط أنابيب GitLab CI</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>بادئة المفتاح</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>آخر استخدام</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>أبداً</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>يرجى نسخ مفتاح API الجديد الخاص بك الآن. لن تتمكن من رؤيته مرة أخرى!</value>
+  </data>
+  <data name="Production Baseline" xml:space="preserve">
+    <value>خط الأساس للإنتاج</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>مراجعة فقط</value>
+  </data>
+  <data name="S360 CLI Quickstart" xml:space="preserve">
+    <value>بدء استخدام S360 CLI بسرعة</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>حدد المفتاح وانسخه يدويًا.</value>
+  </data>
+  <data name="Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI." xml:space="preserve">
+    <value>أرسل هذا المفتاح في ترويسة X-S360-Key أو عبر متغير البيئة S360_CHECK_KEY لواجهة سطر أوامر S360.</value>
+  </data>
+  <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
+    <value>اضبط S360_SERVER وS360_CHECK_KEY في shell الخاص بك قبل تشغيل s360 check.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>يظهر مرة واحدة</value>
+  </data>
+  <data name="Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline." xml:space="preserve">
+    <value>احفظ S360_CHECK_KEY كمتغير CI/CD مقنّع وشغّل التحقق من التبعيات في كل خط أنابيب.</value>
+  </data>
+  <data name="Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs." xml:space="preserve">
+    <value>احفظ هذا السر في متغيرات CI/CD المقنّعة أو مدير كلمات المرور. لا تدرج المفاتيح أبدًا في عناوين URL أو أنظمة التحكم في المصادر أو السجلات.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>إجمالي المكالمات</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>مفتاح API الجديد الخاص بك</value>
+  </data>
+
+</root>

@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>API Anahtarları</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API anahtarı iptal edildi.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API anahtarı güncellendi.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>API anahtarları sayfalama</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>İşlemler</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktif Anahtarlar</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>Kişisel API anahtarlarıyla tedarik zinciri denetimlerini otomatikleştirin</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Filtreleri Temizle</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sütun Sıralaması</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>API Anahtarı Oluştur</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Yeni Anahtar Oluştur</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>İlk Anahtarınızı Oluşturun</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>S360 CLI veya CI hatlarını X-S360-Key veya S360_CHECK_KEY kullanarak kimlik doğrulamak için kişisel bir API anahtarı oluşturun.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Oluşturuldu</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>Sil</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Devre Dışı</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Düzenle</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>Etkin</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Süresi Dolmuş</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>Süresi Dolan / Devre Dışı</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Son kullanma tarihi</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Yakında Süresi Dolacak</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>En Yakın Süresi Dolacak</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Duruma göre filtrele</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>Anahtarlar hesabınıza bağlıdır. API izniniz kaldırılırsa veya hesabınız kilitlenirse anahtarlarınız da devre dışı kalır. Saatler yerel saat diliminizde gösterilir.</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>Anahtarlar hesabınıza aittir; API izninizin kaldırılması veya hesabınızın kilitlenmesi onları da devre dışı bırakır. Kesinti olmadan bir anahtarı döndürmek için bir yedek oluşturun, entegrasyonunuzu güncelleyin ve ardından eski anahtarı silin.</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>Son kullanım</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>CI boru hatları, S360 CLI ve HTTP API istekleri için kişisel S360 denetim kimlik bilgilerini yönetin.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>En Çok Çağrı</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Ad</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Ad / Anahtar</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Asla</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>Yeni API Anahtarı</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>En Yeniler Önce</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Sonraki</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Geçerli filtrenizle eşleşen API anahtarı yok.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Önceki</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>Üretim referans noktası</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Son Kullanılan</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Yalnızca İnceleme</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>API anahtarlarını ara</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Ad veya önek ara...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>Anahtarı X-S360-Key ile gönderin veya CLI için S360_CHECK_KEY&apos;yi ayarlayın. Asla anahtarları URL&apos;lerde, kaynak kontrolünde veya günlüklerde kullanmayın.</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>API anahtarlarını sırala</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Durum / Son Kullanma</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>Bu anahtar yalnızca bir kez görüntülenir. Özel yapılandırmanızda saklayın.</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>Bir anahtarı döndürmek için, başka bir anahtar oluşturun, entegrasyonunuzu güncelleyin ve çalıştığını doğrulayın, ardından eski anahtarı silin. Geçiş sırasında mevcut anahtarlar çalışmaya devam eder.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Toplam Çağrılar</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Kullanım</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>API Anahtarlarınız</value>
   </data>
 
 </root>

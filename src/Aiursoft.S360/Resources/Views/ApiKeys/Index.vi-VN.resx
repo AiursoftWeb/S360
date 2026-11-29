@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>Khóa API</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>Đã thu hồi khóa API.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Đã cập nhật khóa API.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Phân trang khóa API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Thao tác</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Khóa đang hoạt động</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>Tự động hóa kiểm tra chuỗi cung ứng với khóa API cá nhân</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Xóa bộ lọc</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sắp xếp cột</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Tạo khóa API</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Tạo khóa mới</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Tạo Chìa Khóa Đầu Tiên Của Bạn</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>Tạo một khóa API cá nhân để xác thực S360 CLI hoặc các pipeline CI bằng X-S360-Key hoặc S360_CHECK_KEY.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Đã tạo</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>Xóa</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Bị vô hiệu</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Chỉnh sửa</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>Đã bật</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Đã hết hạn</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>Đã hết hạn / Đã vô hiệu hóa</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Ngày hết hạn</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Sắp hết hạn</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Hết hạn sớm nhất</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Lọc theo trạng thái</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>Các khóa thuộc về tài khoản của bạn. Việc thu hồi quyền sử dụng API hoặc khóa tài khoản cũng sẽ vô hiệu hóa các khóa của bạn. Thời gian được hiển thị theo múi giờ địa phương của bạn.</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>Khóa thuộc về tài khoản của bạn; việc xóa quyền API hoặc khóa tài khoản cũng sẽ vô hiệu hóa chúng. Để xoay vòng một khóa mà không gây gián đoạn, hãy tạo một khóa thay thế, cập nhật tích hợp của bạn, sau đó xóa khóa cũ.</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>Lần cuối sử dụng</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>Quản lý thông tin xác thực kiểm tra S360 cá nhân cho các pipeline CI, CLI S360 và các yêu cầu API HTTP.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Nhiều lượt gọi nhất</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Tên</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Tên / Khóa</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Chưa bao giờ</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>Chìa khóa API mới</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Mới nhất trước</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Không có khóa API nào khớp với bộ lọc hiện tại của bạn.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Trước</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>Mốc chuẩn môi trường sản xuất</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Đã dùng gần đây</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Chỉ xem xét</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Tìm kiếm API keys</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Tìm kiếm tên hoặc tiền tố...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>Gửi khóa qua X-S360-Key hoặc đặt S360_CHECK_KEY cho CLI. Không bao giờ đưa khóa vào URL, hệ thống quản lý mã nguồn hoặc nhật ký.</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sắp xếp khóa API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Trạng thái / Hết hạn</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>Khóa này chỉ được hiển thị một lần. Hãy lưu khóa trong cấu hình riêng tư của bạn.</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>Để xoay vòng khóa, hãy tạo khóa mới, cập nhật tích hợp của bạn và xác minh rằng khóa hoạt động, sau đó xóa khóa cũ. Các khóa hiện có vẫn tiếp tục hoạt động trong quá trình chuyển đổi.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Tổng số cuộc gọi</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Lượt sử dụng</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Khóa API của bạn</value>
   </data>
 
 </root>

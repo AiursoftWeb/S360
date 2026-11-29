@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 वर्ष</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 वर्ष</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 वर्ष</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 दिन</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>उत्पादन बेसलाइन रिपोर्ट की अनुमति दें</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>एपीआई कुंजियों पर वापस जाएँ</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>बेसलाइन रिपोर्टिंग के लिए आपके वर्तमान प्रोडक्शन बेसलाइन अनुमतियों की भी आवश्यकता होती है।</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>रद्द करें</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>एपीआई कुंजी बनाएं</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>निर्मित</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>इसे अक्षम करें ताकि इसे हटाने के बिना अस्थायी रूप से रोक सकें।</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>API कुंजी संपादित करें</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>समाप्ति (यूटीसी)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>समाप्ति समय</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>समाप्ति आवश्यक है और यह वर्तमान समय से 100 वर्षों से अधिक नहीं हो सकती।</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>अनुकूल नाम</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>की विवरण</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>की प्रीफिक्स</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>की सारांश</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>कुंजी का नाम</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>अंतिम उपयोग</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>कभी नहीं</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>समीक्षा कुंजियाँ प्रोडक्शन बेसलाइन प्रकाशित नहीं कर सकतीं। बेसलाइन रिपोर्टिंग के लिए आपकी मौजूदा प्रोडक्शन बेसलाइन अनुमति भी आवश्यक है।</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>सहेजें</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>परिवर्तन सहेजें</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>सहेजने पर वही की बनी रहती है। पाइपलाइन और CLI क्लाइंट को अपने क्रेडेंशियल अपडेट करने की आवश्यकता नहीं है।</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>कुल कॉल</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>की मेटाडेटा, सक्षम स्थिति, दायरा, या समाप्ति समय को रीसेट किए बिना अपडेट करें।</value>
   </data>
 
 </root>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Kunci API Dibuat!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Authenticate direct HTTP requests to /api/check using the X-S360-Key request header." xml:space="preserve">
+    <value>Autentikasi permintaan HTTP langsung ke /api/check menggunakan header permintaan X-S360-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Kembali ke API Keys</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Disalin ke papan klip.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Gagal menyalin. Silakan salin secara manual.</value>
+  </data>
+  <data name="Direct HTTP API (curl)" xml:space="preserve">
+    <value>API HTTP Langsung (curl)</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Nonaktif</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Ubah</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Kedaluwarsa</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Berlaku Hingga</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Segera Kedaluwarsa</value>
+  </data>
+  <data name="GitLab CI Pipeline" xml:space="preserve">
+    <value>GitLab CI Pipeline</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Awalan Kunci</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Terakhir Digunakan</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Tidak Pernah</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Silakan salin kunci API baru Anda sekarang. Anda tidak akan dapat melihatnya lagi!</value>
+  </data>
+  <data name="Production Baseline" xml:space="preserve">
+    <value>Baseline Produksi</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Hanya Tinjauan</value>
+  </data>
+  <data name="S360 CLI Quickstart" xml:space="preserve">
+    <value>S360 CLI Quickstart</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Pilih dan salin kunci secara manual.</value>
+  </data>
+  <data name="Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI." xml:space="preserve">
+    <value>Kirim kunci ini di header X-S360-Key atau melalui variabel lingkungan S360_CHECK_KEY untuk S360 CLI.</value>
+  </data>
+  <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
+    <value>Setelkan S360_SERVER dan S360_CHECK_KEY di shell Anda sebelum menjalankan s360 check.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Ditampilkan Sekali</value>
+  </data>
+  <data name="Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline." xml:space="preserve">
+    <value>Simpan S360_CHECK_KEY sebagai variabel CI/CD yang disamarkan dan jalankan verifikasi dependensi di setiap pipeline.</value>
+  </data>
+  <data name="Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Simpan rahasia ini dalam variabel tersembunyi CI/CD Anda atau manajer kata sandi. Jangan pernah menyertakan kunci dalam URL, kontrol sumber, atau log.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total Panggilan</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>API Key Baru Anda</value>
+  </data>
+
+</root>

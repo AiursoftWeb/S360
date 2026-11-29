@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Cheia API creată!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Activ</value>
+  </data>
+  <data name="Authenticate direct HTTP requests to /api/check using the X-S360-Key request header." xml:space="preserve">
+    <value>Autentificați cererile HTTP directe către /api/check folosind antetul de cerere X-S360-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Înapoi la cheile API</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Copiat în clipboard.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiere</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Copia a eșuat. Vă rugăm să copiați manual.</value>
+  </data>
+  <data name="Direct HTTP API (curl)" xml:space="preserve">
+    <value>API HTTP direct (curl)</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Dezactivat</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Editare</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expirat</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Expiră</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Expiră curând</value>
+  </data>
+  <data name="GitLab CI Pipeline" xml:space="preserve">
+    <value>Pipeline GitLab CI</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefix cheie</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Ultima utilizare</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Niciodată</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Vă rugăm să copiați noua cheie API acum. Nu o veți mai putea vedea!</value>
+  </data>
+  <data name="Production Baseline" xml:space="preserve">
+    <value>Linia de bază de producție</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Doar verificare</value>
+  </data>
+  <data name="S360 CLI Quickstart" xml:space="preserve">
+    <value>S360 CLI – Început rapid</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Selectați și copiați cheia manual.</value>
+  </data>
+  <data name="Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI." xml:space="preserve">
+    <value>Trimiteți această cheie în antetul X-S360-Key sau prin variabila de mediu S360_CHECK_KEY pentru S360 CLI.</value>
+  </data>
+  <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
+    <value>Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Afișat o singură dată</value>
+  </data>
+  <data name="Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline." xml:space="preserve">
+    <value>Salvați S360_CHECK_KEY ca o variabilă CI/CD mascată și rulați verificarea dependențelor la fiecare pipeline.</value>
+  </data>
+  <data name="Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Salvați această cheie secretă în variabilele mascate CI/CD sau într-un manager de parole. Nu includeți niciodată chei în URL-uri, controlul surselor sau în jurnale.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total apeluri</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Cheia dvs. nouă de API</value>
+  </data>
+
+</root>

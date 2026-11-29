@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Expiration must be in the future." xml:space="preserve">
+      <data name="Expiration cannot be more than 100 years from now." xml:space="preserve">
+    <value>到期日不能超過由現在起100年。</value>
+  </data>
+  <data name="Expiration must be in the future." xml:space="preserve">
     <value>過期時間必須是未來時間。</value>
   </data>
 

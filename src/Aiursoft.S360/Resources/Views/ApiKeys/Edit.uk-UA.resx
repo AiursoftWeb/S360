@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 рік</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 років</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 років</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 днів</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>Дозволити звіти про базові лінії виробництва</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>Повернутися до API-ключів</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>Звітування базових ліній також вимагає вашого поточного дозволу на базову лінію продукції.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Створити ключ API</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Створено</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>Вимкніть, щоб тимчасово призупинити цю ключ без його видалення.</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>Редагувати ключ API</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>Термін дії (UTC)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Час закінчення дії</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>Час закінчення дії є обов&apos;язковим і не може перевищувати 100 років від поточної дати.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Зручна назва</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>Деталі ключа</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Префікс ключа</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>Зведення про ключ</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>Назва ключа</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Останнє використання</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Ніколи</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>Ключі перегляду не можуть оприлюднювати продуктивні базові лінії. Звітність щодо базових ліній також вимагає вашої поточної дозволу на продуктивні базові лінії.</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>Зберегти</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Зберегти зміни</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>Збереження зберігає той самий ключ. Конвеєрам та клієнтам CLI не потрібно оновлювати їхні облікові дані.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Загальна кількість викликів</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>Оновіть метадані ключа, статус увімкнення, область дії або час завершення дії без ротації секрету.</value>
   </data>
 
 </root>

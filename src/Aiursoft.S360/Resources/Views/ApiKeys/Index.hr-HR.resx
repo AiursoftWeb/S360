@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>API ključevi</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>API ključ je opozvan.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>API ključ je ažuriran.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paginacija API ključeva</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Radnje</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktivno</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Aktivni ključevi</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Sve</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>Automatizirajte provjere lanca opskrbe s osobnim API ključevima</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Očisti filtre</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zatvori</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Sortiranje stupaca</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Kreiraj API ključ</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Kreiraj novi ključ</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Izradite svoj prvi ključ</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>Stvorite osobni API ključ za autentifikaciju S360 CLI-a ili CI cijevi koristeći X-S360-Key ili S360_CHECK_KEY.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Kreirano</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>Obriši</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Onemogućeno</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Uredi</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>Omogućeno</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Isteklo</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>Isteklo / Onemogućeno</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Istječe</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Uskoro istječe</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Najskorije istječe</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtriraj po statusu</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>Ključevi pripadaju vašem računu. Uklanjanje vaše API dozvole ili zaključavanje računa također onemogućuje vaše ključeve. Vremena se prikazuju u vašoj lokalnoj vremenskoj zoni.</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>Ključevi pripadaju vašem računu; uklanjanje vaše API dozvole ili zaključavanje računa također ih onemogućuje. Da biste zamijenili ključ bez prekida, stvorite zamjenski ključ, ažurirajte svoju integraciju, a zatim obrišite stari ključ.</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>Zadnje korišteno</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>Upravljajte osobnim S360 vjerodajnicama za provjeru u CI pipelineovima, S360 CLI alatu i HTTP API zahtjevima.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Najviše poziva</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Naziv</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Naziv / Ključ</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nikada</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>Novi API ključ</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Najnovije prvo</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Dalje</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Nijedan API ključ ne odgovara vašem trenutnom filtru.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Prethodna</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>Producijska početna verzija</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Nedavno korišteno</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Samo pregled</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Pretraži API ključeve</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Pretraži naziv ili prefiks...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>Pošaljite ključ pomoću X-S360-Key ili postavite S360_CHECK_KEY za CLI. Nikada ne uključujte ključeve u URL-ove, izvorni kod ili dnevnik.</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Sortiraj API ključeve</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Status / Istječe</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>Ovaj ključ se prikazuje samo jednom. Sačuvajte ga u svojoj privatnoj konfiguraciji.</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>Za rotaciju ključa, kreirajte novi, ažurirajte svoju integraciju i provjerite radi li, zatim obrišite stari ključ. Postojeći ključovi nastavljaju raditi tijekom prijelaza.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Ukupni pozivi</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Korištenje</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>Vaši API ključevi</value>
   </data>
 
 </root>

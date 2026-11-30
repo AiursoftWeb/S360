@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>คีย์ API</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>ยกเลิก API key แล้ว</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>อัปเดต API key แล้ว</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>การนำทางหน้าของคีย์ API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>การดำเนินการ</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>คีย์ที่ใช้งานอยู่</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>ทั้งหมด</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>อัตโนมัติตรวจสอบห่วงโซ่อุปทานด้วยคีย์ API ส่วนตัว</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>ล้างตัวกรอง</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>ปิด</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>การเรียงลำดับคอลัมน์</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>สร้างคีย์ API</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>สร้างคีย์ใหม่</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>สร้างคีย์แรกของคุณ</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>สร้างคีย์ API ส่วนตัวเพื่อรับรองความถูกต้องของ S360 CLI หรือ CI pipelines โดยใช้ X-S360-Key หรือ S360_CHECK_KEY</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>สร้างเมื่อ</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>ลบ</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>ถูกปิดใช้งาน</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>แก้ไข</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>เปิดใช้งาน</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>หมดอายุ / ปิดใช้งาน</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>วันหมดอายุ</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>ใกล้หมดอายุ</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>หมดอายุเร็วที่สุด</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>กรองตามสถานะ</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>คีย์ (Keys) เป็นของคุณในบัญชีของคุณ การเพิกถอนสิทธิ์ API หรือการล็อกบัญชีของคุณจะทำให้คีย์ของคุณหยุดทำงานด้วย เวลาที่แสดงจะเป็นตามเขตเวลาของคุณ</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>คีย์เป็นส่วนหนึ่งของบัญชีของคุณ; การลบสิทธิ์ API หรือการล็อกบัญชีของคุณจะส่งผลให้คีย์เหล่านั้นถูกปิดใช้งานเช่นกัน หากต้องการหมุนเวียนคีย์โดยไม่มีการหยุดทำงาน ให้สร้างคีย์ทดแทน อัปเดตการเชื่อมต่อระบบของคุณ แล้วลบคีย์เดิม</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>ใช้ล่าสุด</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>จัดการข้อมูลรับรองการตรวจสอบ S360 ส่วนตัวสำหรับ CI pipelines, S360 CLI และคำขอ HTTP API</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>จำนวนการเรียกใช้มากที่สุด</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>ชื่อ</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>ชื่อ / คีย์</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>ไม่เคย</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>คีย์ API ใหม่</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>ล่าสุดก่อน</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>ถัดไป</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>ไม่มีคีย์ API ที่ตรงกับตัวกรองปัจจุบันของคุณ</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>ก่อนหน้า</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>เกณฑ์พื้นฐานสำหรับใช้งานจริง</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>ใช้งานล่าสุด</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>เฉพาะการตรวจสอบ</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>ค้นหา API keys</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>ค้นหาชื่อหรือคำนำหน้า...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>ส่งคีย์โดยใช้ X-S360-Key หรือตั้งค่า S360_CHECK_KEY สำหรับ CLI ห้ามรวมคีย์ไว้ใน URL การควบคุมเวอร์ชัน หรือบันทึกข้อมูล</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>เรียงลำดับคีย์ API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>สถานะ / วันหมดอายุ</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>คีย์นี้จะแสดงเพียงครั้งเดียว โปรดบันทึกไว้ในการตั้งค่าส่วนตัวของคุณ</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>ในการหมุนคีย์ ให้สร้างคีย์ใหม่ อัปเดตการเชื่อมต่อของคุณและตรวจสอบว่าทำงานได้ จากนั้นลบคีย์เก่า คีย์ที่มีอยู่จะยังคงทำงานได้ตามปกติระหว่างช่วงเปลี่ยนผ่าน</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>จำนวนการเรียกทั้งหมด</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>การใช้งาน</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>คีย์ API ของคุณ</value>
   </data>
 
 </root>

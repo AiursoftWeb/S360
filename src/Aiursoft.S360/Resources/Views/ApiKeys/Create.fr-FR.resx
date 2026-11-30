@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="1 Day" xml:space="preserve">
+    <value>1 jour</value>
+  </data>
+  <data name="1 Month" xml:space="preserve">
+    <value>1 mois</value>
+  </data>
+  <data name="1 Week" xml:space="preserve">
+    <value>1 semaine</value>
+  </data>
+  <data name="1 Year" xml:space="preserve">
+    <value>1 an</value>
+  </data>
+  <data name="10 Years" xml:space="preserve">
+    <value>10 ans</value>
+  </data>
+  <data name="100 Years" xml:space="preserve">
+    <value>100 ans</value>
+  </data>
+  <data name="A name to help you identify where this key is used." xml:space="preserve">
+    <value>Un nom pour vous aider à identifier l&apos;endroit où cette clé est utilisée.</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
+    <value>Autoriser les rapports de référence de production</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Create New API Key" xml:space="preserve">
+    <value>Créer une nouvelle clé API</value>
+  </data>
+  <data name="Expiration" xml:space="preserve">
+    <value>Expiration</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Nom d’affichage</value>
+  </data>
+  <data name="Generate Key" xml:space="preserve">
+    <value>Générer la clé</value>
+  </data>
+  <data name="Generate a personal credential for S360 CLI checks, CI pipelines, or HTTP API requests." xml:space="preserve">
+    <value>Générer un identifiant personnel pour les vérifications S360 CLI, les pipelines CI ou les requêtes API HTTP.</value>
+  </data>
+  <data name="Keys expire automatically (maximum 100 years). You can adjust the expiration time later without rotating the key." xml:space="preserve">
+    <value>Les clés expirent automatiquement (100 ans maximum). Vous pouvez ajuster la durée d&apos;expiration ultérieurement sans faire pivoter la clé.</value>
+  </data>
+  <data name="New Key Details" xml:space="preserve">
+    <value>Détails de la nouvelle clé</value>
+  </data>
+  <data name="Review keys cannot publish production baselines. Leave unchecked for PR or merge-request checks." xml:space="preserve">
+    <value>Les clés de revue ne peuvent pas publier des lignes de base de production. Laissez non coché pour les vérifications de PR ou de demande de fusion.</value>
+  </data>
+  <data name="Your account does not currently hold the production baseline permission, so this key will be review-only." xml:space="preserve">
+    <value>Votre compte ne dispose actuellement pas de l&apos;autorisation de référence de production, cette clé sera donc en lecture seule.</value>
+  </data>
+  <data name="e.g. GitLab CI Runner, Release Baseline Bot" xml:space="preserve">
+    <value>p. ex. GitLab CI Runner, Bot de référence de version</value>
+  </data>
+
+</root>

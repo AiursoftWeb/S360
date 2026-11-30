@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>APIキー</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>APIキーが無効化されました。</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>APIキーが更新されました。</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>APIキーのページネーション</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>有効なキー</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>個人用APIキーでサプライチェーンチェックを自動化</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>フィルターをクリア</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>列の並び替え</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>APIキーを作成</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>新しいキーを作成</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>最初のキーを作成する</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>X-S360-KeyまたはS360_CHECK_KEYを使用して、S360 CLIまたはCIパイプラインの認証に使用する個人用APIキーを作成します。</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>作成</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>削除</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>無効</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>編集</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>有効</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>期限切れ</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>期限切れ / 無効</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>有効期限</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>まもなく期限切れ</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>最も早く期限切れ</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>ステータスで絞り込む</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>キーはお客様のアカウントに紐づいています。APIの利用権限を削除するか、アカウントをロックすると、キーも無効になります。時刻はお客様の現地時間で表示されます。</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>キーはアカウントに属しています。API権限の削除やアカウントのロックも、キーを無効にします。ダウンタイムなしでキーをローテーションするには、代替キーを作成し、統合を更新してから、古いキーを削除してください。</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>最終使用日</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>CI パイプライン、S360 CLI、および HTTP API リクエストに使用する個人用の S360 チェック認証情報を管理します。</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>呼び出し回数が多い順</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>名前</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>名前 / キー</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>未使用</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>新しいAPIキー</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>新しい順</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>現在のフィルター条件に一致するAPIキーはありません。</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>前へ</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>本番用ベースライン</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>最近使用</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>レビュー専用</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>APIキーを検索</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>名前またはプレフィックスを検索...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>キーは X-S360-Key を使用して送信するか、CLI では S360_CHECK_KEY を設定してください。キーを URL、ソース管理、ログに含めないでください。</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>APIキーを並び替え</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>ステータス / 有効期限</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>このキーは一度しか表示されません。安全な設定場所に保存してください。</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>キーをローテーションするには、新しいキーを作成し、連携先を更新して正常に動作することを確認してから、古いキーを削除してください。切り替え中も既存のキーは引き続き使用できます。</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>総呼び出し数</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>使用状況</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>あなたのAPIキー</value>
   </data>
 
 </root>

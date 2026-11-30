@@ -132,6 +132,10 @@ public class ViewModelArgsInjector(
     
         _ = localizer["Risk acceptance"];
         _ = localizer["Vulnerability risk acceptance"];
+        _ = localizer["API Key Usage"];
+        _ = localizer["Create API Key"];
+        _ = localizer["Edit API Key"];
+        _ = localizer["Revoke API Key"];
     }
 
     public void InjectSimple(

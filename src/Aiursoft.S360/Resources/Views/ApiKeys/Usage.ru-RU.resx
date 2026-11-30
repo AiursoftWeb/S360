@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>Ключ API создан!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Активен</value>
+  </data>
+  <data name="Authenticate direct HTTP requests to /api/check using the X-S360-Key request header." xml:space="preserve">
+    <value>Аутентифицируйте прямые HTTP-запросы к /api/check с помощью заголовка запроса X-S360-Key.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>Назад к API-ключам</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>Скопировано в буфер обмена.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Копировать</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>Не удалось скопировать. Скопируйте вручную.</value>
+  </data>
+  <data name="Direct HTTP API (curl)" xml:space="preserve">
+    <value>Прямой HTTP API (curl)</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Отключено</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Редактировать</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Истёк</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Истекает</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>Истекает скоро</value>
+  </data>
+  <data name="GitLab CI Pipeline" xml:space="preserve">
+    <value>Конвейер GitLab CI</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Префикс ключа</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Последнее использование</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Никогда</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>Скопируйте новый API-ключ сейчас. Вы не сможете увидеть его снова!</value>
+  </data>
+  <data name="Production Baseline" xml:space="preserve">
+    <value>Промышленная базовая линия</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Только для проверки</value>
+  </data>
+  <data name="S360 CLI Quickstart" xml:space="preserve">
+    <value>Быстрый старт S360 CLI</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>Выберите и скопируйте ключ вручную.</value>
+  </data>
+  <data name="Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI." xml:space="preserve">
+    <value>Передавайте этот ключ в заголовке X-S360-Key или через переменную окружения S360_CHECK_KEY для S360 CLI.</value>
+  </data>
+  <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
+    <value>Заданы переменные S360_SERVER и S360_CHECK_KEY в вашей оболочке перед запуском s360 check.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>Отображается один раз</value>
+  </data>
+  <data name="Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline." xml:space="preserve">
+    <value>Сохраните S360_CHECK_KEY как замаскированную переменную CI/CD и выполняйте проверку зависимостей при каждом запуске конвейера.</value>
+  </data>
+  <data name="Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs." xml:space="preserve">
+    <value>Храните этот секрет в замаскированных переменных CI/CD или в менеджере паролей. Никогда не включайте ключи в URL, системы контроля версий или журналы.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Всего вызовов</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>Ваш новый API-ключ</value>
+  </data>
+
+</root>

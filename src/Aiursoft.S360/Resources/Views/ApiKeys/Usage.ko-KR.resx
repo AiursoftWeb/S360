@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="API Key Created!" xml:space="preserve">
+    <value>API 키가 생성되었습니다!</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="Authenticate direct HTTP requests to /api/check using the X-S360-Key request header." xml:space="preserve">
+    <value>X-S360-Key 요청 헤더를 사용하여 /api/check에 대한 직접 HTTP 요청을 인증하세요.</value>
+  </data>
+  <data name="Back to API Keys" xml:space="preserve">
+    <value>API 키로 돌아가기</value>
+  </data>
+  <data name="Copied to clipboard." xml:space="preserve">
+    <value>클립보드에 복사되었습니다.</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Copy failed. Please copy manually." xml:space="preserve">
+    <value>복사 실패. 수동으로 복사하세요.</value>
+  </data>
+  <data name="Direct HTTP API (curl)" xml:space="preserve">
+    <value>직접 HTTP API (curl)</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>비활성</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>편집</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>만료됨</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>만료일</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>만료 임박</value>
+  </data>
+  <data name="GitLab CI Pipeline" xml:space="preserve">
+    <value>GitLab CI 파이프라인</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>키 접두사</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>마지막 사용</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="Please copy your new API key now. You won&apos;t be able to see it again!" xml:space="preserve">
+    <value>새 API 키를 지금 복사하세요. 다시 볼 수 없습니다!</value>
+  </data>
+  <data name="Production Baseline" xml:space="preserve">
+    <value>프로덕션 베이스라인</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>검토 전용</value>
+  </data>
+  <data name="S360 CLI Quickstart" xml:space="preserve">
+    <value>S360 CLI 빠른 시작</value>
+  </data>
+  <data name="Select and copy the key manually." xml:space="preserve">
+    <value>키를 선택하여 수동으로 복사하세요.</value>
+  </data>
+  <data name="Send this key in the X-S360-Key header or via the S360_CHECK_KEY environment variable for the S360 CLI." xml:space="preserve">
+    <value>S360 CLI를 위해 이 키를 X-S360-Key 헤더 또는 S360_CHECK_KEY 환경 변수를 통해 전송하세요.</value>
+  </data>
+  <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
+    <value>s360 check를 실행하기 전에 셸에 S360_SERVER와 S360_CHECK_KEY를 설정하세요.</value>
+  </data>
+  <data name="Shown Once" xml:space="preserve">
+    <value>1회만 표시</value>
+  </data>
+  <data name="Store S360_CHECK_KEY as a masked CI/CD variable and run dependency verification on every pipeline." xml:space="preserve">
+    <value>S360_CHECK_KEY를 마스킹된 CI/CD 변수로 저장하고 모든 파이프라인에서 종속성 검증을 실행하세요.</value>
+  </data>
+  <data name="Store this secret in your CI/CD masked variables or password manager. Never include keys in URLs, source control, or logs." xml:space="preserve">
+    <value>이 시크릿을 CI/CD 마스킹된 변수 또는 비밀번호 관리자에 저장하세요. 키를 URL, 소스 컨트롤, 로그에 포함하지 마세요.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>총 호출 수</value>
+  </data>
+  <data name="Your New API Key" xml:space="preserve">
+    <value>새로운 API 키</value>
+  </data>
+
+</root>

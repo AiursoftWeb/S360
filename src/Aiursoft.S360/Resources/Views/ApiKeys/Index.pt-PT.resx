@@ -24,14 +24,59 @@
   <data name="API Keys" xml:space="preserve">
     <value>Chaves da API</value>
   </data>
+  <data name="API key revoked." xml:space="preserve">
+    <value>Chave da API revogada.</value>
+  </data>
+  <data name="API key updated." xml:space="preserve">
+    <value>Chave de API atualizada.</value>
+  </data>
+  <data name="API keys pagination" xml:space="preserve">
+    <value>Paginação de chaves de API</value>
+  </data>
   <data name="Actions" xml:space="preserve">
     <value>Ações</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ativo</value>
+  </data>
+  <data name="Active Keys" xml:space="preserve">
+    <value>Chaves Ativas</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Todos</value>
+  </data>
+  <data name="Automate supply-chain checks with personal API keys" xml:space="preserve">
+    <value>Automatize as verificações da cadeia de abastecimento com chaves de API pessoais</value>
+  </data>
+  <data name="Clear Filters" xml:space="preserve">
+    <value>Limpar Filtros</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="Column Sort" xml:space="preserve">
+    <value>Ordenação por Coluna</value>
   </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Criar Chave API</value>
   </data>
+  <data name="Create New Key" xml:space="preserve">
+    <value>Criar Nova Chave</value>
+  </data>
+  <data name="Create Your First Key" xml:space="preserve">
+    <value>Criar a sua primeira chave</value>
+  </data>
+  <data name="Create a personal API key to authenticate the S360 CLI or CI pipelines using X-S360-Key or S360_CHECK_KEY." xml:space="preserve">
+    <value>Crie uma chave de API pessoal para autenticar o S360 CLI ou pipelines de CI usando X-S360-Key ou S360_CHECK_KEY.</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Criado</value>
+  </data>
   <data name="Delete" xml:space="preserve">
     <value>Eliminar</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Desativado</value>
   </data>
   <data name="Edit" xml:space="preserve">
     <value>Editar</value>
@@ -39,32 +84,101 @@
   <data name="Enabled" xml:space="preserve">
     <value>Ativada</value>
   </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expirado</value>
+  </data>
+  <data name="Expired / Disabled" xml:space="preserve">
+    <value>Expiradas / Desativadas</value>
+  </data>
   <data name="Expires" xml:space="preserve">
     <value>Expira</value>
+  </data>
+  <data name="Expiring Soon" xml:space="preserve">
+    <value>A expirar em breve</value>
+  </data>
+  <data name="Expiring Soonest" xml:space="preserve">
+    <value>Expiração Mais Próxima</value>
+  </data>
+  <data name="Filter by status" xml:space="preserve">
+    <value>Filtrar por estado</value>
   </data>
   <data name="Keys belong to your account. Removing your API permission or locking your account also disables your keys. Times are shown in your local time zone." xml:space="preserve">
     <value>As chaves pertencem à sua conta. A remoção da sua permissão de API ou o bloqueio da sua conta também desativa as suas chaves. Os horários são apresentados no seu fuso horário local.</value>
   </data>
+  <data name="Keys belong to your account; removing your API permission or locking your account also disables them. To rotate a key without downtime, create a replacement, update your integration, and then delete the old key." xml:space="preserve">
+    <value>As chaves pertencem à sua conta; a remoção da sua permissão de API ou o bloqueio da sua conta também as desativa. Para rodar uma chave sem tempo de inatividade, crie um substituto, atualize a sua integração e, em seguida, apague a chave antiga.</value>
+  </data>
   <data name="Last used" xml:space="preserve">
     <value>Última utilização</value>
+  </data>
+  <data name="Manage personal S360 check credentials for CI pipelines, the S360 CLI, and HTTP API requests." xml:space="preserve">
+    <value>Gerir as credenciais pessoais de verificação S360 para pipelines CI, o CLI S360 e pedidos de API HTTP.</value>
+  </data>
+  <data name="Most Calls" xml:space="preserve">
+    <value>Mais chamadas</value>
   </data>
   <data name="Name" xml:space="preserve">
     <value>Nome</value>
   </data>
+  <data name="Name / Key" xml:space="preserve">
+    <value>Nome / Chave</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
   <data name="New API Key" xml:space="preserve">
     <value>Nova chave de API</value>
+  </data>
+  <data name="Newest First" xml:space="preserve">
+    <value>Mais recentes primeiro</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Seguinte</value>
+  </data>
+  <data name="No API keys match your current filter." xml:space="preserve">
+    <value>Nenhuma chave de API corresponde ao seu filtro atual.</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Anterior</value>
   </data>
   <data name="Production baseline" xml:space="preserve">
     <value>Baseline de produção</value>
   </data>
+  <data name="Recently Used" xml:space="preserve">
+    <value>Utilizado Recentemente</value>
+  </data>
+  <data name="Review Only" xml:space="preserve">
+    <value>Apenas Revisão</value>
+  </data>
+  <data name="Search API keys" xml:space="preserve">
+    <value>Pesquisar chaves de API</value>
+  </data>
+  <data name="Search name or prefix..." xml:space="preserve">
+    <value>Pesquisar nome ou prefixo...</value>
+  </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>Envie a chave através de X-S360-Key ou defina S360_CHECK_KEY para a CLI. Nunca inclua chaves em URLs, no controlo de versões ou nos registos.</value>
+  </data>
+  <data name="Sort API keys" xml:space="preserve">
+    <value>Ordenar chaves API</value>
+  </data>
+  <data name="Status / Expires" xml:space="preserve">
+    <value>Estado / Expira</value>
   </data>
   <data name="This key is displayed only once. Save it in your private configuration." xml:space="preserve">
     <value>Esta chave é mostrada apenas uma vez. Guarde-a na sua configuração privada.</value>
   </data>
   <data name="To rotate a key, create another, update your integration and verify it works, then delete the old key. Existing keys keep working during the transition." xml:space="preserve">
     <value>Para rodar uma chave, crie outra, atualize a sua integração e verifique se funciona, depois elimine a chave antiga. As chaves existentes continuam a funcionar durante a transição.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Chamadas Totais</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>Utilização</value>
+  </data>
+  <data name="Your API Keys" xml:space="preserve">
+    <value>As Suas Chaves de API</value>
   </data>
 
 </root>

@@ -18,14 +18,38 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Allow production baseline reports" xml:space="preserve">
+      <data name="+1 Year" xml:space="preserve">
+    <value>+1 Ano</value>
+  </data>
+  <data name="+10 Years" xml:space="preserve">
+    <value>+10 Anos</value>
+  </data>
+  <data name="+100 Years" xml:space="preserve">
+    <value>+100 Anos</value>
+  </data>
+  <data name="+30 Days" xml:space="preserve">
+    <value>+30 Dias</value>
+  </data>
+  <data name="Allow production baseline reports" xml:space="preserve">
     <value>Permitir relatórios de linhas de base de produção</value>
   </data>
   <data name="Back to API Keys" xml:space="preserve">
     <value>Voltar às Chaves de API</value>
   </data>
+  <data name="Baseline reporting also requires your current production baseline permission." xml:space="preserve">
+    <value>A notificação de linhas de base também requer a sua permissão atual de linha de base de produção.</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
   <data name="Create API Key" xml:space="preserve">
     <value>Criar chave de API</value>
+  </data>
+  <data name="Created" xml:space="preserve">
+    <value>Criado</value>
+  </data>
+  <data name="Disable to temporarily pause this key without deleting it." xml:space="preserve">
+    <value>Desative para pausar temporariamente esta chave sem a eliminar.</value>
   </data>
   <data name="Edit API Key" xml:space="preserve">
     <value>Editar chave de API</value>
@@ -36,14 +60,50 @@
   <data name="Expiration (UTC)" xml:space="preserve">
     <value>Validade (UTC)</value>
   </data>
+  <data name="Expiration Time" xml:space="preserve">
+    <value>Tempo de expiração</value>
+  </data>
+  <data name="Expiration is required and cannot exceed 100 years from now." xml:space="preserve">
+    <value>A data de expiração é obrigatória e não pode exceder 100 anos a partir de agora.</value>
+  </data>
+  <data name="Friendly Name" xml:space="preserve">
+    <value>Nome Amigável</value>
+  </data>
+  <data name="Key Details" xml:space="preserve">
+    <value>Detalhes da Chave</value>
+  </data>
+  <data name="Key Prefix" xml:space="preserve">
+    <value>Prefixo da chave</value>
+  </data>
+  <data name="Key Summary" xml:space="preserve">
+    <value>Resumo da Chave</value>
+  </data>
   <data name="Key name" xml:space="preserve">
     <value>Nome da chave</value>
+  </data>
+  <data name="Last Used" xml:space="preserve">
+    <value>Última utilização</value>
+  </data>
+  <data name="Never" xml:space="preserve">
+    <value>Nunca</value>
   </data>
   <data name="Review keys cannot publish production baselines. Baseline reporting also requires your current production baseline permission." xml:space="preserve">
     <value>As chaves de revisão não podem publicar linhas de base de produção. A relatórios de linhas de base também requerem a sua permissão atual de linha de base de produção.</value>
   </data>
   <data name="Save" xml:space="preserve">
     <value>Guardar</value>
+  </data>
+  <data name="Save Changes" xml:space="preserve">
+    <value>Guardar Alterações</value>
+  </data>
+  <data name="Saving keeps the same key. Pipelines and CLI clients do not need to update their credentials." xml:space="preserve">
+    <value>Guardar mantém a mesma chave. Os pipelines e os clientes CLI não precisam de atualizar as suas credenciais.</value>
+  </data>
+  <data name="Total Calls" xml:space="preserve">
+    <value>Total de Chamadas</value>
+  </data>
+  <data name="Update key metadata, enabled status, scope, or expiration time without rotating the secret." xml:space="preserve">
+    <value>Atualizar os metadados da chave, o estado de ativação, o âmbito ou o tempo de expiração sem rodar o segredo.</value>
   </data>
 
 </root>

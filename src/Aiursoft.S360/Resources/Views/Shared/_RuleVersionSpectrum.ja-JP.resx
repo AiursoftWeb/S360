@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>エビデンスと使用詳細</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>完全一致</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>除外</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>ポリシーにより除外</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>ルールから除外</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>修正済みバージョン</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>過去: {0} プロジェクト</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>このルール内</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>プレリリース</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>本番環境: {0} プロジェクト</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>範囲を評価できませんでした</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>ルール</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>このソースの記録済みバージョンのうち、{1}件中{0}件を表示しています。</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>除外により承認から除外されました</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>脆弱性の除外</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>ワイルドカード</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>撤回済み</value>

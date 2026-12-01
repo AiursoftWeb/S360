@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>Nguồn gói</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Phụ thuộc dự án</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>Tệp dự án</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>Hiển thị {0} trong số {1} nút</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} tệp dự án · {1} phiên bản gói</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} phiên bản gói có lỗ hổng bên dưới</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} gói có lỗ hổng bảo mật trong biểu đồ này, bao gồm {1} bị ẩn do độ sâu hoặc bộ lọc.</value>

@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>حزمة تجلب بواسطة حزمة أخرى. يقوم CI بإبلاغ عن هذه العلاقات من قائمة تبعيات البناء.</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>نسخة واحدة منشورة مثل 10.0.12. لا تطلب 10.* أو أحدث أو نطاق إصدار في هذا النموذج.</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>بعد اكتمال المعالجة، تواصل مع أي من المراجعين أدناه لموافقة على طلبك.</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>تُفيد CI بالإصدارات التي تم اختيارها لكل عملية بناء. تحتوي هذه الطلبات فقط على الحزم المدخلة أعلاه.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>اختر مستودع الحزم للبيئة المحددة. يُعد المصدر جزءًا من أدلة المراجعة.</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>التبعيات المباشرة، اسم واحد وإصدار واحد في كل سطر</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>التبعيات المباشرة</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>النظام البيئي</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>أدخل الحزم التي تختارها مباشرةً فقط؛ وسيكتشف S360 تبعياتها غير المباشرة. استخدم إصدارًا محددًا، وليس حرفًا بدلًا من أي إصدار.</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>الإصدار الدقيق</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>على سبيل المثال: Microsoft.EntityFrameworkCore@10.0.12. أدخل كل حزمة تتطلب موافقة.</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>تفاصيل الحزمة</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>مصدر الحزمة</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>لم يعد مسموحًا باستخدام مصدر الحزمة لإجراء فحوصات S360.</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>المشروع (اختياري)</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>جاهز للمراجعة</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>الطلبات الأخيرة</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>اطلب الموافقة على إصدارات الحزم الدقيقة قبل إضافتها إلى مشروعك.</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>سياق الحل</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>المصدر</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>ابدأ بالحزم الدقيقة التي يحتاجها مشروعك. تحقق من التقرير الناتج قبل الاعتماد على موافقة.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>الحالة</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>إرسال الطلب</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>الحزمة والإصدار الدقيق الذي تدخلهما بنفسك. أضف اسم@إصدار واحدًا في كل سطر.</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>السجل المحدد لهذا الطلب. الاسم والإصدار المتطابقان من مصدر مختلف يُعدّان مدخل مراجعة مختلف.</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>مستودع الحزم الذي يوفّر أرشيف الحزمة. تتطلب الحزمة القادمة من مستودع آخر مراجعة مستقلة.</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>قائمة الحزم المطلوبة جاهزة للمراجعة. ولا يعني ذلك أن الطلب قد تمت الموافقة عليه.</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>تابع تقدّم المراجعة والقرارات المتعلقة بالتبعيات التي طلبتها.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>التبعيات غير المباشرة</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>فهم طلبك</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>من يمكنه الموافقة على طلبك</value>

@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>Accepterede advisories</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>Aktiv CVE ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>Aktive risikogodkendelser</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>Aktive risikoaftaler ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Alle ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>Alle {0} rapporterede pakkeversioner bestod de aktuelle autoriserings- og sårbarhedstjek.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>Blokerende overensstemmelsesproblemer</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>Blokerende problemer ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>Blokerende regel</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>Bloklisteret</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>Blocklisteret ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>Se regelefter</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>Ingen udløb registreret</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Ikke verificeret ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>Sorteret efter alvorlighed: absolut blokliste, aktive sårbarheder, kildepolitik, autorisation og afventende verifikation.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>Risikogodkendelser</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>Vis {0} flere introduktionsstier</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>Kilde nægtet ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>Kilde ikke tilladt</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Uautoriserede</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>Uautoriseret ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>Sårbar ({0})</value>
   </data>
 
 </root>

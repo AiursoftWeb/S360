@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Un flusso di lavoro pratico</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Avviso di vulnerabilità pubblicato. Alcuni utilizzano identificatori CVE; altri utilizzano GHSA o un altro identificatore.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>Una regola può coprire versioni future. I blocchi, la revoca e le vulnerabilità note continuano ad applicarsi.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Un catalogo consultabile di elementi autorizzati</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>L&apos;approvazione copre un nome di pacchetto e un intervallo di versioni; i server di pacchetti convalidano e memorizzano nella cache i file.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Approva un lotto corredato da un report, mantenendo le decisioni sui singoli pacchetti e la relativa cronologia delle revisioni.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Supporto integrato per i fusi orari con USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI riporta sia le dipendenze dirette sia quelle transitive. S360 verifica ogni pacchetto riportato in base alle regole.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI riporta l&apos;elenco delle sue dipendenze. S360 lo utilizza per identificare i progetti interessati da una vulnerabilità.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Esperienza dello sviluppatore</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Dirette e transitive</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Richiesta diretta</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Open Source</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Apri una pagina di workspace per spiegazioni specifiche per ogni attività.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Apri il tuo spazio di lavoro</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Pronto all&apos;uso</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Politica dei pacchetti</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Regole dei pacchetti e avvisi CVE</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integrati in modo fluido con qualsiasi provider OpenID Connect, con sincronizzazione automatica dei ruoli.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Avviso di sicurezza</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Scopri come funziona</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Il template è progettato per una distribuzione semplificata. Include il supporto completo per Docker, così puoi containerizzare la tua app ed eseguirla ovunque. Puoi anche distribuirla direttamente su IIS, Azure App Service o qualsiasi server che supporti ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Le parole dietro il flusso di lavoro</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Questo è un progetto template</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Perché usare il Template Aiursoft?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Regola con carattere jolly</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

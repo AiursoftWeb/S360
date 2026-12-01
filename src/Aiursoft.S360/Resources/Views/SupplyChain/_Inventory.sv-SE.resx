@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>En nyare rapport är ofullständig. Den senaste fullständiga ögonblicksbilden visas; den aktuella täckningen har inte verifierats.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Alla ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Alla projekt</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Aktuell kontroll godkänd</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Aktuell kontroll godkänd ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Att neka en ny nedladdning åtgärdar inte en befintlig distribution. Uppgradera de drabbade projekten och skicka in nya baslinjer.</value>
   </data>
@@ -114,6 +120,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Kända sårbarheter</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Kända sårbarheter ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Kända sårbarhetsriskar accepterade enligt policy</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Behöver åtgärd</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Kräver uppmärksamhet ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Endast de som behöver uppmärksamhet</value>
@@ -149,6 +161,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Inte verifierad</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Inte verifierad ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet och npm</value>
@@ -219,6 +234,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Risk accepterat</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Risk accepterat ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360-samverkansmärke</value>
   </data>
@@ -264,11 +282,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: ingår inte i denna granskning.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} aktiva CVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} blocker / {1} totalt</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} beroendemanifest</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} paketartefakter · {1} behöver åtgärd</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} godkända</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} projektfiler · {1} paketversioner</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} resultat · Sida {1} av {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} accepterad risk</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} sårbara paket · {1} andra paket som behöver uppmärksamhet</value>

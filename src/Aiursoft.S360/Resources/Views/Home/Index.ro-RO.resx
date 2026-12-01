@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Un flux de lucru practic</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Un anunț publicat privind o vulnerabilitate. Unii folosesc identificatori CVE; alții folosesc GHSA sau alt identificator.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>O regulă poate acoperi versiuni viitoare. Blocările, revocările și vulnerabilitățile cunoscute se aplică în continuare.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Un catalog de aprobări care poate fi căutat</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Aprobarea acoperă un nume de pachet și o gamă de versiuni; serverele de pachete validează și stochează în memoria tampon fișierele.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Aprobați un lot susținut de un raport, păstrând în același timp deciziile individuale privind pachetele și istoricul revizuirii acestora.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Suport integrat pentru fus orar cu USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI raportează atât dependențele directe, cât și cele tranzitive. S360 verifică fiecare pachet raportat în raport cu regulile.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI raportează lista de dependențe. S360 o folosește pentru a identifica proiectele afectate de o vulnerabilitate.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Experiența Dezvoltatorului</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Directe și tranzitive</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Solicitare directă</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Open Source</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Deschideți o pagină de spațiu de lucru pentru explicații specifice fiecărei sarcini.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Deschide spațiul tău de lucru</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Gata de utilizare</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Politică de pachete</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Reguli de pachete și alerte CVE</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integrați fără probleme cu orice furnizor OpenID Connect, cu sincronizare automată a rolurilor.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Avertisment de securitate</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Vezi cum funcționează</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Șablonul este construit pentru o implementare ușoară. Include suport complet pentru Docker, astfel încât poți containeriza aplicația și să o rulezi oriunde. De asemenea, îl poți implementa direct pe IIS, Azure App Service sau pe orice server care suportă ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Termenii din spatele fluxului de lucru</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Acesta este un proiect tip</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>De ce să folosești Șablonul Aiursoft?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Regulă cu caracter sălbatic</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

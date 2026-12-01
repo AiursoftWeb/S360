@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>يمكن أن يشمل 10.0.* الإصدارات المستقبلية. يُفضّل استخدام إصدار محدد عندما يكون النطاق المطلوب ضيقًا.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>شرط على اسم الحزمة، والإصدار، والمصدر، والتاريخ النهائي. تُبطل الثغرات الأمنية المعروفة والحظورات الموافقة.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>اسم أو إصدار محظور. يتفوق على كل قواعد الاعتماد والثقة، بما في ذلك الاعتمادات غير المباشرة.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>تسمية لتجميع قواعد الثقة، وليست إثباتًا موثّقًا لناشر الحزمة.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>لا تعني مطابقة قاعدةٍ ما اكتمال فحص العنصر المسجّل أو التحقق من الثغرات فيه. سيعمل التكامل المستقبلي مع التكامل المستمر (CI) على التحقق من كل اعتماد جرى حله.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>إصدار حزمة مُبلَّغ عنه من خلال CI أو مُدرج في طلب.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>تغطي علامة * في نهاية النمط بادئة الاسم. ولا يشمل النمط Microsoft.* الحزمة Microsoft بالاسم المطابق تمامًا.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>تطابق علامة * في نهاية النمط بادئة اسم أو إصدار. على سبيل المثال، لا يطابق System.* الحزمة System نفسها. قد تسمح القاعدة التي تستخدم حرف البدل بإصدارات مستقبلية، لذا قيّد مصدرها وحدد تاريخ انتهاء صلاحيتها.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>قائمة الحظر المطلقة</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>قواعد الثقة النشطة</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>جميع الموردين</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>تحدد القاعدة الدقيقة إصدارًا واحدًا من الحزمة. تغطي علامة * في النهاية بادئة، وقد تشمل إصدارات مستقبلية غير مدرجة في هذا الكتالوج.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>سبب الموافقة</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>الإصدار المحدد</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>قاعدة الإصدار الدقيق</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>دقيق مقابل برجي</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>تاريخ انتهاء الصلاحية</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>معاينة القاعدة قبل الموافقة</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>نسخ المعاينة وألفا وبيتا والمرشحة للإصدار تكون عادةً خارج نطاق القاعدة ما لم تُدرج صراحةً.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>السبب</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>المنتج المسجَّل</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>العناصر المسجّلة</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>فشل المزامنة الأحدث للثغرات الأمنية. تبقى النتائج المكتملة السابقة قابلة للاستخدام حتى انتهاء صلاحيتها.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>عنوان URL للسجل الذي تم من خلاله الحصول على الأرشيف. وهو جزء من التفويض.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>قاعدة الثقة</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>قواعد الثقة</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>مراجعة الثغرات الأمنية قديمة. الإصدارات المبلّغ عنها مخفية حتى تكتمل مراجعة جديدة.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>قاعدة النطاق الوعريض</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>تسمح قواعد أحرف البدل تلقائيًا بالإصدارات المستقبلية؛ مع ذلك، تُسجَّل البصمات التجزئية عند ظهورها لأول مرة.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>يمكن أن تغطي قواعد النطاق البرجي (Wildcard) الحزم التي لم تُدرج هنا بعد. استخدم البحث بالحزمة الدقيقة، ثم راجع مخطط الاعتماديات الكامل.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} مستثنيات</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} غير محلولة</value>
   </data>
 
 </root>

@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Tamamlanmış bir çözümleme raporu, bir karar için kanıt niteliğindedir; sonraki bir derlemenin aynı grafiği kullandığına dair bir kanıt değildir.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Bu çözümlenmiş raporun parmak izi. İnceleme kararları bu anlık görüntüye bağlanır, bu nedenle değişen bir bağımlılık grafiği yeni bir karar gerektirir.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Önceden yetkilendirilmiş</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Başvuranlar kendi taleplerini onaylayamaz. Bu talebi incelemesi için aşağıdaki başka bir inceleme uzmanına başvurun.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Onay, paket adlarına, sürümlere, kaynaklara ve güncel kırılganlık verilerine göre yapılır.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Onay bağlantısı ve mesajı kopyalandı.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Onay, bu rapor hakkında bir kararı kaydeder. Gelecekteki bir derleme, gerçekten geri yüklediği veya yüklediği paketlerin kendi denetimini hâlâ gerektirir.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Onay geri alındı</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Onaylandı</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Onaylanan ile kontrol edilen</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Onaylayanlar</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Yetkilendirildi</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Yetkilendirilmiş ancak denetime hazır değil</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Mevcut denetim engellendi</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Karar</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Bağımlılık isteği</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Tanıtım yolu</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>İnceleme gerekli</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>İnceleme için yeni öğeler</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Sonraki adım: bir onaylayıcıyla iletişime geçin</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Bu somut bağımlılık için geçerli bir yetkilendirme bulunamadı. Kök paket onayı, bunu otomatik olarak onaylamaz.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Şu anda onay yetkisine sahip hiçbir inceleyici yapılandırılmamış. Sistem yöneticinizle iletişime geçin.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Paket politikası</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Amaç</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Bu raporu okuma</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Reddedildi</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Raporun SHA-256 özeti</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Gönderildi</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Doğrudan isteğinizden bu pakete kadar olan zincir. Geçici bir bağımlılığın neden göründüğünü açıklar.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Başarısız istek geçmişinizde kalır. Yeni istek, bugünün kaynak ve engelleme listesi kurallarına göre kontrol edilir.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Paketin bir onayı var, ancak bir güvenlik açığı denetimi veya başka bir güncel denetim koşulu hâlâ CI&apos;nın geçmesini engelliyor. Yalnızca yeniden onay bu engeli kaldırmaz.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Bu rapor yönetici incelemesine hazırdır. Bu bir onay değildir.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Onay bekleniyor</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Bu isteği kim inceleyecek?</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Talebi geri çek</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Geri Çekildi</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Siz — kendi onayınızı yapamazsınız</value>

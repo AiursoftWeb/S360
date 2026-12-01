@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>Un paquete introducido por otro paquete. CI informa sobre estas relaciones desde la lista de dependencias de compilación.</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>Una única versión publicada, como 10.0.12. No solicite 10.*, latest ni un rango de versiones en este formulario.</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Una vez completada la resolución, contacte a cualquier revisor de la lista inferior para que apruebe su solicitud.</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI informa qué versiones se seleccionaron para cada compilación. Esta solicitud contiene solo los paquetes introducidos arriba.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Elige un registro para el ecosistema seleccionado. El origen forma parte de las pruebas de revisión.</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>Dependencias directas, un nombre@versión por línea</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>Dependencia directa</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosistema</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>Introduce únicamente los paquetes que elijas directamente; S360 descubrirá sus dependencias transitivas. Utiliza una versión exacta, no un comodín.</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>Versión exacta</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>Por ejemplo: Microsoft.EntityFrameworkCore@10.0.12. Introduzca cada paquete que necesite aprobación.</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>Detalles del paquete</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>Origen del paquete</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>El origen del paquete ya no está permitido para las comprobaciones de S360.</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>Proyecto (opcional)</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>Listo para revisar</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>Solicitudes recientes</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>Solicite aprobación para las versiones exactas de los paquetes antes de agregarlos a su proyecto.</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>Contexto de resolución</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Origen</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>Comience con los paquetes exactos que su proyecto necesita. Revise el informe resultante antes de confiar en una aprobación.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Estado</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>Enviar solicitud</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>El paquete y la versión exacta que usted introduce. Añada un nombre@versión por línea.</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>El registro seleccionado para esta solicitud. Un nombre y una versión idénticos de una fuente diferente constituyen una entrada de revisión distinta.</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>El registro que proporciona el archivo del paquete. Un paquete de otro registro necesita una revisión propia.</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>La lista de paquetes solicitada está lista para inspeccionar. No significa que la solicitud esté aprobada.</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>Sigue el progreso de la revisión y las decisiones sobre las dependencias que has solicitado.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>Dependencia transitiva</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>Comprender su solicitud</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>¿Quién puede aprobar su solicitud?</value>

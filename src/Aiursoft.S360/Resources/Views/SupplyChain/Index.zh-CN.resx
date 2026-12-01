@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* 可以涵盖未来发布的版本。若要缩小适用范围，请优先使用精确版本。</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>针对包名称、版本、来源和有效期的条件。已知的漏洞和阻止项会覆盖批准。</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>被禁止的名称或版本。它优先于所有批准和信任规则，包括针对间接依赖项的规则。</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>用于归类信任规则的标签，并非经过验证的软件包发布者证明。</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>匹配规则并不代表工件检查或漏洞检查已完成。未来的 CI 集成将验证每个已解析的依赖项。</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>由 CI 报告或包含在请求中的软件包版本。</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>末尾的 * 可匹配名称前缀。Microsoft.* 不包含名称完全为 Microsoft 的包。</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>末尾的 * 可匹配名称或版本前缀。例如，System.* 不会匹配名称恰好为 System 的包。通配符规则可能会允许未来发布的版本，因此请限制其来源并设置到期时间。</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>绝对阻止列表</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>有效信任规则</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>所有供应商</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>精确规则指定一个包版本。末尾的 * 匹配前缀，可能包括此目录中未列出的未来版本。</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>审批原因</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>精确版本</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>精确版本规则</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>精确匹配与通配符</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>到期时间</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>批准前预览规则</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>预览版、alpha 版、beta 版和候选版（release-candidate）通常不在规则范围内，除非明确包含。</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>原因</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>已记录的构件</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>已记录的制品</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>最新的漏洞同步失败。之前的已完成结果在过期前仍可使用。</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>获取该存档的注册表 URL。它是授权的一部分。</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>信任规则</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>信任规则</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>漏洞审计已过期。在新的审计完成之前，已报告的版本将被隐藏。</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>通配符规则</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>通配符规则会自动允许未来版本；仍会记录首次发现的哈希值。</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>通配符规则可以覆盖此处尚未列出的包。请使用精确包查询，然后查看完整的依赖关系图。</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} 个排除项</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} 未解析</value>
   </data>
 
 </root>

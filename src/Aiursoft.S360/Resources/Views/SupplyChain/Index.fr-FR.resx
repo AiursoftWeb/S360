@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* peut couvrir les versions futures. Préférez une version exacte si vous souhaitez limiter la portée.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Une condition sur le nom du package, la version, la source et la date d&apos;expiration. Les vulnérabilités connues et les blocages priment sur l&apos;approbation.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Un nom ou une version interdit. Il prend le pas sur toute règle d&apos;approbation et de confiance, y compris pour les dépendances indirectes.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>Un libellé permettant de regrouper des règles de confiance, et non une preuve vérifiée de l’identité de l’éditeur d’un paquet.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>Une règle correspondante ne constitue ni une vérification complète des artefacts ni une vérification des vulnérabilités. Une future intégration à la CI vérifiera chaque dépendance résolue.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Une version de package signalée par CI ou incluse dans une requête.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>Un * final couvre un préfixe de nom. Microsoft.* n’inclut pas le package exact Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>Un * final correspond au préfixe d’un nom ou d’une version. Par exemple, System.* ne correspond pas au package exact System. Une règle avec joker peut autoriser de futures versions ; limitez donc sa source et sa date d’expiration.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Liste de blocage absolue</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Règles de confiance actives</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Tous les fournisseurs</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Une règle exacte désigne une version de package spécifique. Un * final couvre un préfixe, incluant potentiellement des versions futures qui ne sont pas répertoriées dans ce catalogue.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Motif de l’approbation</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Version exacte</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Règle de version exacte</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Exact versus jocker</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Expire le</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Prévisualiser une règle avant son approbation</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Les versions d&apos;aperçu, alpha, bêta et candidate à la publication sont normalement exclues d&apos;une règle, sauf si elles sont explicitement incluses.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Motif</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Artefact enregistré</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Artefacts enregistrés</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>La dernière synchronisation des vulnérabilités a échoué. Les résultats précédents complétés restent utilisables jusqu&apos;à leur expiration.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>L&apos;URL du registre à partir de laquelle l&apos;archive a été obtenue. Elle fait partie de l&apos;autorisation.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Règle de confiance</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Règles de confiance</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>L&apos;audit des vulnérabilités est périmé. Les versions signalées sont masquées jusqu&apos;à l&apos;achèvement d&apos;un nouvel audit.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Règle avec caractère générique</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Les règles avec joker autorisent automatiquement les versions futures ; les empreintes des premières versions observées sont tout de même enregistrées.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Les règles avec caractères génériques peuvent couvrir des packages non encore répertoriés ici. Utilisez la recherche de package exact, puis examinez le graphique de dépendances complet.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} excl.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} non analysés</value>
   </data>
 
 </root>

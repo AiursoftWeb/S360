@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Завершённый отчёт о разрешении зависимостей служит основанием для принятия решения, а не доказательством того, что последующая сборка использовала тот же граф.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Отпечаток этого разрешённого отчёта. Решения по ревью привязываются к этому снимку, поэтому при изменении графа зависимостей требуется новое решение.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Уже авторизовано</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Заявители не могут утверждать собственные заявки. Попросите другого рецензента ниже рассмотреть эту заявку.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Одобрение основывается на именах пакетов, версиях, источниках и актуальных данных об уязвимостях.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Ссылка и сообщение для одобрения скопированы.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Утверждение фиксирует решение по данному отчёту. Для будущей сборки всё ещё требуется собственная проверка пакетов, которые были фактически восстановлены или установлены.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Одобрение отозвано</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Одобрено</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Одобрено и проверено</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Утверждающие</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Авторизовано</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Одобрено, но не готово к проверке</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Текущая проверка заблокирована</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Решение</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Запрос на добавление зависимости</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Путь внедрения</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Требуется проверка</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Новые элементы, требующие проверки</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Следующий шаг: свяжитесь с утверждающим</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Для этого конкретного зависимого пакета не найдено текущего разрешения. Одобрение корневого пакета не приводит к его автоматическому одобрению.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Сейчас не настроены ни один рецензент с правом утверждения. Обратитесь к системному администратору.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Пакет</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Политика пакетов</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Цель</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Чтение этого отчёта</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Отклонено</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Хеш SHA-256 отчёта</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Отправлено</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Цепочка от вашего прямого запроса до этого пакета. Она объясняет, почему появляется транзитная зависимость.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Неудачный запрос останется в истории. Новый запрос будет проверен с учётом сегодняшних правил для источников и списка блокировки.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>У пакета есть одобрение, но аудит уязвимостей или другое текущее условие проверки по-прежнему не позволяет CI пройти успешно. Само по себе повторное одобрение не снимает эту блокировку.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Этот отчёт готов к рассмотрению администратором. Это не означает одобрения.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Ожидание одобрения</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Кто рассмотрит этот запрос</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Отозвать запрос</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Отозван</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Вы — не можете одобрить сами</value>

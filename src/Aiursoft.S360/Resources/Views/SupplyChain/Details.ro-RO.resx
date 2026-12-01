@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Un nume de pachet raportat, o versiune și o sursă de politică. Fișierele pachetului aparțin registrului dumneavoastră.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>O regulă activă și datele actuale privind vulnerabilitățile permit această versiune. Expirarea, revocarea sau descoperiri noi pot schimba acest răspuns.</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>SHA-256 al arhivei</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Înapoi la dependențele disponibile</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Verifica graficul complet rezolvat pentru fiecare build real, chiar și atunci când acest pachet apare în catalog.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Autorizare curentă</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosistem</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>În rapoartele cererilor aprobate nu este înregistrată nicio relație directă cu un pachet copil.</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Nicio expirare înregistrată</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>Nu este înregistrată nicio relație cu un pachet părinte în rapoartele cererilor aprobate. Este posibil ca acest pachet să fi fost solicitat direct.</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>Pachet</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Artefact de pachet</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>Fișierul pachetului și autorizarea curentă</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>Pachete aduse de acest artefact</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Citiți acest înregistrare de pachet</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Sursă</value>

@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>符合此来源中拟定规则的包名称和版本。这并不证明已通过漏洞审计或依赖项图审批。</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>S360 已记录的包版本；此列表不会枚举注册表或预测未来的发布版本。</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>返回策略管理</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>生态系统</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>已排除</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>包含</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>已知匹配的软件包版本</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>已知软件包</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>此预览中没有找到匹配的已记录软件包版本。通配符仍可能匹配未来发布或尚未记录的软件包。</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>软件包匹配模式</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>模式匹配</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>预发布版本</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>预览信任规则</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>请仔细阅读此预览</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>在创建规则之前，请审查来源和有效期。绝对阻止仍然优先。</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>来源</value>

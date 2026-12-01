@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>報告されたパッケージ名、バージョン、およびポリシーソース。パッケージファイルはあなたのレジストリに属します。</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>有効なルールと現在の脆弱性データにより、このバージョンは許可されています。有効期限の到来、取り消し、または新たな発見によって、その結果は変わり得ます。</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>アーカイブの SHA-256</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>利用可能な依存関係に戻る</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>このパッケージがカタログに表示されていても、すべての実際のビルドで完全な解決済みグラフを確認してください。</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>現在の認可</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>エコシステム</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>承認済みのリクエストレポートには、直接の子関係は記録されていません。</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>有効期限なし</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>承認済みのリクエストレポートには親子関係が記録されていません。このパッケージは直接リクエストされた可能性があります。</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>パッケージ</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>パッケージ成果物</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>パッケージファイルと現在の承認</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>このアーティファクトが取り込んだパッケージ</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>このパッケージレコードを読む</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>ソース</value>

@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>แพ็กเกจที่ถูกดึงเข้ามาโดยแพ็กเกจอื่น CI รายงานความสัมพันธ์เหล่านี้จากรายการความพึงในการสร้าง</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>เวอร์ชันที่เผยแพร่แล้วเพียงเวอร์ชันเดียว เช่น 10.0.12 ห้ามระบุ 10.*, latest หรือช่วงเวอร์ชันในฟอร์มนี้</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>เมื่อการแก้ไขเสร็จสมบูรณ์ กรุณาติดต่อผู้ตรวจสอบคนใดคนหนึ่งด้านล่างเพื่ออนุมัติคำขอของคุณ</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI รายงานเวอร์ชันที่ถูกเลือกสำหรับแต่ละ build คำขอนี้ประกอบด้วยเฉพาะแพ็กเกจที่ป้อนไว้ด้านบนเท่านั้น</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>เลือกรีจิสทรีสำหรับระบบนิเวศที่เลือก แหล่งที่มานี้เป็นส่วนหนึ่งของหลักฐานประกอบการตรวจสอบ</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>แพ็กเกจที่ใช้โดยตรง ระบุชื่อ@เวอร์ชันหนึ่งรายการต่อบรรทัด</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>การพึ่งพาทันที</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>ระบบนิเวศ</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>กรอกเฉพาะแพ็กเกจที่คุณเลือกใช้โดยตรงเท่านั้น S360 จะค้นหาทรานซิทีฟดีเพนเดนซีของแพ็กเกจเหล่านั้นให้ ใช้เวอร์ชันที่ระบุแน่นอน ไม่ใช่ไวลด์การ์ด</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>เวอร์ชันที่ระบุชัดเจน</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>ตัวอย่าง: Microsoft.EntityFrameworkCore@10.0.12. ใส่ชื่อแพ็กเกจแต่ละตัวที่ต้องการอนุมัติ</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>รายละเอียดแพ็กเกจ</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>แหล่งที่มาของแพ็กเกจ</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>ไม่อนุญาตให้ใช้แหล่งที่มาของแพ็กเกจนี้สำหรับการตรวจสอบ S360 อีกต่อไป</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>โครงการ (ไม่บังคับ)</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>พร้อมสำหรับการตรวจสอบ</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>คำขอล่าสุด</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>ขอคำอนุมัติสำหรับเวอร์ชันแพ็กเกจที่แน่นอนก่อนเพิ่มลงในโปรเจกต์ของคุณ</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>บริบทการแก้ไข</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>แหล่งที่มา</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>เริ่มจากแพ็กเกจที่โครงการของคุณต้องการอย่างแม่นยำ ตรวจสอบรายงานที่เกิดขึ้นก่อนจะพึ่งพาการอนุมัติ</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>สถานะ</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>ส่งคำขอ</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>แพ็กเกจและเวอร์ชันที่แน่นอนที่คุณป้อนด้วยตนเอง เพิ่มชื่อ@เวอร์ชัน 1 รายการต่อแถว</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>รีจิสทรีที่เลือกสำหรับคำขอนี้ ชื่อและเวอร์ชันที่เหมือนกันจากแหล่งอื่นถือเป็นข้อมูลนำเข้าสำหรับการตรวจสอบที่ต่างหาก</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>รีจิสทรีที่จัดหาไฟล์แพ็กเกจ แพ็กเกจจากรีจิสทรีอื่นต้องได้รับการตรวจสอบแยกต่างหาก</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>รายการแพ็กเกจที่ร้องขอพร้อมสำหรับการตรวจสอบแล้ว ซึ่งไม่ได้หมายความว่าคำขอได้รับการอนุมัติแล้ว</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>ติดตามความคืบหน้าและผลการพิจารณาคำขอสำหรับแพ็กเกจที่คุณส่งคำขอ</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>การขึ้นต่อแบบอ้อม</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>ทำความเข้าใจคำขอของคุณ</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>ใครสามารถอนุมัติคำขอของคุณได้</value>

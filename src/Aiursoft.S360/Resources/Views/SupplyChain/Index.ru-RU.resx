@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* может охватывать будущие выпуски. Если область действия должна быть узкой, укажите точную версию.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Условие по имени пакета, версии, источнику и сроку действия. Известные уязвимости и блокировки имеют приоритет над одобрением.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Запрещённое имя или версия. Имеет приоритет над всеми правилами одобрения и доверия, включая косвенные зависимости.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>Обозначение для группировки правил доверия, а не подтверждённое доказательство издателя пакета.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>Наличие соответствующего правила не означает, что артефакт или проверка на уязвимости прошли проверку. В будущем интеграция с CI будет проверять каждую обнаруженную зависимость.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Версия пакета, указанная в CI или включённая в запрос.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>Завершающая * охватывает префикс имени. Microsoft.* не включает пакет с точным именем Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>Завершающая * соответствует префиксу имени или версии. Например, System.* не соответствует пакету с точным именем System. Правило с подстановочным знаком может охватывать будущие выпуски, поэтому ограничьте источник пакета и срок действия правила.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Абсолютный блок-лист</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Действующие правила доверия</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Все поставщики</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Точное правило указывает одну версию пакета. Завершающий символ * покрывает префикс, потенциально включая будущие версии, которые не перечислены в этом каталоге.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Причина одобрения</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Точная версия</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Правило точной версии</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Точное значение и подстановочный знак</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Истекает</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Предварительный просмотр правила перед утверждением</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Версии Preview, alpha, beta и release-candidate обычно не подпадают под правило, если они не включены явно.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Причина</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Зафиксированный артефакт</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Зафиксированные артефакты</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>Синхронизация уязвимостей не удалась. Предыдущие завершённые результаты остаются действительными до истечения срока их действия.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>URL реестра, из которого была получена архивная копия. Является частью авторизации.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Правило доверия</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Правила доверия</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>Аудит уязвимостей устарел. Зафиксированные версии скрыты до завершения нового аудита.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Правило с подстановочным символом</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Правила с подстановочными знаками автоматически разрешают будущие версии; хеши впервые обнаруженных пакетов всё равно сохраняются.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Правила с подстановочными символами могут охватывать пакеты, которые ещё не перечислены здесь. Используйте поиск по точному имени пакета, а затем просмотрите полную граф зависимостей.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} исключ.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} не распознано</value>
   </data>
 
 </root>

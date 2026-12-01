@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>证据与使用详情</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>精确</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>已排除</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>策略排除</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>规则已排除</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>已修复于</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>历史：{0} 个项目</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>在此规则中</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>预发布</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>生产环境：{0} 个项目</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>无法评估范围</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>规则</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>显示此来源的 {0} 个已记录版本（共 {1} 个）。</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>通过排除规则从批准中扣除</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>漏洞排除项</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>通配符</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>已撤回</value>

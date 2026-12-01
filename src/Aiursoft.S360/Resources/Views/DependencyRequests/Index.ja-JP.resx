@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>別のパッケージによって引き込まれるパッケージ。CIはビルド依存関係リストからこれらの関係を報告します。</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>10.0.12 のような単一の公開バージョンを指定してください。このフォームでは、10.*、latest、バージョン範囲を指定しないでください。</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>解決が完了したら、以下のレビューアーのいずれかに連絡して、リクエストの承認を依頼してください。</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CIレポートでは、各ビルドで選択されたバージョンが報告されます。このリクエストには、上記で入力したパッケージのみが含まれます。</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>選択したエコシステムのレジストリを選択してください。ソースはレビューの証拠の一部となります。</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>直接依存関係（1行につき名前@バージョンを1つ）</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>直接依存</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>エコシステム</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>自分で直接選択したパッケージのみを入力してください。S360 がそれらの推移的依存関係を検出します。ワイルドカードではなく、正確なバージョンを指定してください。</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>厳密なバージョン</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>例：Microsoft.EntityFrameworkCore@10.0.12。承認が必要なパッケージをそれぞれ入力してください。</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>パッケージの詳細</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>パッケージソース</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>パッケージソースは、S360 のチェックで使用できなくなりました。</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>プロジェクト（任意）</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>レビュー準備完了</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>最近のリクエスト</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>プロジェクトにパッケージを追加する前に、正確なパッケージバージョンの承認をリクエストしてください。</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>解決コンテキスト</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>ソース</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>プロジェクトに必要な正確なパッケージから始めてください。承認を信頼する前に、結果レポートを確認してください。</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>ステータス</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>リクエストを送信</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>自分で入力するパッケージと正確なバージョンです。1行に1つのname@versionを追加してください。</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>このリクエストに選択されたレジストリです。異なるソースからの同一の名前とバージョンは、異なるレビュー入力として扱われます。</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>パッケージアーカイブを提供するレジストリです。別のレジストリから取得したパッケージには、個別の審査が必要です。</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>リクエストされたパッケージ一覧は確認可能な状態です。これはリクエストが承認されたことを意味するものではありません。</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>申請した依存関係の審査状況と判断を確認できます。</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>トランジティブ依存関係</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>リクエストの理解</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>リクエストを承認できる人</value>

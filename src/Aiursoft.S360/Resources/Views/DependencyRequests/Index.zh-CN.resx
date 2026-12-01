@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>由其他包引入的包。CI 从构建依赖列表中报告这些关系。</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>单个已发布的版本，例如 10.0.12。在此表单中请勿请求 10.*、latest 或版本范围。</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>解析完成后，请联系以下任一审核人员批准您的请求。</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI 会报告每次构建中选择的版本。此请求仅包含上述输入的包。</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>请选择所选生态系统对应的注册表。该来源是审核证据的一部分。</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>直接依赖项，每行一个名称@版本</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>直接依赖</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>生态系统</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>仅输入您直接选择的包；S360 会自动发现它们的传递依赖项。请使用精确版本号，不要使用通配符。</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>精确版本</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>例如：Microsoft.EntityFrameworkCore@10.0.12。请输入每个需要审批的包。</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>软件包详情</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>软件包来源</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>S360 检查不再允许使用此软件包源。</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>项目（可选）</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>待审核</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>近期请求</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>在将软件包添加到项目之前，请先申请批准确切的软件包版本。</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>解析上下文</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>软件源</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>从项目所需的精确软件包开始。在依赖审批结果之前，请检查生成的报告。</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>状态</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>提交请求</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>您自行输入的包及其确切版本。每行添加一个 name@version。</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>为此请求选定的注册表。来自不同源的相同名称和版本被视为不同的审查输入。</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>提供软件包存档的注册表。来自其他注册表的软件包需要单独审核。</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>所请求的包列表已准备就绪，可供检查。这并不意味着该请求已获批准。</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>跟踪您所申请依赖项的审核进度和决定。</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>传递依赖</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>了解您的请求</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>谁可以批准您的请求</value>

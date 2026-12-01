@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Nazwa i wersja spełniające zaproponowaną regułę w tym źródle. Nie stanowi to dowodu na czysty audyt podatności ani zatwierdzony graf zależności.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>Wersja pakietu już zarejestrowana przez S360; ta lista nie wymienia rejestru ani nie przewiduje przyszłych wydań.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Powrót do zarządzania zasadami</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosystem</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Wykluczone</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Włączone</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Znane pasujące wersje pakietów</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Znany pakiet</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>W tym podglądzie nie znaleziono pasującej zarejestrowanej wersji pakietu. Symbol wieloznaczny może jednak pasować do przyszłych lub niezarejestrowanych pakietów.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Wzorzec pakietu</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Dopasowanie wzorca</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Wersje przedpremierowe</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Podgląd reguły zaufania</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Przeczytaj ten podgląd uważnie</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Przeglądź źródło i datę wygaśnięcia przed utworzeniem reguły. Bloki bezwzględne nadal mają pierwszeństwo.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Źródło</value>

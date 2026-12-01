@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>승인된 보안 공지</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>활성 CVE({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>활성 위험 허용</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>활성 리스크 수용 ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>전체 ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>보고된 패키지 버전 {0}개 모두 현재 권한 및 취약점 검사를 통과했습니다.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>차단되는 컴플라이언스 문제</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>차단 문제 ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>차단 규칙</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>차단 목록</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>블록리스트에 포함된 항목 ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>규칙 열기</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>만료일이 기록되지 않음</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>검증되지 않음 ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>중요도 순서: 절대 차단 목록, 활성 취약점, 소스 정책, 권한 부여, 및 대기 중인 검증.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>리스크 수용</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>{0}개의 추가 도입 경로 표시</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>소스 거부됨 ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>소스 사용 불가</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>권한 없음</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>권한 없음 ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>취약점 ({0})</value>
   </data>
 
 </root>

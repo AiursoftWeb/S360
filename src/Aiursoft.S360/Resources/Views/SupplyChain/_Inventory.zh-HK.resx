@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>較新的報告不完整。目前顯示的是最後一個完整快照；現行覆蓋範圍未經驗證。</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>全部 ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>所有項目</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>目前檢查通過</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>現行檢查已通過（{0}）</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>拒絕其他下載不會修復現有的部署。請升級受影響的專案並提交新的基準線。</value>
   </data>
@@ -114,6 +120,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>已知漏洞</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>已知漏洞（{0}）</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>已知漏洞風險已按政策接受</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>需要留意</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>需要關注 ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>僅顯示需處理項目</value>
@@ -149,6 +161,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>未核實</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>未驗證 ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet 和 npm</value>
@@ -219,6 +234,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>風險已接受</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>已接受風險 ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360 合規徽章</value>
   </data>
@@ -264,11 +282,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm：未包含於此審計中。</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} 個活躍 CVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} 項阻擋 / {1} 項總數</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} 個相依項目清單</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} 個套件項目 · {1} 個需要處理</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} 項通過</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} 個專案檔案 · {1} 個套件版本</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} 個結果 · 第 {1} 頁，共 {2} 頁</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} 風險已接受</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} 個有漏洞的套件 · {1} 個其他需要處理的套件</value>

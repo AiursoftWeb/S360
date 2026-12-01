@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>一份已完成的解析报告是决策的依据，而非后续构建使用了相同依赖图的证明。</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>此已解析报告的指纹。审核决策绑定到此快照，因此依赖关系图的任何变更都需要新的决策。</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>已获授权</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>申请人无法审批自己的申请。请让下方的其他审核人员审核此申请。</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>审批依据包名称、版本、来源以及当前的漏洞数据。</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>审批链接和消息已复制。</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>批准记录的是针对此报告的决策。未来的构建仍需对其实际还原或安装的包进行独立的检查。</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>审批已撤回</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>已批准</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>已批准与已检查</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>审批人</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>已授权</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>已授权但未通过检查</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>当前检查被阻止</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>决定</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>依赖请求</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>引入路径</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>需要审核</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>需要审核的新项目</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>下一步：联系审批人</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>未找到此具体依赖项的当前授权。根包批准不会自动批准该依赖项。</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>当前未配置具有审批权限的审核员。请联系您的系统管理员。</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>软件包</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>包策略</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>用途</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>阅读此报告</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>已拒绝</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>报告 SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>已提交</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>从您的直接请求到此包的依赖链。它解释了为何会出现传递依赖。</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>失败的请求会保留在你的历史记录中。新请求将根据今天的源和阻止列表规则进行检查。</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>该包已获得批准，但漏洞审计或其他当前检查条件仍会阻止 CI 通过。仅重新批准无法解除该限制。</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>此报告已准备好供管理员审核，但这并不代表已获批准。</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>等待审批</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>谁将审核此请求</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>撤回申请</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>已撤回</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>您 — 无法自行审批</value>

@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Tên gói, phiên bản và nguồn chính sách đã báo cáo. Các tệp gói thuộc về sổ đăng ký của bạn.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>Quy tắc đang hoạt động và dữ liệu lỗ hổng bảo mật hiện tại cho phép phiên bản này. Sự hết hạn, thu hồi, hoặc các phát hiện mới có thể thay đổi câu trả lời đó.</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>SHA-256 của tệp lưu trữ</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Quay lại danh sách gói phụ thuộc hiện có</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Kiểm tra đồ thị phân giải đầy đủ cho mỗi lần build thực tế, ngay cả khi gói này xuất hiện trong danh mục.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Quyền cấp hiện tại</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Hệ sinh thái</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>Không có mối quan hệ con trực tiếp nào được ghi nhận trong các báo cáo yêu cầu đã được phê duyệt.</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Không ghi nhận thời hạn</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>Không có mối quan hệ gói cha nào được ghi nhận trong các báo cáo yêu cầu đã được phê duyệt. Gói này có thể đã được yêu cầu trực tiếp.</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>Gói</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Bản sao gói</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>Tệp gói và ủy quyền hiện tại</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>Các gói mà hiện vật này đã kéo vào</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Đọc bản ghi gói này</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Nguồn</value>

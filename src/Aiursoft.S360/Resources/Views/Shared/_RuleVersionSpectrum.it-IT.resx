@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>Dettagli su prove e utilizzo</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>Esatta</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>Escluso</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>Escluso per policy</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>Escluso dalla regola</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>Corretto in</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>Storico: {0} progetto/i</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>In questa regola</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>Prerelease</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>Produzione: {0} progetto/i</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>Intervallo non valutabile</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>Regola</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>Mostrando {0} di {1} versioni registrate per questa origine.</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>Escluso dall&apos;approvazione per esclusione</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>Esclusioni delle vulnerabilità</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>Wildcard</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>Ritirato</value>

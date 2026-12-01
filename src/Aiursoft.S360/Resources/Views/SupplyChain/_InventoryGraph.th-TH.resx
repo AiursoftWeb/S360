@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>แหล่งที่มาของแพ็กเกจ</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>การขึ้นชื่อของโปรเจกต์</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>ไฟล์โปรเจกต์</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>แสดงโหนด {0} จาก {1} โหนด</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} ไฟล์โปรเจกต์ · {1} เวอร์ชันแพ็กเกจ</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} เวอร์ชันของแพ็กเกจที่มีช่องโหว่ด้านล่าง</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>แพ็กเกจเสี่ยง {0} รายการในแผนภาพนี้ ซึ่งรวมถึง {1} รายการที่ถูกซ่อนด้วยระดับความลึกหรือตัวกรอง</value>

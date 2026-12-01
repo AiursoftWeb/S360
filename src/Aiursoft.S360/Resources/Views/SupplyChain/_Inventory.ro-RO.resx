@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Un raport mai nou este incomplet. Este afișată ultima instantanee completă; acoperirea curentă nu este verificată.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Toate ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Toate proiectele</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Verificarea curentă a fost trecută</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Verificare curentă reușită ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Refuzarea unei alte descărcări nu va remedia o implementare existentă. Actualizați proiectele afectate și trimiteți noi versiuni de referință.</value>
   </data>
@@ -111,6 +117,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Vulnerabilități cunoscute</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Vulnerabilități cunoscute ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Riscuri de vulnerabilități cunoscute acceptate prin politică</value>
   </data>
@@ -125,6 +134,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Necesită atenție</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Necesită atenție ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Doar cele care necesită atenție</value>
@@ -146,6 +158,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Neverificat</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Neverificat ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet și npm</value>
@@ -216,6 +231,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Risc acceptat</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Risc acceptat ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>Insignă de conformitate S360</value>
   </data>
@@ -261,11 +279,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: nu este inclus în acest audit.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} CVE active</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} bloante / {1} total</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} manifeste de dependențe</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} artefacte de pachete · {1} necesită atenție</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} reușite</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} fișiere de proiect · {1} versiuni de pachete</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} rezultate · Pagina {1} din {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} risc acceptat</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} pachete vulnerabile · {1} alte pachete care necesită atenție</value>

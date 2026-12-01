@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* kan omfatte fremtidige versioner. Foretræk en præcis version, når omfanget skal være begrænset.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Et vilkår for pakkenavn, version, kilde og udløb. Kendte sårbarheder og blokeringer tilsidesætter godkendelse.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Et forbudt navn eller en version. Det har forrang over alle godkendelses- og tillidsregler, herunder for indirekte afhængigheder.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>En betegnelse til at gruppere tillidsregler, ikke et verificeret bevis på, hvem der har udgivet en pakke.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>En matchende regel er ikke det samme som en gennemført kontrol af artefakter eller sårbarheder. Fremtidig CI-integration vil kontrollere alle opløste afhængigheder.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>En pakkeversion rapporteret af CI eller inkluderet i en anmodning.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>En afsluttende * dækker et navnepræfiks. Microsoft.* omfatter ikke den præcise pakke Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>En afsluttende * matcher et præfiks af et navn eller en version. For eksempel matcher System.* ikke den præcise pakke System. En jokerregel kan give adgang til fremtidige udgivelser, så begræns dens kilde og udløbstidspunkt.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Absolut bloklister</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Aktive tillidsregler</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Alle leverandører</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>En præcis regel angiver én pakkeversion. En stjerne (*) i enden dækker et præfiks, potentielt inklusive fremtidige versioner, der ikke er opført i denne katalog.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Begrundelse for godkendelse</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Præcis version</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Præcis versionsregel</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Præcis versus wildcard</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Udløber</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Se et eksempel på en regel før godkendelse</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Preview-, alpha-, beta- og release-candidate-versioner er normalt uden for en regel, medmindre de er eksplicit inkluderet.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Begrundelse</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Registreret artefakt</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Registrerede artefakter</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>Den seneste synkronisering af sårbарheder fejlede. De tidligere færdige resultater forbliver brugbare, indtil de udløber.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>Registrerings-URL, hvorfra arkivet blev hentet. Det er en del af godkendelsen.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Tillidsregel</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Tillidsregler</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>Sårbarhedsrevideringen er forældet. Rapporterede versioner er skjult, indtil en ny revidering er færdig.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Wildcardregel</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Wildcardregler tillader automatisk fremtidige versioner; hashes, der ses for første gang, registreres stadig.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Wildcard-regler kan dække pakker, der endnu ikke er opført her. Brug opslaget for præcis pakke, og gennemse derefter den fulde afhængighedsgraf.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} ekskl.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} uparsed</value>
   </data>
 
 </root>

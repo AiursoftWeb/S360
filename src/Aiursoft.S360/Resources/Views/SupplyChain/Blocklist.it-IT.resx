@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Un blocco ha la precedenza sulle approvazioni esatte e sulle regole di fiducia con caratteri jolly, per ogni origine dei pacchetti.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Un pacchetto corrispondente viene rifiutato indipendentemente dalla fonte, dall&apos;approvazione o dal fatto che sia arrivato come dipendenza diretta o transitiva. Le approvazioni e i controlli storici rimangono come prova di audit.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Elenco di blocco assoluto</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Blocco attivo</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Nome effettivo del pacchetto</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Aggiungi blocco assoluto</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>esecuzioni dei controlli CI</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>La modifica o la disattivazione di un blocco richiede una motivazione e ne conserva la cronologia.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Creato</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Disattiva il blocco</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Disabilitato</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosistema</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Esempi</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Le applicazioni esistenti e i record CI rimangono fatti storici. I nuovi controlli utilizzano la lista di blocco corrente e rifiutano i pacchetti corrispondenti.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Priorità massima</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Come funziona il blocco assoluto</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>I dati sull&apos;impatto riportati di seguito sono esempi basati su oggetti registrati di recente, non conteggi esaustivi. Restringi l&apos;ambito o verifica una regola prima di basarti su questi dati.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Motivo</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Impatto registrato</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Campione di impatto registrato</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Perché disabilitare questo blocco?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd e @ant-design/* sono identità diverse. Blocca esplicitamente ogni nome o prefisso previsto.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>applicazioni</value>

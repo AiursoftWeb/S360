@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Ein abgeschlossener Auflösungsbericht ist ein Beleg für eine Entscheidung, aber kein Beweis dafür, dass ein späterer Build denselben Graphen verwendet hat.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Ein Fingerabdruck dieses aufgelösten Berichts. Review-Entscheidungen sind an diesen Snapshot gebunden, sodass ein geänderter Abhängigkeitsgraph eine neue Entscheidung erfordert.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Bereits autorisiert</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Bewerber können ihre eigenen Anfragen nicht genehmigen. Bitten Sie einen anderen Prüfer unten, diese Anfrage zu prüfen.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Die Freigabe richtet sich nach Paketnamen, Versionen, Quellen und aktuellen Schwachstellendaten.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Genehmigungslink und Nachricht kopiert.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Die Genehmigung dokumentiert eine Entscheidung zu diesem Bericht. Ein zukünftiger Build benötigt weiterhin seine eigene Prüfung der Pakete, die tatsächlich wiederhergestellt oder installiert wurden.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Zustimmung zurückgezogen</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Genehmigt</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Genehmigt vs. geprüft</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Genehmiger</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Autorisiert</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Autorisiert, aber nicht prüfbereit</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Aktuelle Prüfung blockiert</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Entscheidung</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Anfrage zu Abhängigkeiten</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Einführungspfad</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Prüfung erforderlich</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Neue Prüfpunkte</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Nächster Schritt: Einen Genehmiger kontaktieren</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Für diese konkrete Abhängigkeit wurde keine aktuelle Autorisierung gefunden. Eine Genehmigung des Root-Pakets genehmigt sie nicht automatisch.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Derzeit sind keine Prüfer mit Genehmigungsberechtigung konfiguriert. Wenden Sie sich an Ihren Systemadministrator.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Paketrichtlinie</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Zweck</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Diesen Bericht lesen</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Abgelehnt</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Bericht-SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Eingereicht</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Der Pfad von Ihrer direkten Anfrage zu diesem Paket. Er erklärt, warum eine transitive Abhängigkeit erscheint.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Die fehlgeschlagene Anfrage bleibt in deinem Verlauf. Die neue Anfrage wird anhand der heutigen Quell- und Sperrlistenregeln geprüft.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Das Paket hat eine Genehmigung, aber eine Schwachstellenprüfung oder eine andere aktuelle Prüfbedingung verhindert weiterhin, dass CI erfolgreich durchläuft. Eine erneute Genehmigung allein hebt dieses Hindernis nicht auf.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Dieser Bericht ist zur Prüfung durch einen Administrator bereit. Dies ist keine Genehmigung.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Warten auf Genehmigung</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Wer wird diese Anfrage überprüfen</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Antrag zurückziehen</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Zurückgezogen</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Sie — können nicht selbst genehmigen</value>

@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>A package version already recorded by S360; this list does not enumerate the registry or predict future releases.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Back to policy management</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosystem</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Excluded</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Included</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Known matching package versions</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Known package</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Package pattern</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Pattern match</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Pre-release versions</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Preview trust rule</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Read this preview carefully</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Review the source and expiry before creating a rule. Absolute blocks still take priority.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Source</value>

@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>Paketskälla</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Projektberoenden</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>Projektfil</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{0} av {1} noder visas</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} projektfiler · {1} paketversioner</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} sårbara paketversioner nedan</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} sårbara paket i detta diagram, inklusive {1} som döljs av djup eller filter.</value>

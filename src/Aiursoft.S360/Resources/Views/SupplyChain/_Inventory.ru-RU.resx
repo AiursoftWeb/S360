@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Более новый отчёт неполон. Показан последний полный снимок; актуальность данных о покрытии не подтверждена.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Все ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Все проекты</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Текущая проверка пройдена</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Текущая проверка пройдена ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Отказ в повторной загрузке не устранит существующее развёртывание. Обновите затронутые проекты и отправьте новые базовые версии.</value>
   </data>
@@ -114,6 +120,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Известные уязвимости</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Известные уязвимости ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Известные риски уязвимостей, принятые политикой</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Требует внимания</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Требуют внимания ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Только требующие внимания</value>
@@ -149,6 +161,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Не проверено</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Не проверено ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet и npm</value>
@@ -219,6 +234,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Риск принят</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Риск принят ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>Значок соответствия S360</value>
   </data>
@@ -264,11 +282,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: не включён в эту проверку.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} активных CVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} блокирующих / {1} всего</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} манифестов зависимостей</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} артефактов пакетов · {1} требуют внимания</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} пройдено</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} файлов проекта · {1} версий пакетов</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>Результатов: {0} · Страница {1} из {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} принятый риск</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} уязвимых пакетов · {1} других пакетов требуют внимания</value>

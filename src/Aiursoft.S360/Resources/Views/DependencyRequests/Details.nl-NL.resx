@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Een voltooide resolutierapport is bewijs voor een beslissing, niet het bewijs dat een latere build dezelfde grafiek heeft gebruikt.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Een vingerafdruk van dit opgeloste rapport. Reviewbesluiten zijn aan deze momentopname gekoppeld, dus een gewijzigde afhankelijkheidsgraaf vereist een nieuw besluit.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Al geautoriseerd</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Aanvragers kunnen hun eigen aanvragen niet goedkeuren. Vraag een andere beoordelaar hieronder om deze aanvraag te beoordelen.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Goedkeuring volgt pakketnamen, versies, bronnen en actuele kwetsbaarheidsgegevens.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Goedgekeurde link en bericht gekopieerd.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Goedkeuring registreert een beslissing over dit rapport. Een toekomstige build heeft nog steeds zijn eigen controle nodig van de pakketten die daadwerkelijk zijn hersteld of geïnstalleerd.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Goedkeuring ingetrokken</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Goedgekeurd</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Goedgekeurd versus gecontroleerd</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Goedkeurers</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Geautoriseerd</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Wel gemacht, maar nog niet klaar voor controle</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Huidige controle geblokkeerd</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Beslissing</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Aanvraag voor afhankelijkheden</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Introductiepad</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Beoogd voor beoordeling</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Nieuwe beoordelingsitems</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Volgende stap: neem contact op met een goedkeurder</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Er is geen huidige autorisatie gevonden voor deze specifieke afhankelijkheid. Een goedkeuring van een hoofdpakket keurt deze niet automatisch goed.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Er zijn momenteel geen beoordelaars met goedkeuringsmachtiging geconfigureerd. Neem contact op met uw systeembeheerder.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Pakket</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Pakketbeleid</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Doel</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Dit rapport lezen</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Afgewezen</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>SHA-256-rapport</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Ingediend</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>De keten van uw directe aanvraag tot dit pakket. Het legt uit waarom een transitieve afhankelijkheid verschijnt.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Het mislukte verzoek blijft in je geschiedenis staan. Het nieuwe verzoek wordt getoetst aan de bron- en blokkeerlijstregels van vandaag.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Het pakket heeft een goedkeuring, maar een kwetsbaarheidsaudit of een andere actuele controlevoorwaarde voorkomt nog steeds dat CI slaagt. Een nieuwe goedkeuring alleen lost die blokkade niet op.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Dit rapport is gereed voor beoordeling door een beheerder. Het is geen goedkeuring.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Wacht op goedkeuring</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Wie zal dit verzoek beoordelen</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Verzoek intrekken</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Ingetrokken</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>U — kunt niet zelf goedkeuren</value>

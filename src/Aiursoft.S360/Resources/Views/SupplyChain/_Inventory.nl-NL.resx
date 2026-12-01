@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Een nieuwer rapport is onvolledig. De laatste volledige momentopname wordt weergegeven; de huidige dekking is niet geverifieerd.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Alle ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Alle projecten</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Huidelijke check geslaagd</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Huidige controle geslaagd ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Het weigeren van een andere download repareert geen bestaande implementatie. Werk de getroffen projecten bij en dien nieuwe baselines in.</value>
   </data>
@@ -114,6 +120,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Bekende kwetsbaarheden</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Bekende kwetsbaarheden ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Bekende kwetsbaarheidsrisico&apos;s geaccepteerd door beleid</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Vereist aandacht</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Vereist aandacht ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Alleen aandacht vereist</value>
@@ -149,6 +161,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Niet geverifieerd</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Niet geverifieerd ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet en npm</value>
@@ -219,6 +234,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Risque geaccepteerd</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Risico aanvaard ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360-nalevingsbadge</value>
   </data>
@@ -264,11 +282,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: niet opgenomen in deze audit.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} actieve CVE&apos;s</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} blokkerend / {1} totaal</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} afhankelijkheidsmanifesten</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} pakketartefacten · {1} hebben aandacht nodig</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} geslaagd</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} projectbestanden · {1} pakketversies</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} resultaten · Pagina {1} van {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} risico geaccepteerd</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} kwetsbare pakketten · {1} andere pakketten die aandacht nodig hebben</value>

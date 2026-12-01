@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>تقرير الاستكمال المُنجَز هو دليل لاتخاذ قرار، وليس إثباتًا بأن بناءً لاحقًا استخدم نفس الرسم البياني.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>بصمة لهذا التقرير المُحل. قرارات المراجعة مرتبطة بهذه اللقطة، لذا فإن أي تغيير في مخطط الاعتماديات يتطلب قرارًا جديدًا.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>تم التصريح به مسبقًا</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>لا يمكن للمقدِّمين الموافقة على طلباتهم الخاصة. اطلب من أحد المراجعين أدناه مراجعة هذا الطلب.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>تتبع الموافقة أسماء الحزم، والإصدارات، والمصادر، وبيانات الثغرات الأمنية الحالية.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>تم نسخ رابط الموافقة والرسالة.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>توثّق الموافقة قرارًا يتعلق بهذا التقرير. لا يزال البناء المستقبلي بحاجة إلى فحص خاص به للحزم التي استعادها أو ثبّتها فعليًا.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>سُحبت الموافقة</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>معتمد</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>المعتمد مقابل المفحوص</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>الموافقون</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>مصرح به</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>مُصرَّح به ولكن غير جاهز للتحقق</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>تم حظر الفحص الحالي</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>قرار</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>طلب التبعية</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>مسار إدراج الحزمة</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>تحتاج إلى مراجعة</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>عناصر جديدة للمراجعة</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>الخطوة التالية: تواصل مع معتمد</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>لم يتم العثور على تفويض حالي لهذا التبعي المحدد. لا يؤدي اعتماد الحزمة الجذرية إلى اعتمادها تلقائيًا.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>لا يوجد حاليًا أي مراجعين ممنوحين صلاحية الموافقة. يرجى التواصل مع مسؤول النظام.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>الحزمة</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>سياسة الحزمة</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>الغرض</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>قراءة هذا التقرير</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>مرفوض</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>تقرير SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>مُقدَّم</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>مسار الطلب المباشر من هذا الحزمة. يوضح سبب ظهور الاعتمادية المتعددة.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>يظل الطلب الفاشل محفوظًا في سجلك. ويُراجَع الطلب الجديد وفقًا لقواعد المصدر وقائمة الحظر المعمول بها اليوم.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>يتمتع الحزمة بموافقة، لكن تدقيق الثغرات الأمنية أو شرط فحص حالي آخر ما زال يمنع CI من المرور. إعادة الموافقة وحدها لا تزيل هذا المنع.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>هذا التقرير جاهز لمراجعة المسؤول. ولا يُعدّ موافقة.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>بانتظار الموافقة</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>من سيراجع هذا الطلب</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>سحب الطلب</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>مسحوبة</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>أنت — لا يمكنك الموافقة على طلبك بنفسك</value>

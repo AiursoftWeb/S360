@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>Azioni</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>Azioni per {0}</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>Attiva</value>
   </data>
@@ -158,6 +161,9 @@
   </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>Invia la chiave tramite X-S360-Key oppure imposta S360_CHECK_KEY per la CLI. Non includere mai le chiavi negli URL, nel controllo del codice sorgente o nei log.</value>
+  </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>Mostrando {0}-{1} di {2}</value>
   </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>Ordina chiavi API</value>

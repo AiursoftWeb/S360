@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Een blokkering heeft voorrang boven exacte goedkeuringen en wildcard-vertrouwensregels, over alle pakketbronnen heen.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Een overeenkomend pakket wordt gewezen, ongeacht de bron, goedkeuring of of het is aangekomen als een directe of transitieve afhankelijkheid. Historische goedkeuringen en controles blijven behouden als auditbewijs.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Absolute blokkeerlijst</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Actieve blokkade</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Eigenlijke pakketnaam</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Absolute blokkade toevoegen</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>CI-controle-uitvoeringen</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Wijzigen of uitschakelen van een blok vereist een reden en bewaakt de geschiedenis.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Aangemaakt</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Blokkering uitschakelen</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Uitgeschakeld</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosysteem</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Voorbeelden</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Bestaande toepassingen en CI-registraties blijven historische feiten. Nieuwe controles gebruiken de huidige blokkeringslijst en weigeren overeenkomende pakketten.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Hoogste prioriteit</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Hoe absoluut blokkeren werkt</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>De onderstaande impactcijfers zijn voorbeelden op basis van recent vastgelegde objecten, geen volledige tellingen. Pas een regel aan of controleer deze voordat je op deze cijfers afgaat.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Reden</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Geregistreerde impact</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Geregistreerde impactsteekproef</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Waarom dit blok uitschakelen?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd en @ant-design/* zijn verschillende identiteiten. Blokkeer elke beoogde naam of voorvoegsel expliciet.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>applicaties</value>

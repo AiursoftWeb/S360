@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>承認済みアドバイザリ</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>アクティブなCVE（{0}）</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>有効なリスク許容</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>有効なリスク受容（{0}）</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>すべて ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>報告されたパッケージバージョン{0}件すべてが、現在の認可および脆弱性チェックに合格しました。</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>ブロックされたコンプライアンス問題</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>ブロックされた問題 ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>ブロックルール</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>ブロックリスト登録済み</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>ブロックリスト登録済み ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>ルールの閲覧</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>有効期限なし</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>未検証 ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>重大度順：絶対ブロックリスト、アクティブな脆弱性、ソースポリシー、認可、検証待ち。</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>リスク受容</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>{0}件の追加の導入パスを表示</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>ソース拒否 ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>ソースが許可されていません</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>未承認</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>未認証 ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>脆弱性あり ({0})</value>
   </data>
 
 </root>

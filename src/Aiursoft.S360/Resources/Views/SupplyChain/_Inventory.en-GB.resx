@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>All ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>All projects</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Current check passed</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Current check passed ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines.</value>
   </data>
@@ -114,6 +120,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Known vulnerabilities</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Known vulnerabilities ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Known vulnerability risks accepted by policy</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Requires attention</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Needs attention ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Needs attention only</value>
@@ -149,6 +161,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Not verified</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Not verified ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet and npm</value>
@@ -219,6 +234,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Risk accepted</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Risk accepted ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360 compliance badge</value>
   </data>
@@ -264,11 +282,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: not included in this audit.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} active CVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} blocking / {1} total</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} dependency manifests</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} package artifacts · {1} need attention</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} passed</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} project files · {1} package versions</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} results · Page {1} of {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} risk accepted</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} vulnerable packages · {1} other packages needing attention</value>

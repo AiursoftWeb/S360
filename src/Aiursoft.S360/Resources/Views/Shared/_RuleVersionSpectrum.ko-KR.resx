@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>증거 및 사용 세부 정보</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>정확</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>제외됨</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>정책에 의해 제외됨</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>규칙에서 제외됨</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>수정 버전:</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>과거: {0}개 프로젝트</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>이 규칙 내</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>사전 출시</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>프로덕션: {0}개 프로젝트</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>범위를 평가할 수 없습니다</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>규칙</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>이 소스에서 기록된 {1}개 버전 중 {0}개를 표시 중입니다.</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>제외로 인해 승인에서 제외됨</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>취약점 제외</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>와일드카드</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>취하됨</value>

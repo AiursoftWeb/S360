@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>Pakiet włączany przez inny pakiet. CI raportuje te zależności na podstawie listy zależności builda.</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>Pojedyncza opublikowana wersja, np. 10.0.12. Nie żądaj w tym formularzu 10.*, latest ani zakresu wersji.</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Po zakończeniu rozstrzygania skontaktuj się z dowolnym recenzentem poniżej, aby zatwierdzić Twoje żądanie.</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI raportuje, które wersje zostały wybrane dla każdego buildu. Ta prośwa zawiera wyłącznie pakiety wprowadzone powyżej.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Wybierz rejestr dla wybranego ekosystemu. Źródło stanowi część materiałów dowodowych z przeglądu.</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>Bezpośrednie zależności, jedna nazwa@wersja w każdym wierszu</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>Zależność bezpośrednia</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosystem</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>Wpisz tylko pakiety, które wybierasz bezpośrednio; S360 wykryje ich zależności przechodnie. Użyj dokładnej wersji, a nie symbolu wieloznacznego.</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>Dokładna wersja</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>Na przykład: Microsoft.EntityFrameworkCore@10.0.12. Wpisz każdy pakiet, który wymaga zatwierdzenia.</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>Szczegóły pakietu</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>Źródło pakietu</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>Źródło pakietu nie jest już dozwolone w kontrolach S360.</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>Projekt (opcjonalnie)</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>Gotowe do przeglądu</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>Ostatnie zgłoszenia</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>Poproś o zatwierdzenie dokładnych wersji pakietów przed dodaniem ich do projektu.</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>Kontekst rozwiązywania</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Źródło</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>Zacznij od dokładnych pakietów, których potrzebuje Twój projekt. Sprawdź powstały raport, zanim zaczniesz polegać na zatwierdzeniu.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>Wyślij prośbę</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>Pakiet i dokładna wersja, które wpisujesz samodzielnie. Dodaj jedną nazwę@wersję w każdym wierszu.</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>Rejestr wybrany dla tego żądania. Identyczna nazwa i wersja z innego źródła stanowią inny materiał do weryfikacji.</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>Rejestr, z którego pobierane jest archiwum pakietu. Pakiet z innego rejestru wymaga osobnej weryfikacji.</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>Żądana lista pakietów jest gotowa do sprawdzenia. Nie oznacza to, że żądanie zostało zatwierdzone.</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>Śledź postępy w weryfikacji i decyzje dotyczące zgłoszonych przez Ciebie zależności.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>Zależność pośrednia</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>Zrozum swoje żądanie</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>Kto może zatwierdzić Twoje żądanie</value>

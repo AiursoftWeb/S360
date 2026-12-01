@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Một quy trình làm việc thiết thực</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Thông báo lỗ hổng bảo mật đã được công bố. Một số sử dụng định danh CVE; các số khác sử dụng GHSA hoặc một định danh khác.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>Một quy tắc có thể bao phủ các phiên bản tương lai. Các lệnh chặn, thu hồi và lỗ hổng bảo mật đã biết vẫn được áp dụng.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Danh mục được phép có thể tìm kiếm</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Phê duyệt bao gồm tên gói và phạm vi phiên bản; các máy chủ gói xác thực và lưu trữ các tệp vào bộ nhớ đệm.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Phê duyệt hàng loạt dựa trên báo cáo, đồng thời giữ lại các quyết định riêng cho từng gói và lịch sử xét duyệt của chúng.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Hỗ trợ múi giờ tích hợp với USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI báo cáo cả các phụ thuộc trực tiếp và gián tiếp. S360 kiểm tra từng gói được báo cáo đối chiếu với các quy tắc.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI báo cáo danh sách phụ thuộc của nó. S360 sử dụng danh sách này để xác định các dự án bị ảnh hưởng bởi lỗ hổng bảo mật.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Trải nghiệm phát triển</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Trực tiếp và bắc cầu</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Yêu cầu trực tiếp</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Mở trang không gian làm việc để xem các giải thích cụ thể cho từng tác vụ.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Mở không gian làm việc của bạn</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Sẵn sàng sử dụng ngay</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Chính sách gói</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Quy tắc gói và cảnh báo CVE</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Tích hợp liền mạch với bất kỳ nhà cung cấp OpenID Connect nào, đồng thời tự động đồng bộ hóa vai trò.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Thông báo bảo mật</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Xem cách hoạt động</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Mẫu này được xây dựng để triển khai dễ dàng. Nó bao gồm hỗ trợ Docker đầy đủ, vì vậy bạn có thể đóng gói ứng dụng của mình và chạy nó ở bất cứ đâu. Bạn cũng có thể triển khai trực tiếp lên IIS, Azure App Service hoặc bất kỳ máy chủ nào hỗ trợ ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Những thuật ngữ đằng sau quy trình làm việc</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Đây là một dự án mẫu</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Tại sao nên sử dụng Mẫu Aiursoft?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Quy tắc wildcard</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

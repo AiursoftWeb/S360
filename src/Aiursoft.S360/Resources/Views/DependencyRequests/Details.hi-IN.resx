@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>एक पूर्ण रिज़ॉल्यूशन रिपोर्ट एक निर्णय के लिए प्रमाण है, यह साबित करने का प्रमाण नहीं है कि बाद की बिल्ड ने वही ग्राफ़ इस्तेमाल किया।</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>इस हल की गई रिपोर्ट का एक फिंगरप्रिंट। समीक्षा निर्णय इस स्नैपशॉट से जुड़े होते हैं, इसलिए एक बदले हुए निर्भरता ग्राफ़ के लिए एक नया निर्णय आवश्यक है।</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>पहले से अधिकृत</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>अर्जीदाता अपनी ही अर्ज़ी को स्वीकृत नहीं कर सकते। नीचे दिए गए किसी अन्य समीक्षक से इस अर्ज़ी की समीक्षा करने का अनुरोध करें।</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>अनुमोदन पैकेज नामों, संस्करणों, स्रोतों और वर्तमान कमजोरी डेटा के अनुरूप होता है।</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>अनुमोदन लिंक और संदेश कॉपी किया गया।</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>अनुमोदन इस रिपोर्ट के बारे में एक निर्णय दर्ज करता है। एक भविष्य की बिल्ड को उन पैकेजों की अपनी जाँच की आवश्यकता होती है जिन्हें उसने वास्तव में पुनर्स्थापित या इंस्टॉल किया है।</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>स्वीकृति वापस ली गई</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>स्वीकृत</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>स्वीकृत बनाम जाँचा गया</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>अनुमोदक</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>अनुमोदित</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>अधिकृत, लेकिन जाँच के लिए तैयार नहीं</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>वर्तमान जाँच अवरुद्ध है</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>निर्णय</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>निर्भरता अनुरोध</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>परिचय पथ</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>समीक्षा आवश्यक</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>समीक्षा के नए आइटम</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>अगला चरण: एक अनुमोदक से संपर्क करें</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>इस विशिष्ट निर्भरता के लिए कोई वर्तमान अधिकृतिकरण नहीं मिला। रूट पैकेज की स्वीकृति स्वतः इसकी स्वीकृति नहीं करती।</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>अभी तक अनुमोदन की अनुमति वाले कोई समीक्षक कॉन्फ़िगर नहीं किए गए हैं। अपने सिस्टम एडमिनिस्ट्रेटर से संपर्क करें।</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>पैकेज</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>पैकेज नीति</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>उद्देश्य</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>इस रिपोर्ट को पढ़ना</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>अस्वीकृत</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>रिपोर्ट SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>समापित</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>आपके प्रत्यक्ष अनुरोध से इस पैकेज तक का शृंखला। यह समझाता है कि एक अप्रत्यक्ष निर्भरता क्यों प्रकट होती है।</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>असफल अनुरोध आपके इतिहास में बना रहेगा। नए अनुरोध की जाँच आज के स्रोत और ब्लॉकलिस्ट के नियमों के अनुसार की जाएगी।</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>पैकेज की एक स्वीकृति है, लेकिन एक कमजोरी ऑडिट या कोई अन्य वर्तमान जांच स्थिति अभी भी CI को पास होने से रोकती है। केवल पुनः-स्वीकृति उस रोक को हटा नहीं पाती।</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>यह रिपोर्ट प्रशासक की समीक्षा के लिए तैयार है। यह अनुमोदन नहीं है।</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>अनुमोदन के लिए प्रतीक्षा में</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>यह अनुरोध कौन समीक्षा करेगा</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>अनुरोध वापस लें</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>प्रत୍ୟाहृत</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>आप — स्वयं अनुमोदन नहीं कर सकते</value>

@@ -81,6 +81,9 @@
   <data name="Fit view" xml:space="preserve">
     <value>Sesuaikan tampilan</value>
   </data>
+  <data name="From your project to every package" xml:space="preserve">
+    <value>Dari proyek Anda ke setiap paket</value>
+  </data>
   <data name="Full screen" xml:space="preserve">
     <value>Layar penuh</value>
   </data>
@@ -131,6 +134,9 @@
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Sumber paket</value>
+  </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Ketergantungan proyek</value>
   </data>
   <data name="Project file" xml:space="preserve">
     <value>File proyek</value>
@@ -203,6 +209,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{0} dari {1} node ditampilkan</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} file proyek · {1} versi paket</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} versi paket rentan di bawah ini</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} paket rentan dalam diagram ini, termasuk {1} yang tersembunyi karena batas kedalaman atau filter.</value>

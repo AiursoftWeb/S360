@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Alur kerja praktis</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Pemberitahuan kerentanan yang telah dipublikasikan. Beberapa menggunakan pengidentifikasi CVE; yang lain menggunakan GHSA atau pengidentifikasi lain.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>Aturan dapat mencakup versi mendatang. Blokir, pencabutan, dan kerentanan yang diketahui tetap berlaku.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Katalog izin yang dapat ditelusuri</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Persetujuan mencakup nama paket dan rentang versi; server paket memvalidasi dan meng-cache file.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Setujui sekumpulan yang disertai laporan sambil tetap mencatat keputusan untuk setiap paket dan riwayat peninjauannya.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Dukungan zona waktu bawaan dengan USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI melaporkan dependensi langsung dan transitif. S360 memeriksa setiap paket yang dilaporkan terhadap aturan.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI melaporkan daftar dependensinya. S360 menggunakannya untuk mengidentifikasi proyek yang terpengaruh oleh kerentanan.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Pengalaman Pengembang</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Langsung dan transitif</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Permintaan langsung</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Sumber Terbuka</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Buka halaman ruang kerja untuk penjelasan yang spesifik untuk setiap tugas.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Buka ruang kerja Anda</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Siap Pakai</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Kebijakan paket</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Aturan paket dan peringatan CVE</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Terintegrasi dengan mulus bersama penyedia OpenID Connect apa pun, dengan sinkronisasi peran otomatis.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Saran Keamanan</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Lihat cara kerjanya</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Template ini dibangun untuk kemudahan penerapan. Template ini mencakup dukungan Docker penuh, sehingga Anda dapat meng-container-kan aplikasi Anda dan menjalankannya di mana saja. Anda juga dapat menerapkannya langsung ke IIS, Azure App Service, atau server apa pun yang mendukung ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Istilah di balik alur kerja</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Ini adalah proyek templat</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Mengapa Menggunakan Template Aiursoft?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Aturan wildcard</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

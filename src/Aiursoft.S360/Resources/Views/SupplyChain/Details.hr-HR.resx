@@ -18,11 +18,23 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Authorization expires" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Prijavljeni naziv paketa, verzija i izvor politike. Datoteke paketa pripadaju vašem registru.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>Aktivno pravilo i podaci o trenutnim ranjivostima dopuštaju ovu verziju. Istek, opoziv ili nova otkrića mogu promijeniti taj odgovor.</value>
+  </data>
+  <data name="Authorization expires" xml:space="preserve">
     <value>Istek odobrenja</value>
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Natrag na dostupne ovisnosti</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Provjerite potpuni riješeni graf za svaku stvarnu izgradnju, čak i kada se ovaj paket pojavljuje u katalogu.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Trenutna odobrenja</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosustav</value>
@@ -39,11 +51,20 @@
   <data name="Matching authorization" xml:space="preserve">
     <value>Podudarno odobrenje</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Nema zabilježenog isteka</value>
+  </data>
   <data name="Package" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Artefakt paketa</value>
+  </data>
   <data name="Package version and current authorization" xml:space="preserve">
     <value>Verzija paketa i trenutna ovlast</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Pročitajte ovaj zapis paketa</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Izvor</value>

@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>स्वीकृत सलाह</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>सक्रिय CVE ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>सक्रिय जोखिम स्वीकार</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>सक्रिय जोखिम स्वीकारण ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>सभी ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>सभी {0} रिपोर्ट किए गए पैकेज वर्ज़न वर्तमान प्राधिकरण और कमज़ोरी जाँचों से गुज़रे।</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>अवरोधक अनुपालन मुद्दे</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>ब्लॉकिंग मुद्दे ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>ब्लॉकिंग नियम</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>ब्लॉकलिस्टेड</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>ब्लॉकलिस्ट किया गया ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>नियम ब्राउज़ करें</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>कोई समाप्ति दर्ज नहीं</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>सत्यापित नहीं ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>गंभीरता के अनुसार क्रमबद्ध: निरपेक्ष ब्लॉकलिस्ट, सक्रिय कमजोरियाँ, स्रोत नीति, अधिकृतिकरण और लंबित सत्यापन।</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>जोखिम स्वीकारण</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>{0} और परिचय पथ दिखाएँ</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>स्रोत अस्वीकृत ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>स्रोत की अनुमति नहीं है</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>अनधिकृत</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>अनधिकृत ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>संवेदनशील ({0})</value>
   </data>
 
 </root>

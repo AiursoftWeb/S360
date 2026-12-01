@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* voi kattaa tulevat julkaisut. Käytä tarkkaa versiota, kun soveltamisalan tulee olla suppea.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Ehto pakettin nimeä, versiota, lähdettä ja vanhenemistaikaa varten. Tunnetut haavoittuvuudet ja estot ohittavat hyväksynnän.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Kielloitu nimi tai versio. Se on voimassa kaikkia hyväksyntä- ja luottamus sääntöjä kohtaan, myös epäsuoria riippuvuuksia koskevat säännöt mukaan lukien.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>Luottamussääntöjen ryhmittelyyn tarkoitettu nimike, ei vahvistettu todiste paketin julkaisijasta.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>Vastaavuussääntö ei tarkoita, että artefakti tai haavoittuvuustarkistus olisi valmis. Tuleva CI-integraatio tarkistaa kaikki ratkaistut riippuvuudet.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Paketin versio, joka on ilmoitettu CI-järjestelmässä tai sisällytetty pyyntöön.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>Loppuun sijoitettu * kattaa nimietuliitteen. Microsoft.* ei sisällä täsmällistä pakettia Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>Nimen tai version etuliitettä vastaavaan sääntöön voi lisätä loppuun *-merkin. Esimerkiksi System.* ei vastaa täsmälleen pakettia System. Jokerimerkkisääntö voi sallia tulevat julkaisut, joten rajaa sen lähde ja voimassaoloaika.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Absoluuttinen estolista</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Aktiiviset luottamussäännöt</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Kaikki toimittajat</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Tarkka sääntö nimittää yhden paketin version. Päättävä * kattaa etuliitteen, mahdollisesti sisällyttäen tulevat versiot, joita ei ole lueteltu tässä katalogissa.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Hyväksynnän syy</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Tarkka versio</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Tarkka versiosääntö</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Tarkat ja villikorttisäännöt</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Vanhenee</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Esikatsele sääntö ennen hyväksymistä</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Esikatselu-, alfa-, beeta- ja julkaisuvalmiudet-versionit ovat normaalisti säännön ulkopuolella, ellei niitä ole sisällytetty siihen nimenomaisesti.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Syy</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Kirjattu artefakti</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Tallennetut artefaktit</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>Uusin haavoittuvuuksien synkronointi epäonnistui. Edelliset valmiit tulokset ovat edelleen käytettävissä, kunnes ne vanhenevat.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>Rekisterin URL-osoite, josta arkisto on saatu. Se on osa valtuutusta.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Luottamus sääntö</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Luottamussäännöt</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>Haavoittuvuudentarkistus on vanhentunut. Raportoituja versioita ei näytetä, kunnes uusi tarkistus on valmis.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Jokaisensääntö</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Jokerisäännöt sallivat automaattisesti tulevat versiot; ensimmäisellä kerralla havaitut tiivisteet tallennetaan silti.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Jokaismerkkisäännöt voivat kattaa paketteja, joita ei vielä ole luetteloitu täällä. Käytä tarkan paketin haku, ja tarkista sitten koko riippuvuuskartta.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE:tä</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} poiss.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} tulkittu</value>
   </data>
 
 </root>

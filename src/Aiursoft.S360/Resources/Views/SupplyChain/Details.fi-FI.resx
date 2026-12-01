@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Raportoitu paketin nimi, versio ja käytännön lähde. Paketin tiedostot kuuluvat rekisteriisi.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>Aktiivinen sääntö ja nykyinen haavoittuvuusdata sallivat tämän version. Vanhentuminen, kumoaminen tai uudet havainnot voivat muuttaa tätä vastausta.</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>Arkiston SHA-256-tarkistussumma</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Takaisin saatavilla oleviin riippuvuuksiin</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Tarkista täydellinen ratkaistu graafi jokaiselle todelliselle buildille, vaikka tämä paketti esiintyisi katalogissa.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Nykyinen valtuutus</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosysteemi</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>Hyväksytyissä pyyntiraporteissa ei ole kirjattu suoraa lapsisuhdetta.</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Ei erääntymispäivää rekisteröity</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>Hyväksyttyjen pyyntöraporttien perusteella yläriippuvuussuhdetta ei ole kirjattu. Tämä paketti on saatettu pyytää suoraan.</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>Paketti</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Pakettiartefakti</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>Pakettitiedosto ja voimassa oleva valtuutus</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>Tämän paketin tuomat paketit</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Lue tämä pakettitietue</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Lähde</value>

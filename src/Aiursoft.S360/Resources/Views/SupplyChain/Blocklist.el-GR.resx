@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Ένα μπλοκ έχει προτεραιότητα έναντι των ακριβών εγκρίσεων και των κανόνων εμπιστοσύνης με άγκιστρο, σε κάθε πηγή πακέτων.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Ένα ταιριακό πακέτο απορρίπτεται ανεξαρτήτως πηγής, έγκρισης ή του αν ήρθε ως άμεση ή μεταβατική εξάρτηση. Οι ιστορικές εγκρίσεις και ελέγξεις παραμένουν ως αποδεικτικά στοιχεία ελέγχου.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Απόλυτη λίστα αποκλεισμού</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Ενεργό μπλοκ</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Πραγματικό όνομα πακέτου</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Προσθήκη απόλυτου αποκλεισμού</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>Εκτελέσεις ελέγχων CI</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Η αλλαγή ή η απενεργοποίηση ενός μπλοκ απαιτεί αιτιολόγηση και διατηρεί το ιστορικό του.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Δημιουργήθηκε</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Απενεργοποίηση αποκλεισμού</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Απενεργοποιημένη</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Οικοσύστημα</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Παραδείγματα</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Οι υπάρχουσες εφαρμογές και τα αρχεία CI παραμένουν ιστορικά γεγονότα. Οι νέες ελέγχουν χρησιμοποιούν τη τρέχουσα λίστα αποκλεισμών και απορρίπτουν τα ταιριάζοντα πακέτα.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Υψηλότερη προτεραιότητα</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Πώς λειτουργεί η απόλυτη αποκλειστική αφαίρεση</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Τα παρακάτω στοιχεία επίδρασης είναι ενδεικτικά, βασίζονται σε αντικείμενα που καταγράφηκαν πρόσφατα και δεν αποτελούν πλήρη καταμέτρηση. Περιορίστε ή ελέγξτε έναν κανόνα προτού βασιστείτε σε αυτά τα στοιχεία.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Αιτιολογία</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Καταγεγραμμένο αντίκτυπο</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Καταγεγραμμένο δείγμα επιπτώσεων</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Γιατί να απενεργοποιηθεί αυτός ο αποκλεισμός;</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>Τα ant-design, antd και @ant-design/* είναι διαφορετικές ταυτότητες. Αποκλείστε κάθε επιθυμητό όνομα ή πρόθεμα ρητά.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>εφαρμογές</value>

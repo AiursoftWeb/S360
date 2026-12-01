@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Заведене ім&apos;я пакета, версія та джерело політики. Файли пакета належать до вашого реєстру.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>Активне правило та поточні дані про вразливості дозволяють цю версію. Термін дії, анулювання або нові виявлення можуть змінити цю відповідь.</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>SHA-256 архіву</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Назад до доступних залежностей</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Перевірте повний розв&apos;язаний граф для кожної фактичної збірки, навіть якщо цей пакет з&apos;являється в каталозі.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Поточне уповноваження</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Екосистема</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>У звітах про схвалені запити не зафіксовано прямих дочірніх зв’язків.</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Строк дії не записано</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>У звітах про схвалені запити не зафіксовано жодного батьківського зв’язку. Можливо, цей пакет було запитано безпосередньо.</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>Пакет</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Артефакт пакета</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>Файл пакета та чинний дозвіл</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>Пакети, які було залучено цим артефактом</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Прочитайте цей запис пакета</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Джерело</value>

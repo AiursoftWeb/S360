@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>Прийняті бюлетені</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>Активна CVE ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>Активні прийняття ризиків</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>Активні прийняття ризиків ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Усі ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>Усі {0} повідомлених версій пакетів пройшли поточні перевірки авторизації та вразливостей.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>Блокувальні проблеми відповідності</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>Блокувальні проблеми ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>Правило блокування</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>Заблоковані</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>Заблоковано ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>Переглянути правила</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>Строк дії не зафіксовано</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Не перевірено ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>Відсортовано за рівнем важливості: абсолютний чорний список, активні вразливості, політика джерела, авторизація та очікувальна верифікація.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>Прийняття ризиків</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>Показати ще {0} шляхів введення</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>Джерело заборонено ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>Джерело не дозволено</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Неавторизований</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>Неавторизовані ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>Вразливі ({0})</value>
   </data>
 
 </root>

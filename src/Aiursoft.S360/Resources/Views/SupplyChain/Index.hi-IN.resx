@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* भविष्य के रिलीज़ को भी शामिल कर सकता है। यदि दायरा सीमित रखना हो, तो सटीक संस्करण चुनें।</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>पैकेज नाम, संस्करण, स्रोत और समाप्ति पर एक शर्त। ज्ञात कमजोरियाँ और ब्लॉक अनुमोदन को अधिरोधित करते हैं।</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>एक वर्जित नाम या संस्करण। यह हर स्वीकृति और विश्वास नियम के ऊपर प्राथमिकता रखता है, अप्रत्यक्ष निर्भरताओं के लिए भी।</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>विश्वास नियमों को समूहित करने के लिए एक लेबल, पैकेज प्रकाशक का सत्यापित प्रमाण नहीं।</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>मेल खाने वाला नियम, आर्टिफ़ैक्ट या सुरक्षा-कमज़ोरी की जाँच पूरी होने के समान नहीं है। भविष्य में CI एकीकरण हर हल की गई निर्भरता का सत्यापन करेगा।</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>CI द्वारा रिपोर्ट किया गया पैकेज वर्शन या अनुरोध में शामिल किया गया।</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>अंत में लगा * नाम के उपसर्ग से मेल खाता है। Microsoft.* में सटीक पैकेज Microsoft शामिल नहीं है।</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>अंत में लगा * नाम या संस्करण के उपसर्ग से मेल खाता है। उदाहरण के लिए, System.* बिल्कुल System पैकेज से मेल नहीं खाता। वाइल्डकार्ड नियम भविष्य में जारी होने वाले संस्करणों को भी अनुमति दे सकता है, इसलिए इसके स्रोत और समाप्ति समय को सीमित रखें।</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>पूर्ण ब्लॉकलिस्ट</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>सक्रिय विश्वास नियम</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>सभी आपूर्तिकर्ता</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>एक सटीक नियम एक पैकेज संस्करण का नाम लेता है। एक ट्रेलिंग * एक प्रीफिक्स को कवर करता है, जिसमें संभवतः भविष्य के संस्करण शामिल हो सकते हैं जो इस कैटलॉग में सूचीबद्ध नहीं हैं।</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>अनुमोदन का कारण</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>सटीक संस्करण</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>सटीक संस्करण नियम</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>सटीक बनाम वाइल्डकार्ड</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>समाप्ति</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>स्वीकृति से पहले नियम का पूर्वावलोकन करें</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>पूर्वदर्शन, अल्फा, बीटा और रिलीज़-उम्मीदवार संस्करण सामान्यतः नियम के बाहर होते हैं, जब तक कि उन्हें स्पष्ट रूप से शामिल न किया गया हो।</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>कारण</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>रिकॉर्ड किया गया आर्टिफैक्ट</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>रिकॉर्ड किए गए आर्टिफैक्ट</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>हाल की वल्नेरेबिलिटी सिंक्रेनोज़ेशन विफल रही है। पिछले पूर्ण परिणाम तब तक उपयोगी रहेंगे जब तक कि वे समाप्त न हो जाएँ।</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>वह रजिस्ट्री URL जिससे आर्काइव प्राप्त किया गया था। यह अधिकृतिकरण का हिस्सा है।</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>विश्वसनीयता नियम</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>विश्वास नियम</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>संवेदनशीलता ऑडिट पुराना है। एक नया ऑडिट पूरा होने तक रिपोर्ट किए गए संस्करण छिपाए गए हैं।</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>वाइल्डकार्ड नियम</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>वाइल्डकार्ड नियम भविष्य के संस्करणों को अपने-आप अनुमति देते हैं; पहली बार देखे गए हैश फिर भी दर्ज किए जाते हैं।</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>वाइल्डकार्ड नियम अभी तक यहां सूचीबद्ध नहीं किए गए पैकेजों को भी कवर कर सकते हैं। सटीक-पैकेज लुकअप का उपयोग करें, फिर पूरे निर्भरता ग्राफ की समीक्षा करें।</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} अपवाद</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} अनपार्स</value>
   </data>
 
 </root>

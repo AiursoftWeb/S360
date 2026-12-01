@@ -81,6 +81,9 @@
   <data name="Fit view" xml:space="preserve">
     <value>Προσαρμογή προβολής</value>
   </data>
+  <data name="From your project to every package" xml:space="preserve">
+    <value>Από το έργο σας σε κάθε πακέτο</value>
+  </data>
   <data name="Full screen" xml:space="preserve">
     <value>Πλήρης οθόνη</value>
   </data>
@@ -131,6 +134,9 @@
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Πηγή πακέτου</value>
+  </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Εξαρτήσεις προγράμματος</value>
   </data>
   <data name="Project file" xml:space="preserve">
     <value>Αρχείο έργου</value>
@@ -203,6 +209,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>Εμφανίζονται {0} από {1} κόμβους</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} αρχεία έργου · {1} εκδόσεις πακέτων</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} ευάλωτες εκδόσεις πακέτων παρακάτω</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} ευάλωτα πακέτα σε αυτό το διάγραμμα, συμπεριλαμβανομένων {1} που αποκρύπτονται λόγω βάθους ή φίλτρων.</value>

@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Ένα όνομα και μια έκδοση που ικανοποιούν τον προτεινόμενο κανόνα σε αυτή την πηγή. Δεν αποτελεί απόδειξη καθαρού ελέγχου ευρωστίας ή εγκριμένου γράφου εξαρτήσεων.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>Μια έκδοση πακέτου που έχει ήδη καταγραφεί από το S360; αυτός ο κατάλογος δεν αναφέρει το μητρώο ούτε προβλέπει μελλοντικές εκδόσεις.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Επιστροφή στη διαχείριση πολιτικών</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Οικοσύστημα</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Εξακρίβωση</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Επεκλείεται</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Γνωστές εκδόσεις πακέτων που ταιριάζουν</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Γνωστό πακέτο</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>Δεν εμφανίζεται σε αυτήν την προεπισκόπηση καμία καταγεγραμμένη έκδοση πακέτου που να ταιριάζει. Ένα σύμβολο μπαλαντέρ μπορεί παρ’ όλα αυτά να αντιστοιχεί σε μελλοντικά ή μη καταγεγραμμένα πακέτα.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Μοτίβο πακέτου</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Ταίριασμα προτύπου</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Εκδόσεις προέκδοσης</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Προεπισκόπηση κανόνα εμπιστοσύνης</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Διαβάστε προσεκτικά αυτή την προεπισκόπηση</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Εξετάστε την πηγή και την ημερομηνία λήξης πριν δημιουργήσετε έναν κανόνα. Οι απόλυτοι αποκλεισμοί εξακολουθούν να έχουν προτεραιότητα.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Πηγή</value>

@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>ब्लॉक हर पैकेज स्रोत में, सटीक अनुमोदनों और विल्डकार्ड ट्रस्ट नियमों पर प्राथमिकता रखता है।</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>कोई भी मेल करने वाला पैकेज, चाहे स्रोत, अनुमोदन या यह कि यह सीधे या पारवर्ती निर्भरता के रूप में आया हो, अस्वीकार कर दिया जाता है। ऐतिहासिक अनुमोदन और जाँचें ऑडिट प्रमाण के रूप में बनी रहती हैं।</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>पूर्ण अवरोध सूची</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>सक्रिय ब्लॉक</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>वास्तविक पैकेज का नाम</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>पूर्ण प्रतिबंध जोड़ें</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>CI जाँच रन</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>ब्लॉक को बदलने या अक्षम करने के लिए एक कारण आवश्यक है और इसका इतिहास संरक्षित रहता है।</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>निर्मित</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>ब्लॉक निष्क्रिय करें</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>अक्षम</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>इकोसिस्टम</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>उदाहरण</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>मौजूदा एप्लिकेशन और CI रिकॉर्ड ऐतिहासिक तथ्य के रूप में बने रहते हैं। नए जाँच वर्तमान ब्लॉकलिस्ट का उपयोग करते हैं और मिलान वाले पैकेजों को अस्वीकार करते हैं।</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>सर्वोच्च प्राथमिकता</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>अbsolute ब्लॉकिंग कैसे काम करता है</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>नीचे दिए गए प्रभाव के आँकड़े हाल ही में दर्ज की गई वस्तुओं के नमूने हैं, पूरी गणना नहीं। इन आँकड़ों पर भरोसा करने से पहले नियम को सीमित करें या उसकी समीक्षा करें।</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>कारण</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>रिकॉर्डेड इम्पैक्ट</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>दर्ज प्रभाव का नमूना</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>इस ब्लॉक को निष्क्रिय क्यों करें?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd, और @ant-design/* अलग-अलग पहचान हैं। प्रत्येक निर्दिष्ट नाम या प्रीफिक्स को स्पष्ट रूप से ब्लॉक करें।</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>एप्लिकेशन</value>

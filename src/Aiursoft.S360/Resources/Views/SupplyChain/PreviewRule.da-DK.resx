@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Et navn og en version, der opfylder den foreslåede regel for denne kilde. Det er ikke bevis for en ren sårbarhedsrevision eller en godkendt afhængighedsgraf.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>En pakkeversion, der allerede er registreret af S360; denne liste gengiver ikke registeret i sin helhed eller forudser fremtidige udgivelser.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Tilbage til administration af politikker</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Økosystem</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Udelukket</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Inkluderet</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Kendte matchende pakkeversioner</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Kendt pakke</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>Ingen matchende registreret pakkeversion vises i denne forhåndsvisning. Et jokertegn kan stadig matche fremtidige eller ikke-registrerede pakker.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Pakkemønster</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Mønstermatch</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Pre-releaseversioner</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Forhåndsvis tillidsregel</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Læs denne forudvisning omhyggeligt</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Gennemgå kilde og udløb, før du opretter en regel. Absolutte bloker har fortsat forrang.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Kilde</value>

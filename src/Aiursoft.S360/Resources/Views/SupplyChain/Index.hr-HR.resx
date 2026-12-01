@@ -21,8 +21,23 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* može pokriti buduće izdaje. Preferirajte točnu verziju ako opseg treba biti usko definiran.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Uvjet za naziv paketa, verziju, izvor i rok važenja. Poznate ranjivosti i blokade nadjačavaju odobrenje.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Zabranjeno ime ili verzija. Ima prednost nad svim pravilima odobrenja i povjerenja, uključujući i za neizravne ovisnosti.</value>
+  </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Verzija paketa prijavljena putem CI-ja ili uključena u zahtjev.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Apsolutna blokirajuća lista</value>
+  </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Aktivna pravila povjerenja</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Točna pravila navode jednu verziju paketa. Završna * pokriva prefiks, potencijalno uključujući buduće verzije koje nisu navedene u ovom katalogu.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Razlog odobrenja</value>
@@ -59,6 +74,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Točna verzija</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Pravilo za točnu verziju</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Točno u usporedbi s divljom karticom</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Istječe</value>
@@ -141,6 +162,12 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Pregled pravila prije odobrenja</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Verzije za pregled, alfa, beta i kandidati za izdanje normalno su izvan pravila osim ako nisu izričito uključeni.</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Zabilježen artefakt</value>
+  </data>
   <data name="Reported versions" xml:space="preserve">
     <value>Prijavljene verzije</value>
   </data>
@@ -165,6 +192,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>Najnovija sinkronizacija ranjivosti nije uspjela. Prethodno dovršeni rezultati ostaju upotrebljivi dok ne isteknu.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>URL registra iz kojeg je arhiva dobivena. Dio je ovlaštenja.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Pravilo povjerenja</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Pravila povjerenja</value>
   </data>
@@ -182,6 +215,21 @@
   </data>
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>Audit ranjivosti je zastarjeli. Prijavljene verzije su skrivene dok se novi audit ne dovrši.</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Šablonasto pravilo</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Pravila s divljim karticama mogu obuhvatiti pakete koji još nisu navedeni ovdje. Koristite pretragu točnog paketa, a zatim pregledajte cijeli graf ovisnosti.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} izuz.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} neparsirano</value>
   </data>
 
 </root>

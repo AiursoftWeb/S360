@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Blok memiliki prioritas lebih tinggi daripada persetujuan eksak dan aturan kepercayaan wildcard, di seluruh sumber paket.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Paket yang cocok ditolak terlepas dari sumber, persetujuan, atau apakah ia tiba sebagai dependensi langsung atau transitif. Persetujuan dan pemeriksaan historis tetap ada sebagai bukti audit.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Daftar blokir mutlak</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Blok aktif</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Nama paket sebenarnya</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Tambahkan pemblokiran mutlak</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>proses pemeriksaan CI</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Mengubah atau menonaktifkan blokir memerlukan alasan dan menyimpan sejarahnya.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Dibuat</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Nonaktifkan pemblokiran</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Nonaktif</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosistem</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Contoh</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Aplikasi dan catatan CI yang ada tetap menjadi fakta historis. Pemeriksaan baru menggunakan daftar blokir saat ini dan menolak paket yang cocok.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Prioritas Tertinggi</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Cara kerja pemblokiran absolut</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Angka dampak di bawah ini merupakan sampel dari objek yang baru-baru ini tercatat, bukan jumlah keseluruhan. Persempit atau tinjau aturan sebelum mengandalkan angka-angka ini.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Alasan</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Dampak yang tercatat</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Sampel dampak yang tercatat</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Mengapa menonaktifkan pemblokiran ini?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd, dan @ant-design/* adalah identitas yang berbeda. Blokir setiap nama atau awalan yang dimaksud secara eksplisit.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>aplikasi</value>

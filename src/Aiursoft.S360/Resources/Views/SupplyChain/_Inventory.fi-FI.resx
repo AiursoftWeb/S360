@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Uudempi raportti on keskeneräinen. Viimeisin valmis tilannekuva näytetään; nykyistä kattavuutta ei ole varmennettu.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Kaikki ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Kaikki hankkeet</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Nykyinen tarkistus läpäisty</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Nykyinen tarkistus onnistui ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Toisen latauksen estäminen ei korjaa jo olemassa olevaa käyttöönottoa. Päivitä ongelmalliset projektit ja toimita uudet lähtötasot.</value>
   </data>
@@ -111,6 +117,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Tunnetut haavoittuvuudet</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Tunnetut haavoittuvuudet ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Tunnustetut haavoittuvuusriskit hyväksyttyä poliittisesti</value>
   </data>
@@ -125,6 +134,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Vaatii huomiota</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Vaatii huomiota ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Vain huomiota vaativat</value>
@@ -146,6 +158,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Ei todennettu</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Ei varmistettu ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet ja npm</value>
@@ -216,6 +231,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Riski hyväksytty</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Riski hyväksytty ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360-vaatimustenmukaisuusmerkki</value>
   </data>
@@ -261,11 +279,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: ei sisälly tähän tarkastukseen.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} aktiivista CVE:tä</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} estävää / {1} yhteensä</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} riippuvuuden manifestit</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} pakettia · {1} vaatii huomiota</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} hyväksytty</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} projektitiedostoa · {1} pakettiversiota</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} tulosta · sivu {1}/{2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} riski hyväksytty</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} haavoittuvaa pakettia · {1} muuta pakettia, johon tulee kiinnittää huomiota</value>

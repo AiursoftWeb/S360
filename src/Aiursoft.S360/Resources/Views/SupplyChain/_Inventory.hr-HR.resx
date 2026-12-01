@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Noviji izvještaj je nepotpun. Prikazan je zadnji potpuni snimak; trenutna pokrivenost nije verificirana.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Sve ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Svi projekti</value>
   </data>
@@ -72,6 +75,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Trenutna provjera je uspješna</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Trenutna provjera je uspješna ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Odbijanje drugog preuzimanja neće popraviti postojeću implementaciju. Nadogradite pogođene projekte i podnesite nove bazne linije.</value>
   </data>
@@ -108,6 +114,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Poznate ranjivosti</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Poznate ranjivosti ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Poznati rizici od ranjivosti prihvaćeni politikom</value>
   </data>
@@ -122,6 +131,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Zahtijeva pažnju</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Zahtijeva pažnju ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Samo one koje zahtijevaju pažnju</value>
@@ -140,6 +152,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Neprovjereno</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Neprovjereno ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet i npm</value>
@@ -201,6 +216,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Rizik prihvaćen</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Prihvaćen rizik ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360 značka usklađenosti</value>
   </data>
@@ -246,11 +264,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: nije uključen u ovaj audit.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} aktivnih CVE-ova</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} blokirajuće / {1} ukupno</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} manifesti ovisnosti</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} artefakata paketa · {1} zahtijeva pažnju</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} prošlo</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} datoteka projekta · {1} verzija paketa</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} rezultata · Stranica {1} od {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} prihvaćenih rizika</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} ranjivih paketa · {1} drugih paketa koji zahtijevaju pažnju</value>

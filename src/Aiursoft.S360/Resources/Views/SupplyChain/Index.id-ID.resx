@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* dapat mencakup rilis mendatang. Pilih versi yang tepat jika cakupannya perlu dibatasi.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Kondisi pada nama paket, versi, sumber, dan masa kedaluwarsa. Kerentanan yang diketahui dan blokir menimpa persetujuan.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Nama atau versi yang dilarang. Ini memiliki prioritas lebih tinggi daripada setiap aturan persetujuan dan kepercayaan, termasuk untuk dependensi tidak langsung.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>Label untuk mengelompokkan aturan kepercayaan, bukan bukti terverifikasi tentang penerbit paket.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>Aturan yang cocok bukan berarti artefak telah selesai diperiksa atau pemeriksaan kerentanan telah dilakukan. Integrasi CI mendatang akan memverifikasi setiap dependensi yang berhasil diselesaikan.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Versi paket yang dilaporkan oleh CI atau disertakan dalam permintaan.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>Tanda * di bagian akhir mencakup awalan nama. Microsoft.* tidak mencakup paket bernama persis Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>Tanda * di akhir cocok dengan awalan nama atau versi. Misalnya, System.* tidak cocok dengan paket bernama persis System. Aturan wildcard dapat mencakup rilis mendatang, jadi batasi sumber dan masa berlakunya.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Daftar blokir absolut</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Aturan kepercayaan yang aktif</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Semua pemasok</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Aturan yang tepat menyebutkan satu versi paket. * di akhir mencakup prefiks, yang berpotensi mencakup versi masa depan yang tidak tercantum dalam katalog ini.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Alasan persetujuan</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Versi yang tepat</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Aturan versi persis</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Tepat versus wildcard</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Kedaluwarsa</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Pratinjau aturan sebelum disetujui</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Versi prarelease, alpha, beta, dan kandidat rilis secara normal berada di luar aturan kecuali secara eksplisit disertakan.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Alasan</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Artefak yang dicatat</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Artefak yang Tercatat</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>Sinkronisasi kerentanan terbaru gagal. Hasil yang selesai sebelumnya tetap dapat digunakan hingga kedaluwarsa.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>URL registri tempat arsip diperoleh. Ini adalah bagian dari otorisasi.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Aturan kepercayaan</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Aturan kepercayaan</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>Audit kerentanan sudah kedaluwarsa. Versi yang dilaporkan disembunyikan hingga audit baru selesai.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Aturan wildcard</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Aturan wildcard secara otomatis mengizinkan versi mendatang; hash yang pertama kali ditemukan tetap dicatat.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Aturan wildcard dapat mencakup paket yang belum terdaftar di sini. Gunakan pencarian paket persis, kemudian tinjau grafik dependensi lengkap.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} kec.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} tidak diurai</value>
   </data>
 
 </root>

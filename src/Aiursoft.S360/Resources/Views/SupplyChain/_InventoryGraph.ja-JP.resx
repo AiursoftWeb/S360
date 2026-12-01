@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>パッケージソース</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>プロジェクトの依存関係</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>プロジェクト ファイル</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{0} / {1} ノードを表示中</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} プロジェクトファイル · {1} パッケージバージョン</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>以下に{0}の脆弱なパッケージバージョンがあります</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>この図には脆弱性のあるパッケージが {0} 個あり、そのうち {1} 個は深さの制限またはフィルターによって非表示になっています。</value>

@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>A completed resolution report is evidence for a decision, not proof that a later build used the same graph.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>A fingerprint of this resolved report. Review decisions bind to this snapshot, so a changed dependency graph needs a new decision.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Already authorised</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Applicants cannot approve their own requests. Ask another reviewer below to review this request.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Approval follows package names, versions, sources, and current vulnerability data.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Approval link and message copied.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Approval withdrawn</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Approved</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Approved versus checked</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Approvers</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Authorised</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Authorised but not ready for checking</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Current check blocked</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Decision</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Dependency request</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Introduction path</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Needs review</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>New items for review</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Next step: contact an approver</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>No current authorisation was found for this concrete dependency. A root package approval does not automatically approve it.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>No reviewers with approval permission are currently configured. Contact your system administrator.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Package</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Package policy</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Purpose</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Reading this report</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Rejected</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Report SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Submitted</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>The chain from your direct request to this package. It explains why a transitive dependency appears.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>La demande ayant échoué reste dans votre historique. La nouvelle demande est vérifiée selon les règles actuelles concernant les sources et les listes de blocage.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>This report is ready for administrator review. It is not an approval.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Awaiting approval</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Who will review this request</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Withdraw request</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Withdrawn</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>You — cannot self-approve</value>

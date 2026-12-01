@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Báo cáo mới hơn chưa hoàn chỉnh. Ảnh chụp đầy đủ gần nhất được hiển thị; mức độ bao phủ hiện tại chưa được xác minh.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Tất cả ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Tất cả các dự án</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Kiểm tra hiện tại đạt</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Đã vượt qua kiểm tra hiện tại ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Việc từ chối tải xuống khác sẽ không khắc phục được triển khai hiện có. Nâng cấp các dự án bị ảnh hưởng và gửi các baseline mới.</value>
   </data>
@@ -114,6 +120,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Lỗ hổng bảo mật đã biết</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Lỗ hổng bảo mật đã biết ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Rủi ro lỗ hổng bảo mật đã biết được chấp nhận theo chính sách</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Cần chú ý</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Cần chú ý ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Chỉ những mục cần chú ý</value>
@@ -149,6 +161,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Chưa được xác minh</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Chưa xác minh ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet và npm</value>
@@ -219,6 +234,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Đã chấp nhận rủi ro</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Rủi ro đã chấp nhận ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>Huy hiệu tuân thủ S360</value>
   </data>
@@ -264,11 +282,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: không được bao gồm trong cuộc kiểm tra này.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} CVE đang hoạt động</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} bị chặn / {1} tổng số</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} tệp khai báo phụ thuộc</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} gói hiện vật · {1} cần được chú ý</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} đạt</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} tệp dự án · {1} phiên bản gói</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} kết quả · Trang {1} trên {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} rủi ro đã chấp nhận</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} gói dễ bị tấn công · {1} gói khác cần được chú ý</value>

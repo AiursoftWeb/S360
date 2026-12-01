@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>سير عمل عملي</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>إشعار منشور بضعف أمني. يستخدم بعضها معرّفات CVE؛ بينما يستخدم آخرون GHSA أو معرّفًا آخر.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>يمكن للقاعدة أن تغطي الإصدارات المستقبلية. لا تزال الحظورات، والإلغاء، والثغرات الأمنية المعروفة سارية المفعول.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>كتالوج قابل للبحث بالعناصر المسموح بها</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>يشمل الاعتماد اسم الحزمة ونطاق الإصدار؛ تتحقق خوادم الحزم من الملفات وتخزنها مؤقتًا.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>اعتمد مجموعةً موثّقة بتقرير، مع الاحتفاظ بقرارات كل حزمة على حدة وسجل مراجعتها.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>دعم النطاق الزمني المدمج مع USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>تُبلّغ CI عن كل من التبعيات المباشرة وغير المباشرة. يتحقق S360 من كل حزمة مُبلَّغ عنها مقابل القواعد.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>يقدم CI قائمة تبعياته. يستخدم S360 هذه القائمة لتحديد المشاريع المتأثرة بضعف أمني.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>تجربة المطور</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>المباشرة وغير المباشرة</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>طلب مباشر</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>مفتوح المصدر</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>افتح صفحة مساحة عمل للحصول على شرح مفصّل لكل مهمة.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>افتح مساحة عملك</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>جاهز للاستخدام فوراً</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>سياسة الحزمة</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>قواعد الحزم وتنبيهات CVE</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>دمج سلس مع أي موفر OpenID Connect، مع مزامنة تلقائية للأدوار.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>النصيحة الأمنية</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>تعرّف على آلية عمله</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>تم بناء القالب لتسهيل النشر. وهو يتضمن دعمًا كاملاً لـ Docker، حتى تتمكن من تحويل تطبيقك إلى حاوية وتشغيله في أي مكان. يمكنك أيضًا نشره مباشرةً على IIS، أو Azure App Service، أو أي خادم يدعم ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>المصطلحات وراء سير العمل</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>هذا مشروع قالب</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>لماذا تستخدم قالب Aiursoft؟</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>قاعدة المطابقة البرية</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>وين/لين/ماك</value>

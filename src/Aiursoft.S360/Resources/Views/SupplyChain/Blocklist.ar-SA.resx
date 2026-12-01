@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>تتمتع قاعدة الحظر بأولوية أعلى من الموافقات الدقيقة وقواعد الثقة باستخدام النجمة، عبر جميع مصادر الحزم.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>يتم رفض الحزمة المطابقة بغض النظر عن المصدر أو الاعتماد أو ما إذا كانت وصلت كاعتماد مباشر أو غير مباشر. وتبقى الاعتمادات والفحوصات التاريخية كدليل تدقيق.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>قائمة الحظر المطلقة</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>حظر نشط</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>اسم الحزمة الفعلي</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>إضافة حظر شامل</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>مرات تشغيل فحوصات التكامل المستمر</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>يتطلب تغيير الحظر أو تعطيله ذكر سبب، ويُحتفظ بسجله.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>تاريخ الإنشاء</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>تعطيل الحظر</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>معطّل</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>النظام البيئي</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>أمثلة</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>تبقى التطبيقات الحالية وسجلات CI حقائق تاريخية. تستخدم الفحوصات الجديدة قائمة الحظر الحالية وترفض الحزم المطابقة.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>أعلى أولوية</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>كيف يعمل الحجب المطلق</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>الأرقام الواردة أدناه عن الأثر هي عينات من عناصر سُجّلت مؤخرًا، وليست إحصاءات شاملة. ضيّق نطاق القاعدة أو راجعها قبل الاعتماد على هذه الأرقام.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>السبب</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>عينة الأثر المسجل</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>عينة الأثر المسجّل</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>لماذا تريد تعطيل هذه القاعدة؟</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design و antd و @ant-design/* هويات مختلفة. قم بحجب كل اسم أو بادئة مقصودة بشكل صريح.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>تطبيقات</value>

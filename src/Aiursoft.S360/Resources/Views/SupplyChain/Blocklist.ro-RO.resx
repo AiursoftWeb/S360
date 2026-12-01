@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Un bloc are prioritate față de aprobările exacte și regulile de încredere cu caractere joker, pentru fiecare sursă de pachete.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Un pachet care corespunde este refuzat indiferent de sursă, aprobare sau de faptul că a sosit ca dependență directă sau tranzitivă. Aprobările și verificările istorice rămân ca dovezi de audit.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Listă de blocare absolută</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Bloc activ</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Numele real al pachetului</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Adăugați o blocare absolută</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>Rulări ale verificărilor CI</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Modificarea sau dezactivarea unui bloc necesită un motiv și își păstrează istoricul.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Creat</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Dezactivează blocarea</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Dezactivat</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosistem</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Exemple</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Aplicațiile existente și înregistrările CI rămân fapte istorice. Verificările noi folosesc lista de blocare actuală și refuză pachetele care corespund.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Prioritate maximă</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Cum funcționează blocarea absolută</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Cifrele de impact de mai jos sunt exemple bazate pe obiecte înregistrate recent, nu valori exhaustive. Restrângeți sau revizuiți o regulă înainte de a vă baza pe aceste cifre.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Motiv</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Impact înregistrat</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Eșantion de impact înregistrat</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>De ce să dezactivați această blocare?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd și @ant-design/* sunt identități diferite. Blocați fiecare nume sau prefix dorit explicit.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>aplicații</value>

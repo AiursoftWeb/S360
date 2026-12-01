@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>A practical workflow</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>A searchable catalogue of approved items</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Approval covers a package name and version range; package servers validate and cache the files.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Approve a report-backed batch while retaining the individual package decisions and their review history.</value>
@@ -219,6 +228,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Built-in timezone support with USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI reports both direct and transitive dependencies. S360 checks each reported package against the rules.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability.</value>
   </data>
@@ -317,6 +329,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Developer Experience</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Direct and transitive</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Direct request</value>
@@ -714,6 +729,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Open Source</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Open a workspace page for explanations specific to each task.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Open your workspace</value>
   </data>
@@ -725,6 +743,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Out-of-the-box</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Package policy</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Package rules and CVE alerts</value>
@@ -852,6 +873,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Seamlessly integrate with any OpenID Connect provider, with automatic role synchronisation.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Security advisory</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>See how it works</value>
   </data>
@@ -966,6 +990,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>The template is designed for straightforward deployment. It includes comprehensive Docker support, allowing you to containerise your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>The words behind the workflow</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>This is a template project</value>
   </data>
@@ -1022,6 +1049,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Why use the Aiursoft Template?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Wildcard rule</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

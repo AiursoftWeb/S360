@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>ชื่อแพ็กเกจ เวอร์ชัน และแหล่งที่มาของนโยบายที่รายงาน ไฟล์แพ็กเกจอยู่ในรีจิสทรีของคุณ</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>กฎที่มีผลบังคับใช้และข้อมูลช่องโหว่ปัจจุบันอนุญาตให้ใช้เวอร์ชันนี้ การหมดอายุ การเพิกถอน หรือการค้นพบใหม่อาจเปลี่ยนแปลงคำตอบนั้นได้</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>ค่า SHA-256 ของไฟล์เก็บถาวร</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>กลับไปยังรายการแพ็กเกจที่พร้อมใช้งาน</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>ตรวจสอบกราฟที่แก้ไขแล้วอย่างสมบูรณ์สำหรับทุกการ build จริง แม้ในกรณีที่แพ็กเกจนี้ปรากฏในแคตตาล็อก</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>การอนุญาตปัจจุบัน</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>ระบบนิเวศ</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>ไม่มีการบันทึกความสัมพันธ์กับแพ็กเกจลูกโดยตรงไว้ในรายงานคำขอที่ได้รับอนุมัติ</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>ไม่มีการบันทึกวันหมดอายุ</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>ไม่มีการบันทึกความสัมพันธ์กับแพ็กเกจต้นทางในรายงานคำขอที่ได้รับอนุมัติ แพ็กเกจนี้อาจถูกร้องขอโดยตรง</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>แพ็กเกจ</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>ชิ้นงานของแพ็กเกจ</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>ไฟล์แพ็กเกจและการอนุมัติที่ใช้อยู่</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>แพ็กเกจที่อาร์ติแฟกต์นี้ดึงเข้ามา</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>อ่านบันทึกแพ็กเกจนี้</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>แหล่งที่มา</value>

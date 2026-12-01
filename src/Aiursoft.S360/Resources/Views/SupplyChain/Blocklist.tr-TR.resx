@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Bir engel kuralı, tüm paket kaynaklarında kesin onaylar ve joker güven kurallarından önceliklidir.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Kaynak, onay durumu veya doğrudan mı yoksa dolaylı bağımlılık olarak mı geldiğinden bağımsız olarak eşleşen paket reddedilir. Geçmiş onaylar ve kontroller, denetim kanıtı olarak kalır.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Mutlak engelleme listesi</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Aktif engel</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Gerçek paket adı</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Mutlak engelleme ekle</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>CI denetim çalıştırması</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Bir engeli değiştirme veya devre dışı bırakma işlemi için bir gerekçe zorunludur ve geçmişi saklanır.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Oluşturulma tarihi</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Engellemeyi devre dışı bırak</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Devre dışı</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosistem</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Örnekler</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Mevcut uygulamalar ve CI kayıtları tarihsel gerçekler olarak kalır. Yeni kontroller güncel engel listesini kullanır ve eşleşen paketleri reddeder.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>En yüksek öncelik</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Mutlak engelleme nasıl çalışır</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Aşağıdaki etki verileri, yakın zamanda kaydedilen nesnelerden alınmış örneklerdir; tüm kayıtları kapsamaz. Bu verilere güvenmeden önce bir kuralı daraltın veya gözden geçirin.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Gerekçe</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Kaydedilen etki</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Kaydedilen etki örneği</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Bu engeli neden devre dışı bırakmak istiyorsunuz?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd ve @ant-design/* farklı kimliklerdir. Herhangi bir hedeflenen adı veya öneki açıkça engelleyin.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>uygulamalar</value>

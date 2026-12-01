@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>套件來源</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>專案相依性</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>專案檔案</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>顯示 {0} / {1} 個節點</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} 個專案檔案 · {1} 個套件版本</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>下方有 {0} 個存在漏洞的套件版本</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>此圖中有 {0} 個易受攻擊的套件，包括 {1} 個因深度或篩選器而隱藏的套件。</value>

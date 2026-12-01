@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* อาจครอบคลุมรุ่นที่ออกในอนาคต หากต้องการกำหนดขอบเขตให้แคบ ควรระบุรุ่นที่แน่นอน</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>เงื่อนไขเกี่ยวกับชื่อแพ็กเกจ เวอร์ชัน แหล่งที่มา และวันหมดอายุ ช่องโหว่ที่ทราบแล้วและการบล็อกจะยกเลิกการอนุมัติ</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>ชื่อหรือเวอร์ชันที่ถูกห้ามใช้ มีลำดับความสำคัญเหนือกฎการอนุมัติและกฎความไว้วางใจทั้งหมด รวมถึงการขึ้นอยู่แบบอ้อม</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>ป้ายกำกับสำหรับจัดกลุ่มกฎความน่าเชื่อถือ ไม่ใช่หลักฐานยืนยันผู้เผยแพร่แพ็กเกจ</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>กฎที่ตรงกันไม่ได้หมายความว่ามีการตรวจสอบอาร์ติแฟกต์หรือช่องโหว่เสร็จสมบูรณ์แล้ว การผสานรวม CI ในอนาคตจะตรวจสอบการพึ่งพาทุกรายการที่แก้ไขได้แล้ว</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>เวอร์ชันแพ็กเกจที่รายงานโดย CI หรือที่ถูกรวมอยู่ในคำขอ</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>เครื่องหมาย * ที่อยู่ท้ายครอบคลุมชื่อที่ขึ้นต้นด้วยคำนั้น Microsoft.* ไม่รวมแพ็กเกจชื่อ Microsoft โดยตรง</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>เครื่องหมาย * ที่อยู่ท้ายสุดจะจับคู่กับคำนำหน้าของชื่อหรือเวอร์ชัน ตัวอย่างเช่น System.* จะไม่จับคู่กับแพ็กเกจชื่อ System แบบตรงตัว กฎที่ใช้เครื่องหมายตัวแทนอาจครอบคลุมเวอร์ชันที่จะเผยแพร่ในอนาคต ดังนั้นควรจำกัดแหล่งที่มาและกำหนดวันหมดอายุ</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>รายการบล็อกแบบสัมบูรณ์</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>กฎความน่าเชื่อถือที่ใช้งานอยู่</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>ซัพพลายเออร์ทั้งหมด</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>กฎที่ระบุเวอร์ชันอย่างชัดเจนจะระบุเวอร์ชันของแพ็กเกจหนึ่งเวอร์ชันเท่านั้น ส่วน * ที่ต่อท้ายจะครอบคลุมค่าพรีฟิกซ์ ซึ่งอาจรวมถึงเวอร์ชันในอนาคตที่ไม่ได้ระบุไว้ในแคตตาล็อกนี้</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>เหตุผลในการอนุมัติ</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>เวอร์ชันที่ตรงกันทุกประการ</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>กฎเวอร์ชันที่ระบุเจาะจง</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>แบบกำหนดชัดเจนเทียบกับแบบไวลด์การ์ด</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>วันหมดอายุ</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>ดูตัวอย่างกฎก่อนอนุมัติ</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>เวอร์ชันพรีวิว อัลฟา เบต้า และรีลีสแคนดิเดต โดยปกติจะไม่อยู่ภายใต้กฎ เว้นแต่จะถูกระบุรวมไว้โดยเฉพาะ</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>เหตุผล</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>อาร์ติแฟกต์ที่บันทึกไว้</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>รายการอาร์ติแฟกต์ที่บันทึกไว้</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>การซิงค์ช่องโหว่ล่าสุดล้มเหลว ผลลัพธ์ที่เสร็จสมบูรณ์ก่อนหน้ายังคงใช้งานได้จนกว่าจะหมดอายุ</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>URL ของ registry ที่ได้รับ archive มาจาก ซึ่งเป็นส่วนหนึ่งของระบบการอนุญาต</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>กฎความน่าเชื่อถือ</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>กฎความน่าเชื่อถือ</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>การตรวจสอบช่องโหว่ล้าสมัยแล้ว เวอร์ชันที่รายงานจะถูกซ่อนไว้จนกว่าการตรวจสอบใหม่จะเสร็จสมบูรณ์</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>กฎไวล์การ์ด</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>กฎไวลด์การ์ดอนุมัติเวอร์ชันในอนาคตโดยอัตโนมัติ และยังคงบันทึกแฮชที่พบเป็นครั้งแรก</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>กฎแบบ Wildcard สามารถครอบคลุมแพ็กเกจที่ยังไม่ถูกระบุไว้ในที่นี้ได้ โปรดใช้การค้นหาลักษณะเฉพาะของแพ็กเกจ จากนั้นตรวจสอบกราฟการพึ่งพาทั้งหมด</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} การยกเว้น</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} ยังไม่ได้วิเคราะห์</value>
   </data>
 
 </root>

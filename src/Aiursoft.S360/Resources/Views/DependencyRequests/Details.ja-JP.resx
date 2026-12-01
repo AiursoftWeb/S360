@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>完了した解決レポートは決定のための証拠であり、後のビルドが同じグラフを使用したことを証明するものではありません。</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>この解決済みレポートのフィンガープリントです。レビュー決定はこのスナップショットに紐付けられるため、依存関係グラフが変更された場合は新しい決定が必要です。</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>既に承認済み</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>申請者は自分の申請を承認できません。以下の別のレビューアにこの申請のレビューを依頼してください。</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>承認はパッケージ名、バージョン、ソース、および現在の脆弱性データに従います。</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>承認リンクとメッセージがコピーされました。</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>承認は、このレポートに関する決定を記録します。将来のビルドは、実際に復元またはインストールされたパッケージに対して、独自のチェックが必要です。</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>承認取り下げ</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>承認済み</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>承認とチェック</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>承認者</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>承認済み</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>承認済みだがチェック未完了</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>現在のチェックがブロックされています</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>決定</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>依存関係の申請</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>導入経路</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>要確認</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>新たに審査が必要な項目</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>次のステップ：承認者に連絡してください</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>この具体的な依存関係に対して、現在の承認は見つかりませんでした。ルートパッケージの承認では、自動的に承認されるわけではありません。</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>承認権限を持つレビューアが現在設定されていません。システム管理者にお問い合わせください。</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>パッケージ</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>パッケージポリシー</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>目的</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>このレポートの読み方</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>却下</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>レポートのSHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>提出済み</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>直接リクエストからこのパッケージへのチェーン。推移的依存関係が表示される理由を説明します。</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>失敗したリクエストは履歴に残ります。新しいリクエストは、今日時点のソースとブロックリストのルールに照らして確認されます。</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>パッケージには承認がありますが、脆弱性監査またはその他の現在のチェック条件により、CIがまだ合格できません。再承認だけではその保留を解除できません。</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>このレポートは管理者による確認の準備ができています。承認されたわけではありません。</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>承認待ち</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>このリクエストを誰がレビューしますか</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>申請を取り下げる</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>取り下げ</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>あなた — 自己承認はできません</value>

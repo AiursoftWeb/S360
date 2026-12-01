@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>Origen del paquete</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Dependencias del proyecto</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>Archivo del proyecto</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{0} de {1} nodos mostrados</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} archivos de proyecto · {1} versiones de paquetes</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} versiones de paquetes vulnerables a continuación</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} paquetes vulnerables en este diagrama, incluidos {1} ocultos por la profundidad o los filtros.</value>

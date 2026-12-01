@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* kan toekomstige releases omvatten. Gebruik bij voorkeur een exacte versie als het bereik beperkt moet zijn.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Een voorwaarde op pakketnaam, versie, bron en vervaldatum. Bekende kwetsbaarheden en blokkades hebben voorrang op goedkeuring.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Een verboden naam of versie. Deze heeft voorrang boven elke goedkeurings- en vertrouwensregel, inclusief voor indirecte afhankelijkheden.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>Een label om vertrouwensregels te groeperen, geen geverifieerd bewijs van de uitgever van een pakket.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>Een overeenkomende regel is geen afgeronde controle van artefacten of kwetsbaarheden. Een toekomstige CI-integratie zal elke opgeloste afhankelijkheid controleren.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Een pakketversie die door CI is gerapporteerd of in een verzoek is opgenomen.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>Een afsluitende * omvat een naamvoorvoegsel. Microsoft.* omvat niet het exacte pakket Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>Een afsluitende * komt overeen met een naam- of versieprefix. System.* komt bijvoorbeeld niet overeen met het exacte pakket System. Een jokertekenregel kan toekomstige releases toelaten, dus beperk de bron en de geldigheidsduur ervan.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Absolute blokkeerlijst</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Actieve vertrouwensregels</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Alle leveranciers</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Een exacte regel noemt één pakketversie. Een afsluitende * dekt een voorvoegsel, mogelijk inclusief toekomstige versies die niet in deze catalogus zijn opgenomen.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Reden voor goedkeuring</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Exacte versie</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Exacte versieregel</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Exact versus wildcard</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Verloopt</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Bekijk een regel voordat deze wordt goedgekeurd</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Preview-, alpha-, beta- en release-candidaatversies vallen normaal gesproken buiten een regel, tenzij ze expliciet zijn opgenomen.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Reden</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Geregistreerd artefact</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Geregistreerde artefacten</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>De meest recente synchronisatie van kwetsbaarheden is mislukt. De vorige afgeronde resultaten blijven bruikbaar tot ze verlopen.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>De registratie-URL waaruit het archief is verkregen. Het is onderdeel van de autorisatie.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Vertrouwensregel</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Vertrouwensregels</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>De kwetsbaarheidscontrole is verouderd. Gemelde versies worden verborgen totdat een nieuwe controle is voltooid.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Jokerregel</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Wildcardregels laten automatisch toekomstige versies toe; hashes worden ook vastgelegd wanneer ze voor het eerst worden gezien.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Jokerregels kunnen pakketten dekken die hier nog niet zijn vermeld. Gebruik de opzoeking naar exacte pakketten en bekijk vervolgens de volledige afhankelijkheidsgraph.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} excl.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} ongeparst</value>
   </data>
 
 </root>

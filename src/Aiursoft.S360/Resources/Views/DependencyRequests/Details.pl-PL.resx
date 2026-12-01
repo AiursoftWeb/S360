@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Ukończony raport o rozwiązaniu zależności stanowi dowód na podjętą decyzję, a nie dowód na to, że późniejszy build użył tego samego grafu.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Odcisk palca tego rozstrzygniętego raportu. Decyzje przeglądowe są związane z tym snapshotem, więc zmieniony graf zależności wymaga nowej decyzji.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Już autoryzowane</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Wnioskodawcy nie mogą zatwierdzać własnych wniosków. Poproś innego recenzenta poniżej o przeanalizowanie tego wniosku.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Autoryzacja opiera się na nazwach pakietów, wersjach, źródłach oraz bieżących danych o podatnościach.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Skopiowano link i wiadomość zatwierdzającą.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Zatwierdzenie rejestruje decyzję dotyczącą tego raportu. Przyszła kompilacja nadal wymaga własnej weryfikacji pakietów, które faktycznie zostały przywrócone lub zainstalowane.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Zatwierdzenie wycofane</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Zatwierdzono</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Zatwierdzone versus sprawdzone</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Aprobatorzy</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Autoryzowany</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Autoryzowane, ale niegotowe do sprawdzenia</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Bieżąca kontrola zablokowana</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Decyzja</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Wniosek o zależność</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Ścieżka wprowadzenia</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Wymaga przeglądu</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Nowe pozycje do weryfikacji</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Następny krok: skontaktuj się z zatwierdzającym</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Nie znaleziono bieżącego upoważnienia dla tego konkretnego zależności. Zatwierdzenie pakietu głównego nie zatwierdza go automatycznie.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Nie skonfigurowano obecnie żadnych recenzentów z uprawnieniami do zatwierdzania. Skontaktuj się z administratorem systemu.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Pakiet</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Polityka pakietów</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Cel</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Czytanie tego raportu</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Odrzucone</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Raport SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Złożono</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Łańcuch od Twojego bezpośredniego żądania do tego pakietu. Wyjaśnia, dlaczego pojawia się zależność pośrednia.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Nieudane zgłoszenie pozostaje w historii. Nowe zgłoszenie zostanie sprawdzone według dzisiejszych zasad dotyczących źródeł i listy blokowanych.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Pakiet ma zatwierdzenie, ale audyt podatności lub inny bieżący warunek kontroli nadal blokuje przejście CI. Samo ponowne zatwierdzenie nie usuwa tego blokowania.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Ten raport jest gotowy do weryfikacji przez administratora. Nie oznacza to zatwierdzenia.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Oczekiwanie na zatwierdzenie</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Kto przejrzy to żądanie</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Wycofaj wniosek</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Wycofany</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Ty — nie możesz zatwierdzić samego siebie</value>

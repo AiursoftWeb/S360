@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>Bằng chứng &amp; chi tiết sử dụng</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>Chính xác</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>Loại trừ</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>Loại trừ theo chính sách</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>Loại trừ khỏi quy tắc</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>Đã khắc phục trong</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>Lịch sử: {0} dự án</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>Trong quy tắc này</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>Phi bản chính thức</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>Sản xuất: {0} dự án</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>Không thể đánh giá phạm vi</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>Quy tắc</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>Hiển thị {0} trong số {1} phiên bản đã ghi cho nguồn này.</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>Bị loại khỏi phê duyệt do bị loại trừ</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>Các loại trừ lỗ hổng bảo mật</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>Dấu hỏi</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>Đã rút</value>

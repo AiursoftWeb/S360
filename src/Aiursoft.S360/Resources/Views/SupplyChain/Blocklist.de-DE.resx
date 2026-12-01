@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Ein Block hat Vorrang vor exakten Genehmigungen und Wildcard-Vertrauensregeln, unabhängig von der Paketquelle.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Ein übereinstimmendes Paket wird unabhängig von Herkunft, Genehmigung oder ob es als direkte oder transitive Abhängigkeit eingegangen ist, abgelehnt. Historische Genehmigungen und Prüfungen bleiben als Auditnachweis erhalten.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Absolute Sperrliste</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Aktive Sperre</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Tatsächlicher Paketname</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Absolute Sperre hinzufügen</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>CI-Prüfläufe</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Zum Ändern oder Deaktivieren eines Blocks ist ein Grund erforderlich und seine Historie wird aufbewahrt.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Erstellt</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Sperrung deaktivieren</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Deaktiviert</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ökosystem</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Beispiele</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Bestehende Anwendungen und CI-Aufzeichnungen bleiben historische Fakten. Neue Prüfungen verwenden die aktuelle Sperrliste und lehnen übereinstimmende Pakete ab.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Höchste Priorität</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>So funktioniert das absolute Blockieren</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Die nachfolgenden Angaben zur Auswirkung sind Stichproben kürzlich erfasster Objekte und keine vollständigen Zählungen. Schränken Sie eine Regel ein oder überprüfen Sie sie, bevor Sie sich auf diese Angaben verlassen.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Begründung</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Erfasste Auswirkung</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Aufgezeichnete Beispielauswirkungen</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Warum soll dieser Block deaktiviert werden?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd und @ant-design/* sind verschiedene Identitäten. Blockieren Sie jeden gewünschten Namen oder Präfix explizit.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>Anwendungen</value>

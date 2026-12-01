@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>Cảnh báo đã được chấp nhận</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>CVE đang hoạt động ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>Các chấp nhận rủi ro đang hoạt động</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>Các chấp nhận rủi ro đang hoạt động ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Tất cả ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>Tất cả {0} phiên bản gói đã báo cáo đều vượt qua các kiểm tra ủy quyền và lỗ hổng bảo mật hiện tại.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>Các vấn đề tuân thủ gây chặn</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>Vấn đề chặn ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>Quy tắc chặn</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>Trong danh sách chặn</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>Bị chặn ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>Xem quy tắc</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>Không ghi nhận ngày hết hạn</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Chưa xác minh ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>Xếp theo mức độ nghiêm trọng: danh sách chặn tuyệt đối, lỗ hổng bảo mật đang hoạt động, chính sách nguồn, ủy quyền và xác minh chờ xử lý.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>Việc chấp nhận rủi ro</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>Hiển thị thêm {0} đường dẫn giới thiệu</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>Nguồn bị từ chối ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>Nguồn không được phép</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Chưa được ủy quyền</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>Chưa được ủy quyền ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>Có lỗ hổng ({0})</value>
   </data>
 
 </root>

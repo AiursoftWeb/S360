@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>ชื่อและเวอร์ชันที่สอดคล้องกับกฎที่เสนอไว้ ณ แหล่งข้อมูลนี้ ซึ่งไม่ใช่หลักฐานยืนยันว่าการตรวจสอบช่องโหว่สะอาดหรือแผนภูมิการพึ่งพาได้รับการอนุมัติแล้ว</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>เวอร์ชันแพ็กเกจที่ S360 บันทึกไว้แล้ว รายการนี้ไม่ได้แจกแจงรีจิสทรีหรือทำนายการปล่อยเวอร์ชันในอนาคต</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>กลับไปยังการจัดการนโยบาย</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>ระบบนิเวศ</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>ถูกตัดออก</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>รวมอยู่ด้วย</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>เวอร์ชันแพ็กเกจที่ตรงกันและทราบแล้ว</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>แพ็กเกจที่รู้จัก</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>ไม่พบเวอร์ชันแพ็กเกจที่บันทึกไว้ซึ่งตรงกันในการแสดงตัวอย่างนี้ แต่อักขระแทนค่าอาจยังตรงกับแพ็กเกจในอนาคตหรือแพ็กเกจที่ยังไม่ได้บันทึก</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>รูปแบบแพ็กเกจ</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>การจับคู่รูปแบบ</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>เวอร์ชันก่อนเผยแพร่</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>แสดงตัวอย่างกฎความน่าเชื่อถือ</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>อ่านตัวอย่างนี้ให้ละเอียด</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>ตรวจสอบแหล่งที่มาและวันหมดอายุก่อนสร้างกฎ บล็อกแบบเด็ดขาดยังคงมีลำดับความสำคัญสูงกว่า</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>แหล่งที่มา</value>

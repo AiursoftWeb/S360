@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>Kabul Edilen Uyarılar</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>Aktif CVE ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>Aktif risk kabulü</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>Aktif risk kabulü ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Tümü ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>Bildirilen {0} paket sürümünün tümü, geçerli yetkilendirme ve açıklık kontrollerinden başarıyla geçti.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>Engellenen uyumluluk sorunları</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>Engelleyici sorunlar ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>Engelleme kuralı</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>Engellenmiş</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>Karalisteye Alınan ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>Kuralları görüntüle</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>Süresi dolmuş kayıt yok</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Doğrulanmamış ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>Önem derecesine göre sıralı: mutlak kara liste, aktif güvenlik açıkları, kaynak politikası, yetkilendirme ve bekleyen doğrulama.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>Risk Kabulü</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>{0} daha fazla tanıtım yolunu göster</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>Kaynak reddedildi ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>Kaynak izni yok</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Yetkisiz</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>Yetkisiz ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>Zararlı ({0})</value>
   </data>
 
 </root>

@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>Avvisi accettati</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>CVE attivi ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>Accettazione attiva dei rischi</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>Accettazione attiva dei rischi ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Tutte ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>Tutte le {0} versioni di pacchetti riportate hanno superato i controlli attuali di autorizzazione e vulnerabilità.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>Problemi di conformità bloccanti</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>Problemi bloccanti ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>Regola di blocco</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>In lista di blocco</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>In lista di blocco ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>Sfoglia le regole</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>Nessuna scadenza registrata</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Non verificato ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>Ordinati per gravità: lista di blocco assoluta, vulnerabilità attive, politica delle origini, autorizzazione e verifica in sospeso.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>Accettazione dei rischi</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>Mostra altri {0} percorsi di introduzione</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>Origine negata ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>Origine non consentita</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Non autorizzato</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>Non autorizzati ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>Vulnerabili ({0})</value>
   </data>
 
 </root>

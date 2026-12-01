@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>Доказательства и сведения об использовании</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>Точный</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>Исключено</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>Исключено по политике</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>Исключено из правила</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>Исправлено в</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>Исторические: {0} проект(ов)</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>В этом правиле</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>Предварительная версия</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>Промышленность: {0} проект(ов)</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>Диапазон не мог быть оценён</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>Правило</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>Показано {0} из {1} записанных версий для этого источника.</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>Исключено из одобрения</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>Исключения уязвимостей</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>Маска</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>Отозвано</value>

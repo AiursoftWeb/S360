@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>已接受的公告</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>活跃 CVE（{0}）</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>已接受的风险</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>已接受的风险 ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>全部 ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>全部 {0} 个已报告的包版本均已通过当前的授权和漏洞检查。</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>阻塞性合规问题</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>阻塞问题（{0}）</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>阻止规则</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>已列入阻止列表</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>已列入黑名单 ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>浏览规则</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>未记录过期时间</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>未验证 ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>按严重程度排序：绝对黑名单、活跃漏洞、源策略、授权以及待验证。</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>风险接受</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>显示其余 {0} 条引入路径</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>源被拒绝 ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>来源未获许可</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>未授权</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>未授权 ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>存在漏洞 ({0})</value>
   </data>
 
 </root>

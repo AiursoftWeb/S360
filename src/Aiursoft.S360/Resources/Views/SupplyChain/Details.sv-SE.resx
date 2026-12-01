@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Ett rapporterat paketnamn, version och källa för policy. Paketfiler tillhör din registreringsdatabas.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>En aktiv regel och aktuella sårbarhetsdata tillåter denna version. Utlöpning, återkallelse eller nya fynd kan ändra det svaret.</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>Arkivets SHA-256</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Tillbaka till tillgängliga beroenden</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Kontrollera den fullständiga upplösta grafen för varje faktisk build, även om detta paket visas i katalogen.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Aktuell auktorisation</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosystem</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>Ingen direkt koppling till underordnade paket finns registrerad i godkända förfrågningsrapporter.</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Ingen utgångsdatum registrerad</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>Inga föräldrarelationer har registrerats i godkända begäranderapporter. Paketet kan ha begärts direkt.</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Paketartefakt</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>Paketfil och aktuell behörighet</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>Paket som den här artefakten drog in</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Läs denna paketpost</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Källa</value>

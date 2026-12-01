@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* は今後のリリースも対象にできます。対象範囲を狭くする場合は、正確なバージョンを指定してください。</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>パッケージ名、バージョン、ソース、有効期限に関する条件。既知の脆弱性とブロックは承認を優先します。</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>禁止された名前またはバージョン。承認ルールや信頼ルール（間接的な依存関係を含む）よりも優先されます。</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>信頼ルールをグループ化するためのラベルであり、パッケージの発行元を検証した証拠ではありません。</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>ルールに一致していても、成果物や脆弱性のチェックが完了したことにはなりません。今後CIと連携し、解決された依存関係をすべて検証する予定です。</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>CIによって報告されたパッケージのバージョン、またはリクエストに含まれるバージョン。</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>末尾の * は名前のプレフィックスに一致します。Microsoft.* は、パッケージ名が Microsoft の完全一致には含まれません。</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>末尾の * は、名前またはバージョンのプレフィックスに一致します。たとえば、System.* はパッケージ名が正確に System のパッケージには一致しません。ワイルドカードルールは将来のリリースも許可する可能性があるため、ソースと有効期限を制限してください。</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>絶対ブロックリスト</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>有効な信頼ルール</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>すべてのサプライヤー</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>完全一致ルールは特定の1つのパッケージバージョンを指定します。末尾に * を付けるとプレフィックスをカバーし、このカタログにリストされていない将来のバージョンも含まれる可能性があります。</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>承認理由</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>正確なバージョン</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>正確なバージョンルール</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>完全一致とワイルドカード</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>有効期限</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>承認前にルールをプレビュー</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>プレビュー、アルファ、ベータ、リリース候補のバージョンは、明示的に含められない限り、通常はルールの対象外です。</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>理由</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>記録された成果物</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>記録済みの成果物</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>最新の脆弱性同期が失敗しました。期限が切れるまで、前回の完了した結果は引き続き利用可能です。</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>アーカイブが取得されたレジストリのURLです。認可の一部を構成します。</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>信頼ルール</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>信頼ルール</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>脆弱性監査が期限切れです。新しい監査が完了するまで、報告されたバージョンは非表示になります。</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>ワイルドカードルール</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>ワイルドカードルールでは将来のバージョンも自動的に許可されますが、初回確認時のハッシュは引き続き記録されます。</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>ワイルドカードルールは、まだここにリストされていないパッケージもカバーできます。完全一致のパッケージ検索を使用し、その後、完全な依存関係グラフを確認してください。</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>除外 {0} 件</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} 未解析</value>
   </data>
 
 </root>

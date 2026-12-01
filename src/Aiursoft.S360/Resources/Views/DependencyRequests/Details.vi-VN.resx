@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Báo cáo giải quyết hoàn chỉnh là bằng chứng cho một quyết định, không phải bằng chứng rằng một bản build sau đó đã sử dụng cùng một đồ thị.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Dấu vân tay của báo cáo đã được giải quyết này. Các quyết định xem xét được gắn với bản chụp này, do đó một đồ thị phụ thuộc đã thay đổi cần một quyết định mới.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Đã được cho phép</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Người nộp đơn không thể phê duyệt chính yêu cầu của mình. Hãy nhờ một người xem xét khác bên dưới xem xét yêu cầu này.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Phê duyệt dựa trên tên gói, phiên bản, nguồn và dữ liệu lỗ hổng bảo mật hiện tại.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Đã sao chép liên kết phê duyệt và thông báo.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Phê duyệt ghi lại một quyết định về báo cáo này. Một bản build trong tương lai vẫn cần có kiểm tra riêng đối với các gói mà nó thực sự đã khôi phục hoặc cài đặt.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Đã thu hồi phê duyệt</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Đã phê duyệt</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Đã phê duyệt và đã kiểm tra</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Người phê duyệt</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Đã được ủy quyền</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Đã được cấp phép nhưng chưa sẵn sàng kiểm tra</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Quá trình kiểm tra hiện tại bị chặn</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Quyết định</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Yêu cầu về gói phụ thuộc</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Đường dẫn đưa vào</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Cần xem xét</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Mục cần xem xét mới</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Bước tiếp theo: liên hệ người phê duyệt</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Không tìm thấy ủy quyền hiện tại cho phụ thuộc cụ thể này. Việc phê duyệt gói gốc không tự động phê duyệt nó.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Hiện chưa có người đánh giá nào được cấu hình với quyền phê duyệt. Vui lòng liên hệ quản trị viên hệ thống.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Gói phần mềm</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Chính sách gói</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Mục đích</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Đọc báo cáo này</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Bị từ chối</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Báo cáo SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Đã gửi</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Chuỗi từ yêu cầu trực tiếp của bạn đến gói này. Nó giải thích tại sao một phụ thuộc chuyển tiếp xuất hiện.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Yêu cầu thất bại vẫn được lưu trong lịch sử của bạn. Yêu cầu mới sẽ được kiểm tra theo các quy tắc về nguồn và danh sách chặn hiện nay.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Gói đã có phê duyệt, nhưng một cuộc kiểm toán lỗ hổng bảo mật hoặc một điều kiện kiểm tra hiện tại khác vẫn ngăn CI đạt yêu cầu. Việc phê duyệt lại đơn thuần không xóa bỏ sự trì hoãn đó.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Báo cáo này đã sẵn sàng để quản trị viên xem xét. Đây không phải là sự phê duyệt.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Đang chờ phê duyệt</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Ai sẽ xem xét yêu cầu này?</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Rút lại yêu cầu</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Đã rút lại</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Bạn — không thể tự phê duyệt</value>

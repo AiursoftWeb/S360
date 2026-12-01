@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>اسم وإصدار يحققان القاعدة المقترحة في هذا المصدر. هذا ليس دليلًا على تدقيق نظيف للثغرات الأمنية أو مخطط تبعيات معتمد.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>إصدار حزمة مسجّل مسبقًا بواسطة S360؛ هذه القائمة لا تُفصّل السجل ولا تتنبأ بالإصدارات المستقبلية.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>العودة إلى إدارة السياسات</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>النظام البيئي</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>مستبعد</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>مشمول</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>إصدارات الحزم المعروفة المطابقة</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>الحزمة المعروفة</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>لا يظهر في هذه المعاينة أي إصدار مسجّل للحزمة يطابق النمط. ومع ذلك، قد يطابق النمط الشامل حزمًا مستقبلية أو غير مسجّلة.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>نمط الحزمة</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>مطابقة النمط</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>إصدارات ما قبل الإطلاق</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>معاينة قاعدة الثقة</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>اقرأ هذا المعاينة بعناية</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>راجع المصدر وانتهاء الصلاحية قبل إنشاء قاعدة. لا تزال الحظورات المطلقة لها الأولوية.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>المصدر</value>

@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>En slutförd upplösningssrapport är ett bevis för ett beslut, inte ett bevis på att en senare build använde samma graf.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Ett fingeravtryck av denna upplösta rapport. Granskningsbeslut binds till denna ögonblicksbild, så en ändrad beroendegraf kräver ett nytt beslut.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Redan godkända</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Sökande kan inte godkänna egna ansökningar. Be en annan granskare nedan att granska denna ansökan.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Godkännande följer paketnamn, versioner, källor och aktuella sårbarhetsdata.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Godkännandestänk och meddelande kopierat.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Godkännande registrerar ett beslut om denna rapport. En framtida byggnation kräver fortfarande sin egen kontroll av de paket som faktiskt återställdes eller installerades.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Godkännande återkallat</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Godkänd</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Godkänd kontrollerad</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Godkännare</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Auktoriserad</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Auktoriserad men inte redo för kontroll</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Aktuell kontroll blockerad</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Beslut</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Begäran om beroende</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Introduktionsväg</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Behöver granskning</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Nya ärenden att granska</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Nästa steg: kontakta en godkännare</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Ingen aktuell behörighet hittades för detta specifika beroende. Ett godkännande av en rotpaket godkänner det inte automatiskt.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Det finns för närvarande inga granskare med godkännanderättigheter konfigurerade. Kontakta din systemadministratör.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Paketpolicy</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Syfte</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Att läsa den här rapporten</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Avslagen</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Rapportens SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Inlämnad</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Kedjan från din direkta begäran till det här paketet. Den förklarar varför ett transitivt beroende visas.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Den misslyckade begäran finns kvar i din historik. Den nya begäran kontrolleras mot dagens regler för källor och blockeringslistor.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Paketet har ett godkännande, men en sårbarhetsgranskning eller ett annat aktuellt kontrollvillkor hindrar fortfarande CI från att slutföras. Endast ett nytt godkännande räcker inte för att ta bort det stoppet.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Rapporten är klar för administratörens granskning. Det innebär inte att den är godkänd.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Väntar på godkännande</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Vem kommer att granska denna begäran</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Återkalla begäran</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Tillbakadragen</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Du — kan inte självgodkänna</value>

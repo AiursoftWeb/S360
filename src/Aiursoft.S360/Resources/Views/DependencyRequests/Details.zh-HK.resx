@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>一份已完成的解析報告是決策的證據，而非證明後續建置使用了相同依賴圖的證明。</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>此已解決報告的指紋。審核決定會綁定到此快照，因此若依賴圖有變更，就需要新的決定。</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>已獲授權</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>申請人不能批准自己的請求。請要求以下另一位審核員審核此請求。</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>核准依據套件名稱、版本、來源及目前漏洞數據。</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>已複製審批連結及訊息。</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>批准記錄係針對呢份報告嘅決定。未來嘅建置仍然需要對實際還原或安裝嘅套件進行獨立檢查。</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>批准已撤回</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>已核准</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>核准與檢查</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>審批者</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>已授權</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>已授權但未準備好進行檢查</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>目前檢查受阻</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>決定</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>依賴項申請</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>引入路徑</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>需要審核</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>需要審核的新項目</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>下一步：聯絡審批人</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>未找到此具體依賴項的目前授權。根套件核准並不會自動核准它。</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>目前尚未設定任何具有核准權限的審閱者。請聯絡您的系統管理員。</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>套件</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>套件政策</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>用途</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>閱讀此報告</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>已拒絕</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>報告 SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>已提交</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>由你直接請求到該套件的路徑鏈。它解釋咗點解會出現間接依賴項。</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>失敗的請求會保留在你的記錄中。新的請求會根據今日的來源及封鎖清單規則進行檢查。</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>該套件已有核准，但漏洞審計或其他現行檢查條件仍阻礙 CI 通過。僅重新核准並不能解除該限制。</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>這份報告已準備就緒，供管理員審核。這並不代表已獲批准。</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>等待審批</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>邊個會審核呢個申請</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>撤回申請</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>已撤回</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>你 — 無法自我批准</value>

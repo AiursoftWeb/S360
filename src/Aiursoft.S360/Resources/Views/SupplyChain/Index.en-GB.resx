@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* can cover future releases. Prefer an exact version when the scope should be narrow.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>A label for grouping trust rules, not verified proof of a package publisher.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>A matching rule is not a completed artefact or vulnerability check. Future CI integration will verify every resolved dependency.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>A package version reported by CI or included in a request.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>A trailing * matches a name prefix. Microsoft.* does not include the exact package Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Absolute blocklist</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Active trust rules</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>All suppliers</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalogue.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Reason for approval</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Exact version</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Exact version rule</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Exact versus wildcard</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Expiry</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Preview a rule before approval</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Reason</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Recorded artifact</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Recorded artefacts</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>The latest vulnerability synchronisation failed. The previous completed results remain usable until they expire.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>The registry URL from which the archive was obtained. It is part of the authorisation.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Trust rule</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Trust rules</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>Vulnerability auditing is stale. Reported versions are hidden until a new audit completes.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Wildcard rule</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Wildcard rules automatically admit future versions; first-seen hashes are still recorded.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} excl.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} unparsed</value>
   </data>
 
 </root>

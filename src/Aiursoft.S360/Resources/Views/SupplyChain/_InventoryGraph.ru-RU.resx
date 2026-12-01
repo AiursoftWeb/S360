@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>Источник пакета</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Зависимости проекта</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>Файл проекта</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>Показано узлов: {0} из {1}</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} файлов проекта · {1} версий пакетов</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} уязвимых версий пакетов ниже</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>Уязвимых пакетов на этой диаграмме: {0}, в том числе скрытых из-за глубины или фильтров: {1}.</value>

@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* puede abarcar versiones futuras. Si quieres limitar el alcance, es preferible indicar una versión exacta.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Una condición sobre el nombre, la versión, la fuente y la caducidad del paquete. Las vulnerabilidades conocidas y los bloqueos anulan la aprobación.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Un nombre o versión prohibido. Tiene prioridad sobre todas las reglas de aprobación y confianza, incluidas las dependencias indirectas.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>Una etiqueta para agrupar reglas de confianza, no una prueba verificada de quién publica un paquete.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>Una regla coincidente no equivale a una comprobación completa de artefactos o vulnerabilidades. La futura integración con CI verificará todas las dependencias resueltas.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Una versión de paquete informada por CI o incluida en una solicitud.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>Un * al final cubre un prefijo del nombre. Microsoft.* no incluye el paquete exacto Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>Un * al final coincide con un prefijo de nombre o de versión. Por ejemplo, System.* no coincide con el paquete exacto System. Una regla con comodín puede admitir versiones futuras, así que limita su origen y su fecha de caducidad.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Lista de bloqueo absoluta</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Reglas de confianza activas</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Todos los proveedores</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Una regla exacta especifica una versión de paquete concreta. Un * final cubre un prefijo, pudiendo incluir versiones futuras que no se listan en este catálogo.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Motivo de la aprobación</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Versión exacta</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Regla de versión exacta</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Exacto frente a comodín</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Caduca</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Vista previa de una regla antes de aprobarla</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Las versiones de previsualización, alfa, beta y candidata a lanzamiento suelen quedar fuera de una regla a menos que se incluyan explícitamente.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Motivo</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Artefacto registrado</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Artefactos registrados</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>La última sincronización de vulnerabilidades ha fallado. Los resultados completados anteriores siguen siendo utilizables hasta que caduquen.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>La URL del registro desde la que se obtuvo el archivo. Es parte de la autorización.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Regla de confianza</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Reglas de confianza</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>La auditoría de vulnerabilidades está desactualizada. Las versiones informadas se ocultan hasta que se complete una nueva auditoría.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Regla comodín</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Las reglas con comodines admiten automáticamente versiones futuras; los hashes detectados por primera vez se siguen registrando.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Las reglas con comodines pueden cubrir paquetes que aún no se enumeran aquí. Utilice la búsqueda de paquete exacto y, a continuación, revise el gráfico de dependencias completo.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} excl.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} sin analizar</value>
   </data>
 
 </root>

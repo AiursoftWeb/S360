@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>패키지 출처</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>프로젝트 의존성</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>프로젝트 파일</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{0}개 / {1}개 노드 표시됨</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0}개 프로젝트 파일 · {1}개 패키지 버전</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>아래에 {0}개의 취약 패키지 버전</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0}개의 취약한 패키지가 이 다이어그램에 있으며, 깊이 또는 필터로 인해 {1}개가 숨겨져 있습니다.</value>

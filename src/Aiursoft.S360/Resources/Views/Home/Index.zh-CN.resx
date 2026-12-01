@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>实用的工作流程</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>已发布的安全公告。部分公告使用 CVE 标识符，其他则使用 GHSA 或其他标识符。</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>规则可以涵盖未来的版本。阻止、撤销和已知漏洞仍然适用。</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>可搜索的已批准目录</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>审批涵盖包名称和版本范围；包服务器会验证并缓存文件。</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>批准整批报告所涵盖的内容，同时保留每个软件包的单独审批决定及其审核记录。</value>
@@ -219,6 +228,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>内置 USE_TZ 时区支持</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI 会报告直接依赖和传递依赖。S360 会根据规则检查每个报告的包。</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI 会报告其依赖列表，S360 利用该列表识别受漏洞影响的项目。</value>
   </data>
@@ -317,6 +329,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>开发者体验</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>直接依赖和传递依赖</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>直接请求</value>
@@ -714,6 +729,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>开源</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>打开工作区页面，查看针对每项任务的详细说明。</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>打开你的工作区</value>
   </data>
@@ -725,6 +743,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>开箱即用</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>包策略</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>软件包规则与 CVE 警报</value>
@@ -852,6 +873,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>无缝集成任何 OpenID Connect 提供商，并支持自动角色同步。</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>安全公告</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>查看其工作原理</value>
   </data>
@@ -966,6 +990,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>该模板专为简化部署而设计，内置完整的Docker支持，您可以将应用容器化后随处运行。也可直接部署到IIS、Azure应用服务或任何支持ASP.NET Core的服务器。</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>工作流背后的术语</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>这是一个模板项目</value>
   </data>
@@ -1022,6 +1049,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>为何选择 Aiursoft 模板？</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>通配符规则</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Windows/Linux/macOS</value>

@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Daha yeni bir rapor eksik. Son tam anlık görüntü gösteriliyor; güncel kapsam doğrulanmamıştır.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Tümü ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Tüm projeler</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Mevcut denetimden geçti</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Mevcut denetimden geçti ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Bir başka indirme işlemini engellemek, mevcut bir dağıtımı düzeltmez. Etkilenen projeleri yükseltin ve yeni temel sürümler gönderin.</value>
   </data>
@@ -111,6 +117,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Bilinen açıklar</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Bilinen açıklar ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Politika tarafından kabul edilen bilinen güvenlik açığı riskleri</value>
   </data>
@@ -125,6 +134,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>İlgilenilmesi gereken</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Dikkat gerektiren ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Yalnızca dikkat gerektirenler</value>
@@ -146,6 +158,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Doğrulanmadı</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Doğrulanmadı ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet ve npm</value>
@@ -216,6 +231,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Risk kabul edildi</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Risk kabul edildi ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360 uyumluluk rozeti</value>
   </data>
@@ -261,11 +279,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: bu denetime dahil değil.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} aktif CVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} engelleyici / {1} toplam</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} bağımlılık manifesti</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} paket varlıkları · {1} dikkat gerektiriyor</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} geçti</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} proje dosyası · {1} paket sürümü</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} sonuç · {2} sayfasından {1}. sayfa</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} risk kabul edildi</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} kırılgan paket · {1} dikkat gerektiren diğer paket</value>

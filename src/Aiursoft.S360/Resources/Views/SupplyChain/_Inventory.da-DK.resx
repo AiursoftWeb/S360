@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>En nyere rapport er ufuldstændig. Den sidste fuldstændige snapshot vises; den aktuelle dækning er ikke verificeret.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Alle ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Alle projekter</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Aktuel kontrol bestået</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Nuværende kontrol bestået ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>At afvise endnu en download løser ikke en eksisterende installation. Opgrader de berørte projekter, og indsend nye baselines.</value>
   </data>
@@ -111,6 +117,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Kendte sårbarheder</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Kendte sårbarheder ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Kendte sårbarhedsrisici accepteret ved policy</value>
   </data>
@@ -125,6 +134,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Kræver opmærksomhed</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Kræver opmærksomhed ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Kun dem, der kræver opmærksomhed</value>
@@ -146,6 +158,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Ikke verificeret</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Ikke verificeret ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet og npm</value>
@@ -216,6 +231,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Risiko accepteret</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Risiko accepteret ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360 overholdelsesbadge</value>
   </data>
@@ -261,11 +279,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: ikke omfattet af denne gennemgang.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} aktive CVE&apos;er</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} blokerende / {1} i alt</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} afhængighedsmarkeringer</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} pakkeelementer · {1} kræver opmærksomhed</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} bestået</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} projektfiler · {1} pakkeversioner</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} resultater · Side {1} af {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} risici accepteret</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} sårbare pakker · {1} andre pakker der kræver opmærksomhed</value>

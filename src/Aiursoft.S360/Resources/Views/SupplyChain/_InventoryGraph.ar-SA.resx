@@ -144,6 +144,9 @@
   <data name="Package source" xml:space="preserve">
     <value>مصدر الحزمة</value>
   </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>تبعيات المشروع</value>
+  </data>
   <data name="Project file" xml:space="preserve">
     <value>ملف المشروع</value>
   </data>
@@ -215,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>تم عرض {0} من {1} من العقد</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} ملفات مشروع · {1} إصدارات الحزم</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} إصدارات حزم ضعيفة أدناه</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} حزم معرضة للخطر في هذا المخطط، بما في ذلك {1} مخفية بسبب العمق أو عوامل التصفية.</value>

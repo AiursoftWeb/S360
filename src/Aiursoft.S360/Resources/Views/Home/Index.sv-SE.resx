@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Ett praktiskt arbetsflöde</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>En publicerad sårbarhetsmeddelande. Vissa använder CVE-identifikatorer; andra använder GHSA eller en annan identifikator.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>En regel kan täcka framtida versioner. Blockeringar, återkallanden och kända sårbarheter gäller fortfarande.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>En sökbar katalog över godkända paket</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Godkännandet täcker ett paketnamn och ett versionsintervall; paketservrarna validerar och cachar filerna.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Godkänn en rapportbaserad batch och bevara samtidigt de enskilda paketbesluten och deras granskningshistorik.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Inbyggt stöd för tidszoner med USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI rapporterar både direkta och transitiva beroenden. S360 kontrollerar varje rapporterad paket mot reglerna.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI rapporterar sin beroendelista. S360 använder den för att identifiera projekt som påverkas av en sårbarhet.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Utvecklarupplevelse</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Direkta och transitiva</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Direkt förfrågan</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Öppen källkod</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Öppna en arbetsyttsida för förklaringar specifika för varje uppgift.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Öppna din arbetsyta</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Färdig att använda</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Paketpolicy</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Paketregler och CVE-varningar</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Integrera sömlöst med vilken OpenID Connect-leverantör som helst, med automatisk rollsynkronisering.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Säkerhetsmeddelande</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Se hur det fungerar</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Mallen är byggd för enkel distribution. Den inkluderar fullt Docker-stöd, så du kan containerisera din app och köra den var som helst. Du kan också distribuera den direkt till IIS, Azure App Service eller vilken server som helst som stöder ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Ordet bak arbetsflödet</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Det här är ett mallprojekt</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Varför använda Aiursoft Template?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Jokerregel</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>报告的包名称、版本和策略来源。包文件属于您的注册表。</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>当前有效的规则和最新的漏洞数据允许使用此版本。规则到期、撤销或新发现的漏洞可能会改变这一结论。</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>归档文件 SHA-256</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>返回可用依赖项</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>即使该包出现在目录中，也要检查每次实际构建的完整解析图。</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>当前授权</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>生态系统</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>已批准的申请报告中未记录直接子依赖关系。</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>未记录过期时间</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>已批准的请求报告中未记录父级关系。此软件包可能是直接请求的。</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>软件包</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>软件包构件</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>软件包文件及当前授权</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>此制品引入的包</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>阅读此软件包记录</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>来源</value>

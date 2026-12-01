@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Um nome de pacote, versão e origem de política reportados. Os ficheiros do pacote pertencem ao seu registo.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>Uma regra ativa e dados atuais de vulnerabilidades permitem esta versão. O expirar, a revogação ou novas detetações podem alterar essa resposta.</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>SHA-256 do ficheiro compactado</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Voltar às dependências disponíveis</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Verifique o grafo de resolução completo para cada compilação real, mesmo quando este pacote aparece no catálogo.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Autorização atual</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecossistema</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>Não está registada nenhuma relação direta com dependentes nos relatórios de pedidos aprovados.</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Sem prazo de expiração registado</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>Não está registada nenhuma relação com um pacote ascendente nos relatórios de pedidos aprovados. Este pacote pode ter sido pedido diretamente.</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>Pacote</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Artefacto do pacote</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>Ficheiro do pacote e autorização atual</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>Pacotes adicionados por este artefacto</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Ler este registo de pacote</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Origem</value>

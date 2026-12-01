@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Een naam en versie die voldoen aan de voorgestelde regel in deze bron. Het is geen bewijs van een schone kwetsbaarheidsaudit of goedgekeurde afhankelijkheidsgrafiek.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>Een pakketversie die al door S360 is geregistreerd; deze lijst noemt het register niet volledig op en voorspelt geen toekomstige releases.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Terug naar beleidsbeheer</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosysteem</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Uitgesloten</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Inbegrepen</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Bekende overeenkomende pakketversies</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Bekend pakket</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>In deze preview wordt geen overeenkomende geregistreerde pakketversie weergegeven. Een jokerteken kan nog wel overeenkomen met toekomstige of niet-geregistreerde pakketten.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Pakketpatroon</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Patroonmatch</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Pre-releaseversies</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Voorbeeld van vertrouwensregel</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Lees deze voorvertoning zorgvuldig</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Controleer de bron en de vervaldatum voordat u een regel maakt. Absolute blokkeringen hebben nog steeds voorrang.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Bron</value>

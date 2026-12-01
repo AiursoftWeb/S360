@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>屏蔽规则优先于精确批准和通配符信任规则，适用于所有包源。</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>无论来源、审批状态或该包是直接依赖还是传递依赖，匹配的包均将被拒绝。历史审批和检查记录将保留作为审计证据。</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>绝对阻止列表</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>已生效的阻止</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>实际包名</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>添加绝对屏蔽</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>CI 检查运行次数</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>更改或禁用封锁需要提供原因，并保留其历史记录。</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>创建于</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>禁用拦截</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>已禁用</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>生态系统</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>示例</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>现有应用程序和 CI 记录仍作为历史事实保留。新的检查将使用当前阻止列表并拒绝匹配的包。</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>最高优先级</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>绝对拦截的工作原理</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>以下影响数据仅为近期记录对象的样本，并非完整统计。请先缩小规则范围或检查规则，再依据这些数据作出判断。</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>原因</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>已记录的影响</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>已记录的影响样本</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>为什么要禁用此屏蔽规则？</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design、antd 和 @ant-design/* 是不同的标识。请明确阻止每个预期的名称或前缀。</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>应用程序</value>

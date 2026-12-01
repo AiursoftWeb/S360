@@ -87,6 +87,9 @@
   <data name="Fit view" xml:space="preserve">
     <value>Încadrează vizualizarea</value>
   </data>
+  <data name="From your project to every package" xml:space="preserve">
+    <value>De la proiectul dvs. la fiecare pachet</value>
+  </data>
   <data name="Full screen" xml:space="preserve">
     <value>Ecran complet</value>
   </data>
@@ -140,6 +143,9 @@
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Sursa pachetului</value>
+  </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Dependențele proiectului</value>
   </data>
   <data name="Project file" xml:space="preserve">
     <value>Fișier de proiect</value>
@@ -212,6 +218,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{0} din {1} noduri afișate</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} fișiere de proiect · {1} versiuni de pachete</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} versiuni vulnerabile de pachete mai jos</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} pachete vulnerabile în acest diagramă, inclusiv {1} ascunse prin adâncime sau filtre.</value>

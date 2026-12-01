@@ -18,16 +18,40 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Un raport de rezolvare finalizat este o dovadă pentru o decizie, nu o probă că o construcție ulterioară a folosit același graf.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Amprenta acestui raport rezolvat. Deciziile de recenzie se leagă de această instantanee, astfel încât o grafică de dependențe modificată necesită o decizie nouă.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Deja autorizate</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Solicitanții nu își pot aproba propriile cereri. Cereți altui evaluator de mai jos să verifice această cerere.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Aprobarea urmează numele pachetelor, versiunile, sursele și datele actuale privind vulnerabilitățile.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Link-ul de aprobare și mesajul au fost copiate.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Aprobarea înregistrează o decizie privind acest raport. O construcție viitoare are nevoie totuși de propriul său control al pachetelor pe care le-a restaurat sau instalat efectiv.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Aprobare retrasă</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Aprobat</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Aprobat versus verificat</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
+    <value>Aprobat</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
     <value>Aprobat</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Verificarea curentă este blocată</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Decizie</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Solicitare de dependență</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Calea de introducere</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Necesită analiză</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Elemente noi de revizuit</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Pasul următor: contactați un aprobator</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Nu s-a găsit nicio autorizare curentă pentru această dependență concretă. O aprobare a pachetului de bază nu îl aprobă automat.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Nu există recenzori cu permisiune de aprobare configurați în prezent. Contactați administratorul sistemului.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Pachet</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Politica pachetelor</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Scop</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Citirea acestui raport</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Respins</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Raport SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Trimis</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Lanțul de la cererea dvs. directă până la acest pachet. Explică de ce apare o dependență tranzitivă.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Solicitarea eșuată rămâne în istoricul tău. Noua solicitare este verificată conform regulilor de astăzi privind sursele și lista de blocare.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Pachetul are o aprobare, dar o auditare a vulnerabilităților sau o altă condiție de verificare curentă împiedică în continuare trecerea CI. Reaprobarea singură nu ridică această retenție.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Acest raport este pregătit pentru a fi analizat de un administrator. Nu reprezintă o aprobare.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>În așteptarea aprobării</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Cine va reviza această cerere</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Retrageți cererea</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Retrăses</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Dumneavoastră — nu vă puteți auto-aproba</value>

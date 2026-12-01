@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>الأدلة وتفاصيل الاستخدام</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>دقيق</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>مستبعد</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>مستبعد بموجب السياسة</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>مستبعد من القاعدة</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>تم الإصلاح في</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>سابق: {0} مشروع/مشاريع</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>ضمن هذه القاعدة</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>الإصدار المسبق</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>إنتاج: {0} مشروع(ات)</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>تعذر تقييم النطاق</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>قاعدة</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>عرض {0} من أصل {1} إصدارًا مسجلًا لهذا المصدر.</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>مستثناة من الاعتماد بسبب الاستبعاد</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>استثناءات الثغرات الأمنية</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>رمز بريدي</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>مسحوبة</value>

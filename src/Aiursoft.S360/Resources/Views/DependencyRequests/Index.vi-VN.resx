@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>Gói được đưa vào bởi một gói khác. CI báo cáo các mối quan hệ này từ danh sách phụ thuộc build.</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>Một phiên bản phát hành cụ thể, chẳng hạn như 10.0.12. Không yêu cầu 10.*, latest hoặc một khoảng phiên bản trong biểu mẫu này.</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Sau khi giải quyết hoàn tất, hãy liên hệ với bất kỳ người xem xét nào bên dưới để phê duyệt yêu cầu của bạn.</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI báo cáo các phiên bản đã được chọn cho mỗi lần build. Yêu cầu này chỉ chứa các gói đã nhập ở trên.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Chọn kho đăng ký phù hợp với hệ sinh thái đã chọn. Nguồn này là một phần của bằng chứng đánh giá.</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>Các phụ thuộc trực tiếp, mỗi dòng một tên@phiên bản</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>Phụ thuộc trực tiếp</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Hệ sinh thái</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>Chỉ nhập các gói bạn trực tiếp lựa chọn; S360 sẽ tự tìm các gói phụ thuộc bắc cầu của chúng. Hãy dùng phiên bản chính xác, không dùng ký tự đại diện.</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>Phiên bản chính xác</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>Ví dụ: Microsoft.EntityFrameworkCore@10.0.12. Nhập từng gói cần được phê duyệt.</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>Thông tin gói</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>Nguồn gói</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>Nguồn gói không còn được phép sử dụng cho các lần kiểm tra S360.</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>Dự án (không bắt buộc)</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>Sẵn sàng để xem xét</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>Các yêu cầu gần đây</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>Yêu cầu phê duyệt cho các phiên bản gói chính xác trước khi thêm chúng vào dự án của bạn.</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>Bối cảnh phân giải</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Nguồn</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>Bắt đầu với các gói chính xác mà dự án của bạn cần. Kiểm tra báo cáo kết quả trước khi dựa vào sự phê duyệt.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Trạng thái</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>Gửi yêu cầu</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>Gói và phiên bản chính xác do bạn tự nhập. Thêm một dòng cho mỗi name@version.</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>Bản đăng ký được chọn cho yêu cầu này. Cùng một tên và phiên bản từ một nguồn khác là một đầu vào đánh giá khác nhau.</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>Kho lưu trữ cung cấp gói phần mềm. Gói từ một kho lưu trữ khác cần được đánh giá riêng.</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>Danh sách gói được yêu cầu đã sẵn sàng để kiểm tra. Điều này không có nghĩa là yêu cầu đã được phê duyệt.</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>Theo dõi tiến độ xét duyệt và các quyết định đối với những gói phụ thuộc bạn đã yêu cầu.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>Phụ thuộc bắc cầu</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>Hiểu yêu cầu của bạn</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>Ai có thể phê duyệt yêu cầu của bạn?</value>

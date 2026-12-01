@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>실용적인 워크플로</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>공개된 취약점 공지입니다. 일부는 CVE 식별자를 사용하며, 다른 일부는 GHSA 또는 다른 식별자를 사용합니다.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>규칙은 향후 버전을 포함할 수 있습니다. 차단, 폐기, 알려진 취약점은 여전히 적용됩니다.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>검색 가능한 승인 카탈로그</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>승인은 패키지 이름과 버전 범위를 포함하며, 패키지 서버는 파일을 검증하고 캐시합니다.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>보고서를 근거로 여러 패키지를 일괄 승인하면서도 각 패키지의 개별 승인 결정과 검토 이력을 유지합니다.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>USE_TZ와 함께 내장된 시간대 지원</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI는 직접 의존성과 전이 의존성을 모두 보고합니다. S360은 보고된 각 패키지를 규칙에 따라 확인합니다.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI가 의존성 목록을 보고합니다. S360은 이를 사용하여 취약성에 영향을 받는 프로젝트를 식별합니다.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>개발자 경험</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>직접 및 전이</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>직접 요청</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>오픈 소스</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>작업별 설명을 위한 워크스페이스 페이지를 엽니다.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>워크스페이스 열기</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>즉시 사용 가능</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>패키지 정책</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>패키지 규칙 및 CVE 알림</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>어떤 OpenID Connect 공급자와도 원활하게 통합되며, 자동 역할 동기화를 지원합니다.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>보안 공지</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>작동 방식 보기</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>이 템플릿은 손쉬운 배포를 위해 구축되었습니다. 완전한 Docker 지원을 포함하고 있어 앱을 컨테이너화하여 어디서나 실행할 수 있습니다. 또한 IIS, Azure App Service 또는 ASP.NET Core를 지원하는 모든 서버에 직접 배포할 수도 있습니다.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>워크플로우의 핵심 용어</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>이것은 템플릿 프로젝트입니다.</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Aiursoft 템플릿을 사용하는 이유</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>와일드카드 규칙</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>윈/린/맥</value>

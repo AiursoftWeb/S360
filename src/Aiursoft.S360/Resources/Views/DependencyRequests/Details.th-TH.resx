@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>รายงานการแก้ไขที่เสร็จสมบูรณ์เป็นหลักฐานสำหรับการตัดสินใจ ไม่ใช่หลักฐานว่า build ในภายหลังใช้กราฟเดียวกัน</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>ลายนิ้วมือของรายงานที่แก้ไขเสร็จแล้วนี้ การตัดสินใจในการตรวจสอบจะผูกกับสแนปชอตนี้ ดังนั้นหากกราฟการพึ่งพามีการเปลี่ยนแปลงจะต้องมีการตัดสินใจใหม่</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>ได้รับอนุญาตแล้ว</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>ผู้ยื่นขอไม่สามารถอนุมัติคำขอของตนเองได้ กรุณาขอให้ผู้ตรวจสอบคนอื่นด้านล่างตรวจสอบคำขอนี้</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>การอนุมัติจะอ้างอิงตามชื่อแพ็กเกจ เวอร์ชัน แหล่งที่มา และข้อมูลช่องโหว่ปัจจุบัน</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>คัดลอกลิงก์การอนุมัติและข้อความแล้ว</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>การอนุมัติบันทึกการตัดสินใจเกี่ยวกับรายงานนี้ การสร้างในอนาคตยังคงต้องการการตรวจสอบด้วยตนเองของแพ็กเกจที่กู้คืนหรือติดตั้งไว้จริง</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>การอนุมัติถูกเพิกถอน</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>อนุมัติแล้ว</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>อนุมัติ versus ตรวจสอบแล้ว</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>ผู้อนุมัติ</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>ได้รับอนุญาตแล้ว</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>ได้รับอนุญาตแล้ว แต่ยังไม่พร้อมสำหรับการตรวจสอบ</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>การตรวจสอบปัจจุบันถูกระงับ</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>การตัดสินใจ</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>คำขอเกี่ยวกับสิ่งที่ต้องพึ่งพา</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>เส้นทางการนำเข้า</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>ต้องตรวจสอบ</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>รายการใหม่ที่ต้องตรวจสอบ</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>ขั้นตอนถัดไป: ติดต่อผู้อนุมัติ</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>ไม่พบการอนุมัติปัจจุบันสำหรับความพึ่งพาเฉพาะเจาะจงนี้ การอนุมัติแพ็กเกจระดับรากไม่ได้อนุมัติโดยอัตโนมัติ</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>ปัจจุบันยังไม่ได้กำหนดผู้ตรวจสอบที่มีสิทธิ์อนุมัติไว้ กรุณาติดต่อผู้ดูแลระบบ</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>แพ็กเกจ</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>นโยบายแพ็กเกจ</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>วัตถุประสงค์</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>การอ่านรายงานนี้</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>ถูกปฏิเสธ</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>รายงาน SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>ส่งแล้ว</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>เส้นทางจากคำขอโดยตรงของคุณไปยังแพ็กเกจนี้ อธิบายว่าเหตุใดการพึ่งพาแบบอ้อมจึงปรากฏขึ้น</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>คำขอที่ไม่สำเร็จจะยังคงอยู่ในประวัติของคุณ คำขอใหม่จะได้รับการตรวจสอบตามแหล่งที่มาและกฎของรายการบล็อกในวันนี้</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>แพ็กเกจมีการอนุมัติแล้ว แต่การตรวจสอบช่องโหว่หรือเงื่อนไขการตรวจสอบปัจจุบันอื่นยังคงทำให้ CI ไม่ผ่าน การอนุมัติซ้ำเพียงอย่างเดียวไม่สามารถปลดล็อกการหยุดนั้นได้</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>รายงานนี้พร้อมให้ผู้ดูแลระบบตรวจสอบแล้ว ไม่ถือเป็นการอนุมัติ</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>รอการอนุมัติ</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>ใครจะเป็นผู้ตรวจสอบคำขอนี้</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>ถอนคำขอ</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>ถูกถอน</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>คุณ — ไม่สามารถอนุมัติด้วยตนเองได้</value>

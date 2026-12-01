@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>En blockering har företräde framför exakta godkännanden och jokertecken-förtroenderegler, oavsett vilken paketskälla som gäller.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>En matchande pakete förvägras oavsett källa, godkännande eller om den kom som ett direkt eller transitivt beroende. Historiska godkännanden och kontroller kvarstår som revisionsbevis.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Absolut blocklista</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Aktiv blockering</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Faktiskt paketnamn</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Lägg till absolut blockering</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>CI-körningar</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Att ändra eller inaktivera en blockering kräver en anledning och bevarar dess historik.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Skapad</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Inaktivera blockering</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Inaktiverad</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosystem</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Exempel</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Befintliga applikationer och CI-poster förblir historiska fakta. Nya kontroller använder den aktuella blocklistan och avvisar matchande paket.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Högsta prioritet</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Så fungerar absolut blockering</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Effektsiffrorna nedan är exempel baserade på nyligen registrerade objekt, inte fullständiga sammanräkningar. Begränsa eller granska en regel innan du förlitar dig på dessa siffror.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Orsak</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Registrerad inverkan</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Registrerat exempel på påverkan</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Varför inaktivera det här blocket?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd och @ant-design/* är olika identiteter. Blockera varje avsedd namn eller prefix uttryckligen.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>applikationer</value>

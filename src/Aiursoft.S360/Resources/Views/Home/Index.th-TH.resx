@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>ขั้นตอนการทำงานที่นำไปใช้ได้จริง</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>ประกาศช่องโหว่ความปลอดภัยที่เผยแพร่แล้ว บางรายการใช้ตัวระบุ CVE บางรายการใช้ GHSA หรือตัวระบุอื่น ๆ</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>กฎสามารถครอบคลุมเวอร์ชันในอนาคตได้ การบล็อก การเพิกถอน และช่องโหว่ที่ทราบแล้วยังคงมีผลบังคับใช้</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>แค็ตตาล็อกที่ค้นหารายการที่ได้รับอนุญาตได้</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>การอนุมัติครอบคลุมชื่อแพ็กเกจและช่วงเวอร์ชัน; เซิร์ฟเวอร์แพ็กเกจจะตรวจสอบความถูกต้องและแคชไฟล์</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>อนุมัติเป็นชุดโดยอ้างอิงรายงาน พร้อมคงการตัดสินใจแยกตามแต่ละแพ็กเกจและประวัติการตรวจทานไว้</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>รองรับโซนเวลาในตัวพร้อม USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI รายงานทั้ง dependencies โดยตรงและ dependencies ทางอ้อม S360 ตรวจสอบแต่ละ package ที่รายงานตามกฎ</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI รายงานรายการความพึ่งพา S360 ใช้ข้อมูลนี้เพื่อระบุโปรเจกต์ที่ได้รับผลกระทบจากช่องโหว่</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>ประสบการณ์ของนักพัฒนา</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>ตรงและถ่ายทอด</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>คำขอโดยตรง</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>โอเพนซอร์ส</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>เปิดหน้าพื้นที่ทำงานสำหรับคำอธิบายเฉพาะสำหรับแต่ละงาน</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>เปิดพื้นที่ทำงานของคุณ</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>พร้อมใช้งานทันที</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>นโยบายแพ็กเกจ</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>กฎแพ็กเกจและคำเตือน CVE</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>ผสานรวมได้อย่างราบรื่นกับผู้ให้บริการ OpenID Connect ใดก็ได้ พร้อมการซิงโครไนซ์บทบาทอัตโนมัติ</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>ประกาศความปลอดภัย</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>ดูวิธีการทำงาน</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>เทมเพลตนี้ถูกสร้างขึ้นเพื่อให้การปรับใช้เป็นเรื่องง่าย โดยมีระบบรองรับ Docker เต็มรูปแบบ ทำให้คุณสามารถสร้างคอนเทนเนอร์สำหรับแอปพลิเคชันและรันได้ทุกที่ นอกจากนี้คุณยังสามารถปรับใช้โดยตรงไปยัง IIS, Azure App Service หรือเซิร์ฟเวอร์ใดๆ ที่รองรับ ASP.NET Core ได้อีกด้วย</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>คำศัพท์เบื้องหลังเวิร์กโฟลว์</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>นี่คือโครงการต้นแบบ</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>ทำไมจึงควรใช้ Aiursoft Template?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>กฎไวลด์การ์ด</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

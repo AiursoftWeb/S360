@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>النصائح المقبولة</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>CVE نشط ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>قبولات المخاطر النشطة</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>قبول المخاطر النشطة ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>الكل ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>اجتازت جميع إصدارات الحزم الـ {0} المُبلَّغ عنها فحوصات التفويض والفئات الحالية.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>مشكلات الامتثال المعطِّلة</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>مشكلات الحجب ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>قاعدة الحظر</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>مدرجة في القائمة السوداء</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>مدرجة في القائمة السوداء ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>تصفح القواعد</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>لم يتم تسجيل تاريخ انتهاء</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>غير موثّق ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>مرتبة حسب الخطورة: قائمة الحظر المطلقة، الثغرات النشطة، سياسة المصدر، التفويض، والتحقق المعلق.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>قبول المخاطر</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>إظهار {0} مسارات إدخال إضافية</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>مرفوض المصدر ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>المصدر غير مسموح به</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>غير مصرح به</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>غير مصرّح بها ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>المتأثرة ({0})</value>
   </data>
 
 </root>

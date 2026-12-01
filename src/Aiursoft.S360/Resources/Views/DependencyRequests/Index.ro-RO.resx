@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>Un pachet adus de alt pachet. CI raportează aceste relații din lista de dependențe de compilare.</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>O singură versiune publicată, cum ar fi 10.0.12. Nu solicitați 10.*, latest sau un interval de versiuni în acest formular.</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>După finalizarea rezolvării, contactați orice evaluator de mai jos pentru a aproba solicitarea dumneavoastră.</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI raportează ce versiuni au fost selectate pentru fiecare build. Această cerere conține doar pachetele introduse mai sus.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Alegeți un registru pentru ecosistemul selectat. Sursa face parte din dovezile analizate.</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>Dependențe directe, câte un nume@versiune pe linie</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>Dependență directă</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosistem</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>Introduceți doar pachetele pe care le alegeți direct; S360 va descoperi dependențele lor tranzitive. Folosiți o versiune exactă, nu un wildcard.</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>Versiune exactă</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>De exemplu: Microsoft.EntityFrameworkCore@10.0.12. Introduceți fiecare pachet care necesită aprobare.</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>Detalii despre pachet</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>Sursa pachetului</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>Sursa pachetului nu mai este permisă pentru verificările S360.</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>Proiect (opțional)</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>Pregătit pentru verificare</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>Solicitări recente</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>Solicitați aprobarea pentru versiuni exacte de pachete înainte de a le adăuga în proiectul dvs.</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>Context de rezolvare</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Sursă</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>Începeți cu pachetele exacte de care are nevoie proiectul dvs. Verificați raportul rezultat înainte de a vă baza pe o aprobare.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Stare</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>Trimite solicitarea</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>Pachetul și versiunea exactă pe care le introduceți dvs. Adăugați un nume@versiune pe rând.</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>Registrul selectat pentru această cerere. Un nume și o versiune identice dintr-o sursă diferită reprezintă o intrare de verificare diferită.</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>Registrul care furnizează arhiva pachetului. Un pachet dintr-un alt registru necesită o evaluare separată.</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>Lista de pachete solicitată este gata de inspectat. Acest lucru nu înseamnă că cererea a fost aprobată.</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>Urmăriți progresul evaluării și deciziile privind dependențele pe care le-ați solicitat.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>Dependență tranzitivă</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>Înțelegeți cererea dvs.</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>Cine poate aproba cererea dumneavoastră</value>

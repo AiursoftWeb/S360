@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Bu kaynakta önerilen kuralı karşılayan bir ad ve sürüm. Bu, temiz bir güvenlik açığı denetiminin veya onaylanmış bir bağımlılık grafiğinin kanıtı değildir.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>S360 tarafından zaten kaydedilmiş bir paket sürümü; bu liste kayıt defterini sıralamaz veya gelecekteki sürümleri tahmin etmez.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Politika yönetimine geri dön</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosistem</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Hari Tutuldu</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Dahil</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Eşleşen bilinen paket sürümleri</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Bilinen paket</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>Bu önizlemede eşleşen, kaydedilmiş bir paket sürümü görünmüyor. Joker karakter, gelecekteki veya kaydedilmemiş paketlerle yine de eşleşebilir.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Paket deseni</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Desen eşleşmesi</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Ön sürüm sürümleri</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Güven kuralını önizle</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Bu önizlemeyi dikkatlice okuyun</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Kural oluşturmadan önce kaynağı ve son kullanma tarihini gözden geçirin. Mutlak engeller hâlâ önceliklidir.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Kaynak</value>

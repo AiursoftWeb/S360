@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.*은 향후 릴리스에도 적용될 수 있습니다. 적용 범위를 좁히려면 정확한 버전을 사용하세요.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>패키지 이름, 버전, 소스, 만료에 대한 조건. 알려진 취약점과 차단이 승인보다 우선합니다.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>금지된 이름 또는 버전입니다. 간접 의존성을 포함하여 모든 승인 및 신뢰 규칙보다 우선합니다.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>신뢰 규칙을 그룹화하기 위한 레이블이며, 패키지 게시자가 확인되었다는 증거는 아닙니다.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>일치하는 규칙은 아티팩트 검증이나 취약점 검사를 완료했다는 의미가 아닙니다. 향후 CI 연동을 통해 확인된 모든 종속성을 검증할 예정입니다.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>CI에서 보고하거나 요청에 포함된 패키지 버전입니다.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>뒤에 붙는 *는 이름의 접두사와 일치합니다. Microsoft.*는 정확한 패키지 이름인 Microsoft와 일치하지 않습니다.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>뒤에 붙은 *는 이름 또는 버전 접두사와 일치합니다. 예를 들어, System.*는 정확히 System이라는 패키지와 일치하지 않습니다. 와일드카드 규칙은 향후 릴리스까지 허용할 수 있으므로, 소스와 만료 시점을 제한하세요.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>절대 차단 목록</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>활성 신뢰 규칙</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>모든 공급업체</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>정확한 규칙은 하나의 패키지 버전을 지정합니다. 끝의 *는 접두사를 덮으며, 이 카탈로그에 나열되지 않은 미래 버전을 포함할 수 있습니다.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>승인 사유</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>정확한 버전</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>정확한 버전 규칙</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>정확한 매칭과 와일드카드</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>만료일</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>승인 전에 규칙 미리 보기</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Preview, alpha, beta, release-candidate 버전은 명시적으로 포함되지 않는 한 일반적으로 규칙의 적용 대상이 아닙니다.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>사유</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>기록된 아티팩트</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>기록된 아티팩트</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>최신 취약점 동기화가 실패했습니다. 만료되기 전까지 이전의 완료된 결과는 계속 사용할 수 있습니다.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>아카이브가 가져온 레지스트리 URL입니다. 인가(authorization)의 일부입니다.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>신뢰 규칙</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>신뢰 규칙</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>취약점 감사가 만료되었습니다. 새로운 감사가 완료될 때까지 보고된 버전은 숨겨집니다.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>와일드카드 규칙</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>와일드카드 규칙은 향후 버전을 자동으로 허용하며, 처음 확인된 해시도 기록됩니다.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>와일드카드 규칙은 아직 여기에 나열되지 않은 패키지를 포함할 수 있습니다. 정확한 패키지 조회를 사용한 후 전체 의존성 그래프를 검토하세요.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} 제외</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} 파싱되지 않음</value>
   </data>
 
 </root>

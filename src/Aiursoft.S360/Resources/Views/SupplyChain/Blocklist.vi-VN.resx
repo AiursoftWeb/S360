@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Quy tắc chặn có ưu tiên cao hơn các phê duyệt chính xác và quy tắc tin cậy dạng wildcard, trên mọi nguồn gói.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Bất kỳ gói nào khớp đều bị từ chối bất kể nguồn gốc, tình trạng phê duyệt hay việc nó được đưa vào dưới dạng phụ thuộc trực tiếp hay gián tiếp. Các phê duyệt và kiểm tra trước đó vẫn được giữ lại như bằng chứng kiểm toán.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Danh sách chặn tuyệt đối</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Khối chặn đang hoạt động</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Tên gói thực tế</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Thêm chặn tuyệt đối</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>Lượt chạy kiểm tra CI</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Việc thay đổi hoặc vô hiệu hóa một khối chặn yêu cầu phải có lý do và lưu lại lịch sử của nó.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Được tạo</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Tắt quy tắc chặn</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Đã tắt</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Hệ sinh thái</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Ví dụ</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Các ứng dụng hiện có và bản ghi CI vẫn là sự thật lịch sử. Các kiểm tra mới sử dụng danh sách chặn hiện tại và từ chối các gói khớp.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Ưu tiên cao nhất</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Cách chặn tuyệt đối hoạt động</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Các số liệu về mức độ ảnh hưởng bên dưới chỉ là mẫu được lấy từ những đối tượng đã ghi nhận gần đây, không phải số liệu đầy đủ. Hãy thu hẹp phạm vi hoặc xem xét lại quy tắc trước khi dựa vào các số liệu này.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Lý do</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Tác động được ghi nhận</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Mẫu tác động được ghi nhận</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Tại sao vô hiệu hóa quy tắc chặn này?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd và @ant-design/* là các danh tính khác nhau. Hãy chặn mỗi tên hoặc tiền tố dự định một cách rõ ràng.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>ứng dụng</value>

@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Ein Name und eine Version, die der vorgeschlagenen Regel an dieser Quelle entsprechen. Dies ist kein Nachweis für ein sauberes Schwachstellen-Audit oder einen genehmigten Abhängigkeitsgraphen.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>Eine Paketversion, die bereits von S360 erfasst wurde; diese Liste enumeriert das Registry nicht und sagt zukünftige Releases nicht vorher.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Zurück zur Richtlinienverwaltung</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ökosystem</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Ausgeschlossen</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Enthalten</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Bekannte passende Paketversionen</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Bekanntes Paket</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>In dieser Vorschau ist keine passende aufgezeichnete Paketversion vorhanden. Ein Platzhalter kann dennoch auf zukünftige oder nicht aufgezeichnete Pakete zutreffen.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Paketmuster</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Musterabgleich</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Vorabversionen</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Vertrauensregel anzeigen</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Lesen Sie diese Vorschau sorgfältig</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Prüfen Sie die Quelle und das Ablaufdatum, bevor Sie eine Regel erstellen. Absolute Sperren haben weiterhin Vorrang.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Quelle</value>

@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>新しいレポートが不完全です。直前の完全なスナップショットが表示されていますが、現在のカバレッジは検証されていません。</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>すべて ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>すべてのプロジェクト</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>現在のチェックに合格</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>現在のチェック合格 ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>別のダウンロードを拒否しても、既存のデプロイメントは修復されません。影響を受けたプロジェクトをアップグレードし、新しいベースラインを提出してください。</value>
   </data>
@@ -114,6 +120,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>既知の脆弱性</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>既知の脆弱性 ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>ポリシーにより承認された既知の脆弱性リスク</value>
   </data>
@@ -128,6 +137,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>要対応</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>要対応 ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>問題のある項目のみ</value>
@@ -149,6 +161,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>未確認</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>未確認 ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet と npm</value>
@@ -219,6 +234,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>リスク許容済み</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>リスク受容 ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360 準拠バッジ</value>
   </data>
@@ -264,11 +282,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm：今回の監査には含まれていません。</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} 件のアクティブなCVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} 件がブロック / 合計 {1} 件</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} 依存関係マニフェスト</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>パッケージアーティファクト数：{0} · 要対応：{1}</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} 件合格</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} プロジェクトファイル · {1} パッケージバージョン</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0}件の結果 · {2}ページ中{1}ページ</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} 件のリスクが受容済み</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>脆弱性のあるパッケージ {0} 件 · 対応が必要なその他のパッケージ {1} 件</value>

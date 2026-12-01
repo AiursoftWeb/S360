@@ -69,8 +69,14 @@
   <data name="Evidence &amp; usage details" xml:space="preserve">
     <value>Bevis och användningsdetaljer</value>
   </data>
+  <data name="Exact" xml:space="preserve">
+    <value>Exakt</value>
+  </data>
   <data name="Excluded" xml:space="preserve">
     <value>Utesluten</value>
+  </data>
+  <data name="Excluded by policy" xml:space="preserve">
+    <value>Utesluten enligt policy</value>
   </data>
   <data name="Excluded from rule" xml:space="preserve">
     <value>Utesluten från regel</value>
@@ -89,6 +95,9 @@
   </data>
   <data name="Fixed in" xml:space="preserve">
     <value>Åtgärdad i</value>
+  </data>
+  <data name="Historical: {0} project(s)" xml:space="preserve">
+    <value>Historisk: {0} projekt</value>
   </data>
   <data name="In this rule" xml:space="preserve">
     <value>Inom denna regel</value>
@@ -135,6 +144,9 @@
   <data name="Prerelease" xml:space="preserve">
     <value>Förhandsversion</value>
   </data>
+  <data name="Production: {0} project(s)" xml:space="preserve">
+    <value>Produktion: {0} projekt</value>
+  </data>
   <data name="Range could not be evaluated" xml:space="preserve">
     <value>Intervall kunde inte utvärderas</value>
   </data>
@@ -152,6 +164,9 @@
   </data>
   <data name="Rule" xml:space="preserve">
     <value>Regel</value>
+  </data>
+  <data name="Showing {0} of {1} recorded versions for this source." xml:space="preserve">
+    <value>Visar {0} av {1} registrerade versioner för denna källa.</value>
   </data>
   <data name="Subtracted from approval by exclusion" xml:space="preserve">
     <value>Utesluten från godkännande genom uteslutning</value>
@@ -179,6 +194,9 @@
   </data>
   <data name="Vulnerability exclusions" xml:space="preserve">
     <value>Sårbarhetsundantag</value>
+  </data>
+  <data name="Wildcard" xml:space="preserve">
+    <value>Jokert</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
     <value>Tillbakadragen</value>

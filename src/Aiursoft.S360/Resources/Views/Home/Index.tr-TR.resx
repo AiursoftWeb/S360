@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Uygulanabilir bir iş akışı</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Yayınlanmış bir güvenlik açığı bildirimi. Bazıları CVE tanımlayıcılarını kullanır; diğerleri GHSA veya başka bir tanımlayıcı kullanır.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>Bir kural, gelecekteki sürümleri kapsayabilir. Engeller, iptaller ve bilinen açıklar hâlâ geçerlidir.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Aranabilir izinli bir katalog</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Onay, bir paket adını ve sürüm aralığını kapsar; paket sunucuları dosyaları doğrular ve önbelleğe alır.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Raporla desteklenen bir toplu işlemi onaylarken her pakete ilişkin kararları ve inceleme geçmişini koruyun.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>USE_TZ ile yerleşik saat dilimi desteği</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI, hem doğrudan hem de dolaylı bağımlılıkları raporlar. S360, raporlanan her paketi kurallarla karşılaştırır.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI, bağımlılık listesini bildirir. S360, bu bilgiyi bir açıklıktan etkilenen projeleri belirlemek için kullanır.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Geliştirici Deneyimi</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Doğrudan ve dolaylı</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Doğrudan istek</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Açık Kaynak</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Her görev için özel açıklamalar içeren bir çalışma alanı sayfası açın.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Çalışma alanınızı açın</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Kutudan çıktığı gibi</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Paket politikası</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Paket kuralları ve CVE uyarıları</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Herhangi bir OpenID Connect sağlayıcısıyla sorunsuz bir şekilde entegre olun, otomatik rol senkronizasyonu ile.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Güvenlik danışmanlığı</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Nasıl çalıştığını görün</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Şablon, kolay dağıtım için oluşturulmuştur. Tam Docker desteği içerir, böylece uygulamanızı konteynerleştirip her yerde çalıştırabilirsiniz. Ayrıca doğrudan IIS, Azure App Service veya ASP.NET Core destekleyen herhangi bir sunucuya dağıtabilirsiniz.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>İş akışının arkasındaki terimler</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Bu bir şablon projedir</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Neden Aiursoft Template Kullanmalısınız?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Joker kural</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

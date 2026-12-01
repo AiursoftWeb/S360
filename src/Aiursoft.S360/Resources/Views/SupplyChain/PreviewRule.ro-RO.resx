@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Un nume și o versiune care satisfac regula propusă la această sursă. Nu este o dovadă a unei auditări curate a vulnerabilităților sau a unui graf de dependențe aprobat.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>O versiune de pachet deja înregistrată de S360; această listă nu enumeră registrul și nu prezice viitoarele eliberări.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Înapoi la gestionarea politicilor</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ecosistem</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Exclus</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Inclus</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Versiuni cunoscute ale pachetelor care corespund</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Pachet cunoscut</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>În această previzualizare nu apare nicio versiune de pachet înregistrată care să corespundă. Un metacaracter de tip wildcard poate totuși să corespundă unor pachete viitoare sau neînregistrate.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Model de pachet</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Potrivire de tipar</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Versiuni preliminare</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Previzualizarea regulii de încredere</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Citiți această previzualizare cu atenție</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Verifica sursa și expirarea înainte de a crea o regulă. Blocurile absolute au totuși prioritate.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Sursă</value>

@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Valmis ratkaisuraportti on todiste päätöstä varten, ei todiste siitä, että myöhempi build käytti samaa graafia.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Tämä ratkaistu raportti on sen sormenjälki. Katselmointipäätökset sitoutuvat tähän otteeseen, joten muuttunut riippuvuuskartta vaatii uuden päätöksen.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Jo hyväksytty</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Hakijat eivät voi hyväksyä omia hakemuksiaan. Pyydä toista tarkastajaa alla tarkistamaan tämä pyyntö.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Hyväksyntä noudattaa paketin nimeä, versiota, lähdettä ja nykyisiä haavoittuvaisuustietoja.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Hyväksymyslinkki ja viesti kopioitu.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Hyväksyntä kirjaa päätöksen tästä raportista. Tulevan rakennuksen on yhä suoritettava omat tarkistuksensa niille paketeille, jotka se todellisesti palautti tai asensi.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Hyväksyntä peruutettu</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Hyväksytty</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Hyväksytty ja tarkistettu</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Hyväksyjät</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Hyväksytty</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Hyväksytty, mutta tarkistus ei ole valmis</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Tarkistus estetty</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Päätös</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Riippuvuuspyyntö</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Johdantopolku</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Vaatii tarkistuksen</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Uudet tarkistettavat kohteet</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Seuraava vaihe: ota yhteyttä hyväksyjään</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Tälle konkreettiselle riippuvuudelle ei löytynyt nykyistä valtuutusta. Juuripaketin hyväksyntä ei automaattisesti hyväksy sitä.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Tarkistajia, joilla on hyväksymisoikeus, ei ole tällä hetkellä määritetty. Ota yhteyttä järjestelmänvalvojasi.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Paketti</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Paketin politiikka</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Tarkoitus</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Tämän raportin lukeminen</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Hylätty</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Raportin SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Lähetetty</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Ketju suorasta pyynnöstäsi tähän pakettiin. Se selittää, miksi välillinen riippuvuus esiintyy.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Epäonnistunut pyyntö säilyy historiassasi. Uusi pyyntö tarkistetaan tämän päivän lähde- ja estolistakäytäntöjen mukaisesti.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Paketti on hyväksytty, mutta haavoittuvuuksia käsittelevä tarkistus tai jokin muu ajantasainen tarkistusehto estää silti CI:ltä menestyksen. Pelkkä uudelleenhyväksyntä ei poista tätä estoja.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Tämä raportti on valmis ylläpitäjän tarkistettavaksi. Se ei ole hyväksyntä.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Odottaa hyväksyntää</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Kuka tarkistaa tämän pyynnön</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Peruuta pyyntö</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Peruutettu</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Sinä — et voi hyväksyä itseäsi</value>

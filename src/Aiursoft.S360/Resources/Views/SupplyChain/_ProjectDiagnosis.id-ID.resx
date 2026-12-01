@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>Advisori yang diterima</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>CVE Aktif ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>Penerimaan risiko aktif</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>Penerimaan risiko aktif ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Semua ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>Semua {0} versi paket yang dilaporkan lulus pemeriksaan otorisasi dan kerentanan saat ini.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>Masalah kepatuhan yang menghalangi</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>Masalah penghambat ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>Aturan pemblokiran</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>Diblokir</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>Didaftarkan dalam daftar hitam ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>Telusuri aturan</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>Tidak ada masa kedaluwarsa yang tercatat</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Tidak terverifikasi ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>Diurutkan berdasarkan tingkat keparahan: daftar blokir absolut, kerentanan aktif, kebijakan sumber, otorisasi, dan verifikasi tertunda.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>Penerimaan risiko</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>Tampilkan {0} jalur pengenalan lainnya</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>Sumber ditolak ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>Sumber tidak diizinkan</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Tidak Diotorisasi</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>Tidak Diotorisasi ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>Rentan ({0})</value>
   </data>
 
 </root>

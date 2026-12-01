@@ -21,17 +21,35 @@
       <data name="Accepted advisories" xml:space="preserve">
     <value>Prihvaćene obavijesti</value>
   </data>
+  <data name="Active CVE ({0})" xml:space="preserve">
+    <value>Aktivni CVE ({0})</value>
+  </data>
   <data name="Active risk acceptances" xml:space="preserve">
     <value>Aktivna prihvaćanja rizika</value>
   </data>
+  <data name="Active risk acceptances ({0})" xml:space="preserve">
+    <value>Aktivna prihvaćanja rizika ({0})</value>
+  </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Sve ({0})</value>
+  </data>
+  <data name="All {0} reported package versions passed current authorization and vulnerability checks." xml:space="preserve">
+    <value>Svih {0} prijavljenih verzija paketa prolazi trenutne provjere ovlaštenja i ranjivosti.</value>
+  </data>
   <data name="Blocking compliance issues" xml:space="preserve">
     <value>Blokirajuće probleme usklađenosti</value>
+  </data>
+  <data name="Blocking issues ({0})" xml:space="preserve">
+    <value>Blokirajuće probleme ({0})</value>
   </data>
   <data name="Blocking rule" xml:space="preserve">
     <value>Pravilo blokiranja</value>
   </data>
   <data name="Blocklisted" xml:space="preserve">
     <value>Na popisu blokiranih</value>
+  </data>
+  <data name="Blocklisted ({0})" xml:space="preserve">
+    <value>Na crnoj listi ({0})</value>
   </data>
   <data name="Browse rules" xml:space="preserve">
     <value>Pregled pravila</value>
@@ -81,6 +99,9 @@
   <data name="No expiry recorded" xml:space="preserve">
     <value>Nije zabilježen rok važenja</value>
   </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Ne verificirano ({0})</value>
+  </data>
   <data name="Ordered by severity: absolute blocklist, active vulnerabilities, source policy, authorization, and pending verification." xml:space="preserve">
     <value>Poređano po ozbiljnosti: apsolutna crna lista, aktivne ranjivosti, politika izvora, ovlaštenje i čeka se provjera.</value>
   </data>
@@ -99,6 +120,12 @@
   <data name="Risk acceptances" xml:space="preserve">
     <value>Prihvaćanja rizika</value>
   </data>
+  <data name="Show {0} more introduction paths" xml:space="preserve">
+    <value>Prikaži još {0} putanja uvođenja</value>
+  </data>
+  <data name="Source denied ({0})" xml:space="preserve">
+    <value>Izvor odbijen ({0})</value>
+  </data>
   <data name="Source not permitted" xml:space="preserve">
     <value>Izvor nije dopušten</value>
   </data>
@@ -107,6 +134,12 @@
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>Neovlašteno</value>
+  </data>
+  <data name="Unauthorized ({0})" xml:space="preserve">
+    <value>Neovlašteno ({0})</value>
+  </data>
+  <data name="Vulnerable ({0})" xml:space="preserve">
+    <value>Ugrožene ({0})</value>
   </data>
 
 </root>

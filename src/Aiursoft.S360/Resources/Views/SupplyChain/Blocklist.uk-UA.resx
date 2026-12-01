@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Блок має пріоритет над точними схваленнями та правилами довіри з підстановкою, незалежно від джерела пакунків.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Відповідний пакет відхиляється незалежно від джерела, затвердження або того, чи він надійшов як пряма чи транзитна залежність. Історичні затвердження та перевірки зберігаються як докази для аудиту.</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
@@ -26,6 +29,12 @@
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Абсолютний список блокування</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Активний блок</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Фактична назва пакета</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Додати абсолютне блокування</value>
@@ -45,11 +54,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>запуски перевірок CI</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Зміна або вимкнення блокування вимагає вказання причини та зберігає історію.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Створено</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Вимкнути блокування</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Вимкнено</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Екосистема</value>
@@ -62,6 +77,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Приклади</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Існуючі застосунки та записи CI залишаються історичними фактами. Нові перевірки використовують поточний блок-список і відхиляють відповідні пакети.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Найвищий пріоритет</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Як працює абсолютне блокування</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Наведені нижче показники впливу — це вибірка нещодавно зафіксованих об’єктів, а не повний підрахунок. Перш ніж покладатися на ці показники, звузьте дію правила або перевірте його.</value>
@@ -77,6 +101,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Причина</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Записаний вплив</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Зразок зафіксованого впливу</value>
@@ -101,6 +128,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Чому вимкнути це блокування?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd та @ant-design/* — це різні ідентичності. Блокуйте кожну потрібну назву або префікс явно.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>застосунків</value>

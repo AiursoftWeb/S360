@@ -81,6 +81,9 @@
   <data name="Fit view" xml:space="preserve">
     <value>दृश्य को फिट करें</value>
   </data>
+  <data name="From your project to every package" xml:space="preserve">
+    <value>आपके प्रोजेक्ट से हर पैकेज तक</value>
+  </data>
   <data name="Full screen" xml:space="preserve">
     <value>पूर्ण स्क्रीन</value>
   </data>
@@ -131,6 +134,9 @@
   </data>
   <data name="Package source" xml:space="preserve">
     <value>पैकेज का स्रोत</value>
+  </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>प्रोजेक्ट निर्भरताएँ</value>
   </data>
   <data name="Project file" xml:space="preserve">
     <value>प्रोजेक्ट फ़ाइल</value>
@@ -203,6 +209,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{1} में से {0} नोड दिखाए गए</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} प्रोजेक्ट फ़ाइलें · {1} पैकेज संस्करण</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} संवेदनशील पैकेज संस्करण नीचे</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>इस चित्र में {0} संवेदनशील पैकेज, जिनमें से {1} गहराई या फ़िल्टर के कारण छिपे हुए हैं।</value>

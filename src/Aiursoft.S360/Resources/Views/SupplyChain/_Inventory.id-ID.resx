@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Laporan yang lebih baru tidak lengkap. Snapshot lengkap terakhir ditampilkan; cakupan saat ini belum diverifikasi.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Semua ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Semua proyek</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Pemeriksaan saat ini lolos</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Pemeriksaan saat ini lulus ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Menolak unduhan berikutnya tidak akan memperbaiki deployment yang sudah ada. Tingkatkan versi proyek yang terdampak dan kirimkan baseline baru.</value>
   </data>
@@ -111,6 +117,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Kerentanan yang diketahui</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Kerentanan diketahui ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Risiko kerentanan yang diketahui diterima oleh kebijakan</value>
   </data>
@@ -125,6 +134,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Perlu perhatian</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Perlu perhatian ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Hanya yang perlu perhatian</value>
@@ -146,6 +158,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Belum diverifikasi</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Belum diverifikasi ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet dan npm</value>
@@ -216,6 +231,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Risiko diterima</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Risiko diterima ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>Lencana kepatuhan S360</value>
   </data>
@@ -261,11 +279,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: tidak disertakan dalam audit ini.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} CVE aktif</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} memblokir / {1} total</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} manifest dependensi</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} artefak paket · {1} perlu perhatian</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} lulus</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} file proyek · {1} versi paket</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} hasil · Halaman {1} dari {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} risiko diterima</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} paket rentan · {1} paket lain yang perlu diperhatikan</value>

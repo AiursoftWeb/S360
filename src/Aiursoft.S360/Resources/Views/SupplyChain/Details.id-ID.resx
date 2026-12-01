@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>Nama, versi, dan sumber kebijakan paket yang dilaporkan. File paket dimiliki oleh registry Anda.</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>Aturan aktif dan data kerentanan saat ini mengizinkan versi ini. Kedaluwarsa, pencabutan, atau temuan baru dapat mengubah jawaban tersebut.</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>SHA-256 Arsip</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>Kembali ke dependensi yang tersedia</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>Periksa grafik resolusi lengkap untuk setiap build aktual, bahkan ketika paket ini muncul di katalog.</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>Otorisasi saat ini</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosistem</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>Tidak ada relasi anak langsung yang tercatat dalam laporan permintaan yang disetujui.</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>Tidak ada masa kedaluwarsa yang tercatat</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>Tidak ada hubungan induk yang tercatat dalam laporan permintaan yang disetujui. Paket ini mungkin diminta secara langsung.</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>Artefak paket</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>Berkas paket dan otorisasi saat ini</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>Paket yang disertakan oleh artefak ini</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>Baca catatan paket ini</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Sumber</value>

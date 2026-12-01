@@ -78,6 +78,9 @@
   <data name="Fit view" xml:space="preserve">
     <value>Prilagodi prikaz</value>
   </data>
+  <data name="From your project to every package" xml:space="preserve">
+    <value>Od vašeg projekta do svakog paketa</value>
+  </data>
   <data name="Full screen" xml:space="preserve">
     <value>Puni ekran</value>
   </data>
@@ -128,6 +131,9 @@
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Izvor paketa</value>
+  </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Ovisnosti projekta</value>
   </data>
   <data name="Project file" xml:space="preserve">
     <value>Datoteka projekta</value>
@@ -200,6 +206,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>Prikazano {0} od {1} čvorova</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} datoteke projekta · {1} verzije paketa</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} ranjivih verzija paketa u nastavku</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} ranjivih paketa u ovom dijagramu, uključujući {1} skrivenih zbog dubine ili filtera.</value>

@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Laporan resolusi yang selesai adalah bukti untuk sebuah keputusan, bukan bukti bahwa build berikutnya menggunakan graf yang sama.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Sidik jari dari laporan teresolusi ini. Keputusan tinjauan terikat pada snapshot ini sehingga grafik dependensi yang berubah memerlukan keputusan baru.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Sudah diizinkan</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Pemohon tidak dapat menyetujui permintaan mereka sendiri. Minta peninjau lain di bawah ini untuk meninjau permintaan ini.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Persetujuan mengikuti nama paket, versi, sumber, dan data kerentanan saat ini.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Tautan dan pesan persetujuan disalin.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Persetujuan mencatat keputusan tentang laporan ini. Build mendatang masih membutuhkan pemeriksaan sendiri terhadap paket yang benar-benar dipulihkan atau diinstal.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Persetujuan dicabut</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Disetujui</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Disetujui versus diperiksa</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Persetujuan</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Diterbitkan</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Diizinkan tetapi belum siap diperiksa</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Pemeriksaan saat ini terblokir</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Keputusan</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Permintaan dependensi</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Jalur pengenalan</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Perlu ditinjau</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Item ulasan baru</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Langkah berikutnya: hubungi penyetuju</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Tidak ditemukan otorisasi saat ini untuk dependensi konkret ini. Persetujuan paket akar tidak secara otomatis menyetujuinya.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Tidak ada peninjau dengan izin persetujuan yang dikonfigurasi saat ini. Hubungi administrator sistem Anda.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Paket</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Kebijakan paket</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Tujuan</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Membaca laporan ini</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Ditolak</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>SHA-256 laporan</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Diajukan</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Rantai dari permintaan langsung Anda ke paket ini. Menjelaskan mengapa dependensi transitif muncul.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Permintaan yang gagal tetap tersimpan dalam riwayat Anda. Permintaan baru akan diperiksa berdasarkan sumber dan aturan daftar blokir hari ini.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Paket memiliki persetujuan, tetapi audit kerentanan atau kondisi pemeriksaan saat ini lainnya masih mencegah CI untuk lulus. Persetujuan ulang saja tidak menghapus penahan tersebut.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Laporan ini siap untuk ditinjau oleh administrator. Ini bukan persetujuan.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Menunggu persetujuan</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Siapa yang akan meninjau permintaan ini</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Tarik permintaan</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Dicabut</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Anda — tidak dapat menyetujui sendiri</value>

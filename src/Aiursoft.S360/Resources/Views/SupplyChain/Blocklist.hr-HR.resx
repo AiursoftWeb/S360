@@ -18,11 +18,20 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
+      <data name="A block takes precedence over exact approvals and wildcard trust rules, across every package source." xml:space="preserve">
+    <value>Blok ima prednost nad točnim odobrenjima i pravilima povjerenja s divljim karticama, u svakom izvoru paketa.</value>
+  </data>
+  <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>Paket koji odgovara pravilu odbija se bez obzira na izvor, odobrenje ili na to je li stigao kao izravna ili tranzitivna ovisnost. Povijesna odobrenja i provjere ostaju kao dokaz za reviziju.</value>
   </data>
   <data name="Absolute blocklist" xml:space="preserve">
     <value>Apsolutna lista blokiranih</value>
+  </data>
+  <data name="Active block" xml:space="preserve">
+    <value>Aktivni blok</value>
+  </data>
+  <data name="Actual package name" xml:space="preserve">
+    <value>Stvarno ime paketa</value>
   </data>
   <data name="Add absolute block" xml:space="preserve">
     <value>Dodaj apsolutni blok</value>
@@ -42,11 +51,17 @@
   <data name="CI check runs" xml:space="preserve">
     <value>CI provjere</value>
   </data>
+  <data name="Changing or disabling a block requires a reason and keeps its history." xml:space="preserve">
+    <value>Promjena ili onemogućavanje bloka zahtijeva razlog i zadržava njegovu povijest.</value>
+  </data>
   <data name="Created" xml:space="preserve">
     <value>Kreirano</value>
   </data>
   <data name="Disable block" xml:space="preserve">
     <value>Onemogući blok</value>
+  </data>
+  <data name="Disabled" xml:space="preserve">
+    <value>Onemogućeno</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosustav</value>
@@ -59,6 +74,15 @@
   </data>
   <data name="Examples" xml:space="preserve">
     <value>Primjeri</value>
+  </data>
+  <data name="Existing applications and CI records remain historical facts. New checks use the current blocklist and refuse matching packages." xml:space="preserve">
+    <value>Postojeće aplikacije i CI zapisi ostaju povijesne činjenice. Provjere koriste trenutnu blokirajuću listu i odbijaju odgovarajuće pakete.</value>
+  </data>
+  <data name="Highest priority" xml:space="preserve">
+    <value>Najviši prioritet</value>
+  </data>
+  <data name="How absolute blocking works" xml:space="preserve">
+    <value>Kako apsolutno blokiranje funkcionira</value>
   </data>
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Sljedeće brojke utjecaja su uzorci iz nedavno zabilježenih objekata, a ne iscrpni brojevi. Sužite ili pregledajte pravilo prije oslanjanja na ove brojke.</value>
@@ -74,6 +98,9 @@
   </data>
   <data name="Reason" xml:space="preserve">
     <value>Razlog</value>
+  </data>
+  <data name="Recorded impact" xml:space="preserve">
+    <value>Zabilježen utjecaj</value>
   </data>
   <data name="Recorded impact sample" xml:space="preserve">
     <value>Zabilježen uzorak utjecaja</value>
@@ -98,6 +125,9 @@
   </data>
   <data name="Why disable this block?" xml:space="preserve">
     <value>Zašto onemogućiti ovaj blok?</value>
+  </data>
+  <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
+    <value>ant-design, antd i @ant-design/* su različiti identiteti. Blokirajte svaki namijenjeni naziv ili prefiks eksplicitno.</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>aplikacija</value>

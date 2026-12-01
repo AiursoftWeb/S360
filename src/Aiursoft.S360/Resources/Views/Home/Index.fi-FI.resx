@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Käytännöllinen työnkulku</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Julkaistu haavoittuvuustiedote. Joissakin käytetään CVE-tunnisteita, toisissa GHSA- tai jotain muuta tunnistetta.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>Sääntö voi kattaa tulevat versiot. Estot, kumoukset ja tunnetut haavoittuvuudet ovat edelleen voimassa.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Haettava sallittujen luettelo</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Hyväksyntä kattaa paketin nimen ja versioalueen; pakettipalvelimet validoivat ja välimuistittavat tiedostot.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Hyväksy raporttiin perustuva eräpäätös säilyttäen samalla yksittäisiä paketteja koskevat päätökset ja niiden tarkistushistoria.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Sisäänrakennettu aikavyöhyketuki USE_TZ:n kanssa</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI raportoi sekä suoraa että välillistä riippuvuutta. S360 tarkistaa jokaisen raportoidun paketin sääntöjä vastaan.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI raportoi riippuvuusluettelon. S360 käyttää sitä tunnistamaan haavoittuvuuden vaikutusalueelle joutuvat projektit.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Kehittäjäkokemus</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Suorat ja välilliset</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Suora pyyntö</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Avoin lähdekoodi</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Avaa työtilasivu, jossa on tehtäviin liittyvät selitykset.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Avaa työtilasi</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Valmiina käytettävä</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Pakettistrategia</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Pakettisäännöt ja CVE-hälytykset</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Saatumattomasti integroi minkä tahansa OpenID Connect -palveluntarjoajan kanssa, automaattisen roolisynkronoinnin avulla.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Turvallisuusilmoitus</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Katso, miten se toimii</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Malli on suunniteltu helppokäyttöiseksi käyttöönottoa varten. Se sisältää täyden Docker-tuen, joten voit konttipohjata sovelluksesi ja ajaa sitä missä tahansa. Voit myös ottaa sen käyttöön suoraan IIS:ään, Azure App Serviceen tai mihin tahansa palvelimeen, joka tukee ASP.NET Corea.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Työskentelyn takana olevat käsitteet</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Tämä on malliprojekti</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Miksi käyttää Aiursoft Templatea?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Jokaisensijainto</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

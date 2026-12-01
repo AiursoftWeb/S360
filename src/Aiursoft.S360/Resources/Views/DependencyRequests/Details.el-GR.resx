@@ -18,17 +18,41 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Already authorized" xml:space="preserve">
+      <data name="A completed resolution report is evidence for a decision, not proof that a later build used the same graph." xml:space="preserve">
+    <value>Ένα ολοκληρωμένο αναλυτικό δελτίο επίλυσης αποτελεί απόδειξη για μια απόφαση, όχι απόδειξη ότι μια μεταγενέστερη διαμόρφωση χρησιμοποίησε τον ίδιο γράφο.</value>
+  </data>
+  <data name="A fingerprint of this resolved report. Review decisions bind to this snapshot so a changed dependency graph needs a new decision." xml:space="preserve">
+    <value>Αναγνωριστικό (SHA-256) αυτού του επιλυμένου αναφοράς. Οι αποφάσεις επανεξέτασης συνδέονται με αυτό το στιγμιότυπο, οπότε μια μεταβολή στο γράφημα εξαρτήσεων απαιτεί νέα απόφαση.</value>
+  </data>
+  <data name="Already authorized" xml:space="preserve">
     <value>Έχουν ήδη εγκριθεί</value>
   </data>
   <data name="Applicants cannot approve their own requests. Ask another reviewer below to review this request." xml:space="preserve">
     <value>Οι υποψήφιοι δεν μπορούν να εγκρίνουν τα ίδια τους τα αιτήματα. Ζητήστε από έναν άλλο εξεταστή παρακάτω να εξετάσει αυτό το αίτημα.</value>
   </data>
+  <data name="Approval follows package names, versions, sources, and current vulnerability data." xml:space="preserve">
+    <value>Η έγκριση ακολουθεί τα ονόματα πακέτων, τις εκδόσεις, τις πηγές και τα τρέχοντα δεδομένα ευάλωτων σημείων.</value>
+  </data>
   <data name="Approval link and message copied." xml:space="preserve">
     <value>Ο σύνδεσμος και το μήνυμα έγκρισης αντιγράφηκαν.</value>
   </data>
+  <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
+    <value>Η έγκριση καταγράφει μια απόφαση σχετικά με αυτόν τον αναφορά. Ένα μελλοντικό build χρειάζεται ακόμα το δικό του έλεγχο των πακέτων που πραγματικά αποκατέστησε ή εγκατέστησε.</value>
+  </data>
+  <data name="Approval withdrawn" xml:space="preserve">
+    <value>Εκκαθάριση έγκρισης</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Εγκρίθηκε</value>
+  </data>
+  <data name="Approved versus checked" xml:space="preserve">
+    <value>Εγκρίθηκε έναντι ελέγχθηκε</value>
+  </data>
   <data name="Approvers" xml:space="preserve">
     <value>Εγκριτές</value>
+  </data>
+  <data name="Authorized" xml:space="preserve">
+    <value>Εξουσιοδοτημένο</value>
   </data>
   <data name="Authorized but not check-ready" xml:space="preserve">
     <value>Εγκεκριμένα αλλά μη έτοιμα για έλεγχο</value>
@@ -42,6 +66,9 @@
   <data name="Current check blocked" xml:space="preserve">
     <value>Ο τρέχων έλεγχος έχει αποκλειστεί</value>
   </data>
+  <data name="Decision" xml:space="preserve">
+    <value>Απόφαση</value>
+  </data>
   <data name="Dependency request" xml:space="preserve">
     <value>Αίτημα εξάρτησης</value>
   </data>
@@ -51,8 +78,17 @@
   <data name="Introduction path" xml:space="preserve">
     <value>Διαδρομή εισαγωγής</value>
   </data>
+  <data name="Needs review" xml:space="preserve">
+    <value>Απαιτείται εξετάσ</value>
+  </data>
   <data name="New review items" xml:space="preserve">
     <value>Νέα στοιχεία προς έλεγχο</value>
+  </data>
+  <data name="Next step: contact an approver" xml:space="preserve">
+    <value>Επόμενο βήμα: επικοινωνήστε με έναν εγκριντή</value>
+  </data>
+  <data name="No current authorization was found for this concrete dependency. A root package approval does not automatically approve it." xml:space="preserve">
+    <value>Δεν βρέθηκε τρέχουσα εξουσιοδότηση για αυτό το συγκεκριμένο εξάρτημα. Η έγκριση ενός ριζικού πακέτου δεν το εγκρίνει αυτόματα.</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Δεν υπάρχουν αυτή τη στιγμή ρυθμισμένοι αξιολογητές με δικαίωμα έγκρισης. Επικοινωνήστε με τον διαχειριστή του συστήματος.</value>
@@ -60,8 +96,17 @@
   <data name="Package" xml:space="preserve">
     <value>Πακέτο</value>
   </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Πολιτική πακέτων</value>
+  </data>
   <data name="Purpose" xml:space="preserve">
     <value>Σκοπός</value>
+  </data>
+  <data name="Reading this report" xml:space="preserve">
+    <value>Ανάγνωση αυτού του αναφοράς</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Απορρίφθηκε</value>
   </data>
   <data name="Report SHA-256" xml:space="preserve">
     <value>Αναφορά SHA-256</value>
@@ -111,8 +156,14 @@
   <data name="Submitted" xml:space="preserve">
     <value>Υποβλήθηκε</value>
   </data>
+  <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
+    <value>Η αλυσίδα από το άμεσο αίτημά σας έως αυτό το πακέτο. Εξηγεί γιατί εμφανίζεται μια μεταβατική εξάρτηση.</value>
+  </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>Το αποτυχημένο αίτημα παραμένει στο ιστορικό σας. Το νέο αίτημα ελέγχεται με βάση τους σημερινούς κανόνες για τις πηγές και τη λίστα αποκλεισμού.</value>
+  </data>
+  <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
+    <value>Το πακέτο διαθέτει έγκριση, αλλά ένας έλεγχος ευρωστίας ή άλλη τρέχουσα συνθήκη ελέγχου εμποδίζει ακόμα την πέραση της CI. Η ξαναέγκριση από μόνη της δεν αφαιρεί αυτό το μπλοκάρισμα.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Αυτή η αναφορά είναι έτοιμη για έλεγχο από τον διαχειριστή. Δεν αποτελεί έγκριση.</value>
@@ -126,8 +177,14 @@
   <data name="Waiting for approval" xml:space="preserve">
     <value>Αναμονή έγκρισης</value>
   </data>
+  <data name="Who will review this request" xml:space="preserve">
+    <value>Ποιος θα εξετάσει αυτό το αίτημα</value>
+  </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>Ανάκληση αιτήματος</value>
+  </data>
+  <data name="Withdrawn" xml:space="preserve">
+    <value>Συμβιβασμός</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Εσείς — δεν μπορείτε να εγκρίνετε μόνοι σας</value>

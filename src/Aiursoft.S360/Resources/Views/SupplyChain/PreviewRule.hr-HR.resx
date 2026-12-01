@@ -18,14 +18,29 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Back to policy management" xml:space="preserve">
+      <data name="A name and version satisfying the proposed rule at this source. It is not proof of a clean vulnerability audit or approved dependency graph." xml:space="preserve">
+    <value>Ime i verzija koja zadovoljava predloženo pravilo na ovom izvoru. To nije dokaz o čistom auditu ranjivosti ili odobrenom grafu ovisnosti.</value>
+  </data>
+  <data name="A package version already recorded by S360; this list does not enumerate the registry or predict future releases." xml:space="preserve">
+    <value>Verzija paketa već zabilježena od strane S360; ovaj popis ne navodi registar niti predviđa buduće izdanja.</value>
+  </data>
+  <data name="Back to policy management" xml:space="preserve">
     <value>Natrag na upravljanje politikom</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosustav</value>
   </data>
+  <data name="Excluded" xml:space="preserve">
+    <value>Isključeno</value>
+  </data>
+  <data name="Included" xml:space="preserve">
+    <value>Uključeno</value>
+  </data>
   <data name="Known matching package versions" xml:space="preserve">
     <value>Poznate podudarne verzije paketa</value>
+  </data>
+  <data name="Known package" xml:space="preserve">
+    <value>Poznati paket</value>
   </data>
   <data name="No matching recorded package version appears in this preview. A wildcard may still match future or unrecorded packages." xml:space="preserve">
     <value>U ovom pregledu ne pojavljuje se nijedna odgovarajuća zabilježena verzija paketa. Znak zamjenik i dalje može odgovarati budućim ili nezabilježenim paketima.</value>
@@ -36,11 +51,20 @@
   <data name="Package pattern" xml:space="preserve">
     <value>Obrazac paketa</value>
   </data>
+  <data name="Pattern match" xml:space="preserve">
+    <value>Podudaranje uzorka</value>
+  </data>
   <data name="Prerelease versions" xml:space="preserve">
     <value>Verzije za predizdanje</value>
   </data>
   <data name="Preview trust rule" xml:space="preserve">
     <value>Pregled pravila pouzdanja</value>
+  </data>
+  <data name="Read this preview carefully" xml:space="preserve">
+    <value>Pažljivo pročitajte ovaj pregled</value>
+  </data>
+  <data name="Review the source and expiry before creating a rule. Absolute blocks still take priority." xml:space="preserve">
+    <value>Pregledajte izvor i rok važenja prije stvaranja pravila. Apsolutne blokade i dalje imaju prednost.</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>Izvor</value>

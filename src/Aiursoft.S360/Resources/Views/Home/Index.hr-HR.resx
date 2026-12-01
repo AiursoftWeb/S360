@@ -27,11 +27,20 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Praktičan radni postupak</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Objavljeno obavještenje o ranjivosti. Neki koriste CVE identifikatore, dok drugi koriste GHSA ili drugi identifikator.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>Pravilo može obuhvatiti buduće verzije. Blokiranja, opozivi i poznane ranjivosti i dalje se primjenjuju.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Pretraživa katalog odobrenih paketa</value>
   </data>
   <data name="An absolute blocklist" xml:space="preserve">
     <value>Apsolutna lista zabrana</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Odobrenje obuhvaća naziv paketa i raspon verzija; poslužitelji paketa provjeravaju i predmemoriraju datoteke.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Odobrite seriju potkrepljenu izvještajem uz zadržavanje pojedinačnih odluka o paketima i njihove povijesti pregleda.</value>
@@ -60,6 +69,9 @@
   <data name="Built to grow safely" xml:space="preserve">
     <value>Izgrađeno za siguran rast</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI prijavljuje i izravne i tranzitivne ovisnosti. S360 provjerava svaku prijavljenu paketu prema pravilima.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI prijavljuje svoj popis ovisnosti. S360 ga koristi za identifikaciju projekata pogođenih ranjivošću.</value>
   </data>
@@ -74,6 +86,9 @@
   </data>
   <data name="Dependency review" xml:space="preserve">
     <value>Pregled ovisnosti</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Direktne i tranzitivne</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Direktni zahtjev</value>
@@ -150,8 +165,14 @@
   <data name="Only approved package versions are served." xml:space="preserve">
     <value>Poslužuju se samo odobrene verzije paketa.</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Otvorite stranicu radnog prostora za objašnjenja specifična za svaki zadatak.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Otvorite svoj radni prostor</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Politika paketa</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Pravila paketa i CVE upozorenja</value>
@@ -204,6 +225,9 @@
   <data name="S360 records allowed NuGet and npm packages, checks known vulnerabilities, and alerts affected projects." xml:space="preserve">
     <value>S360 bilježi dopuštene NuGet i npm pakete, provjerava poznane ranjivosti i upozorava pogođene projekte.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Sigurnosni savjet</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Pogledajte kako radi</value>
   </data>
@@ -216,6 +240,9 @@
   <data name="Start with visibility and review. Tighten the boundary in stages." xml:space="preserve">
     <value>Započnite s vidljivošću i pregledom. Postupno zategnite granice.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Riječi iza radnog tijeka</value>
+  </data>
   <data name="Transitive dependency" xml:space="preserve">
     <value>Transitivna ovisnost</value>
   </data>
@@ -224,6 +251,9 @@
   </data>
   <data name="Two ecosystems, one policy language" xml:space="preserve">
     <value>Dva ekosustava, jedan jezik politike</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Wildcard pravilo</value>
   </data>
   <data name="Your dependency workspace" xml:space="preserve">
     <value>Vaše radno okruženje za ovisnosti</value>

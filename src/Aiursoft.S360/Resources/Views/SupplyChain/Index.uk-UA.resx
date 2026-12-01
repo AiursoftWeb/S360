@@ -21,17 +21,29 @@
       <data name="10.0.* can cover future releases. Prefer an exact version when the scope should be narrow." xml:space="preserve">
     <value>10.0.* може охоплювати майбутні випуски. Якщо потрібна вузька область дії, надавайте перевагу точній версії.</value>
   </data>
+  <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
+    <value>Умова для назви пакета, версії, джерела та строку дії. Відомі вразливості та блоки мають пріоритет над схваленням.</value>
+  </data>
+  <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
+    <value>Заборонена назва або версія. Має пріоритет над усіми правилами схвалення та довіри, включно з непрямими залежностями.</value>
+  </data>
   <data name="A label for grouping trust rules, not verified proof of a package publisher." xml:space="preserve">
     <value>Позначка для групування правил довіри, а не підтверджене свідчення видавця пакета.</value>
   </data>
   <data name="A matching rule is not a completed artifact or vulnerability check. Future CI integration will verify every resolved dependency." xml:space="preserve">
     <value>Правило відповідності не є завершеною перевіркою артефакту чи вразливостей. У майбутньому інтеграція з CI перевірятиме кожну визначену залежність.</value>
   </data>
+  <data name="A package version reported by CI or included in a request." xml:space="preserve">
+    <value>Версія пакета, повідомлена CI або включена в запит.</value>
+  </data>
   <data name="A trailing * covers a name prefix. Microsoft.* does not include the exact package Microsoft." xml:space="preserve">
     <value>Кінцевий символ * охоплює префікс назви. Microsoft.* не включає пакет із точною назвою Microsoft.</value>
   </data>
   <data name="A trailing * matches a name or version prefix. For example, System.* does not match the exact package System. A wildcard rule may admit future releases, so restrict its source and expiry." xml:space="preserve">
     <value>Символ * наприкінці відповідає префіксу назви або версії. Наприклад, System.* не відповідає точному пакету System. Правило з підстановним символом може охоплювати майбутні випуски, тож обмежте джерело та строк дії.</value>
+  </data>
+  <data name="Absolute blocklist" xml:space="preserve">
+    <value>Абсолютний блок-список</value>
   </data>
   <data name="Active trust rules" xml:space="preserve">
     <value>Чинні правила довіри</value>
@@ -41,6 +53,9 @@
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>Усі постачальники</value>
+  </data>
+  <data name="An exact rule names one package version. A trailing * covers a prefix, potentially including future versions that are not listed in this catalog." xml:space="preserve">
+    <value>Точне правило вказує одну версію пакета. Значок * наприкінці покриває префікс, потенційно включаючи майбутні версії, які не перелічені в цьому каталозі.</value>
   </data>
   <data name="Approval reason" xml:space="preserve">
     <value>Причина погодження</value>
@@ -83,6 +98,12 @@
   </data>
   <data name="Exact version" xml:space="preserve">
     <value>Точна версія</value>
+  </data>
+  <data name="Exact version rule" xml:space="preserve">
+    <value>Правило точної версії</value>
+  </data>
+  <data name="Exact versus wildcard" xml:space="preserve">
+    <value>Точне зі значенням-маскою</value>
   </data>
   <data name="Expires" xml:space="preserve">
     <value>Закінчується</value>
@@ -186,8 +207,14 @@
   <data name="Preview a rule before approval" xml:space="preserve">
     <value>Попередній перегляд правила перед затвердженням</value>
   </data>
+  <data name="Preview, alpha, beta, and release-candidate versions are normally outside a rule unless explicitly included." xml:space="preserve">
+    <value>Версії preview, alpha, beta та release-candidate зазвичай не підпадають під правило, якщо їх явно не включено.</value>
+  </data>
   <data name="Reason" xml:space="preserve">
     <value>Причина</value>
+  </data>
+  <data name="Recorded artifact" xml:space="preserve">
+    <value>Зареєстрований артефакт</value>
   </data>
   <data name="Recorded artifacts" xml:space="preserve">
     <value>Зафіксовані артефакти</value>
@@ -234,6 +261,12 @@
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
     <value>Послідовну синхронізацію вразливостей завершено з помилкою. Попередні завершені результати залишаються придатними до використання, доки не закінчиться їхній строк дії.</value>
   </data>
+  <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
+    <value>URL реєстру, з якого було отримано архів. Це частина авторизації.</value>
+  </data>
+  <data name="Trust rule" xml:space="preserve">
+    <value>Правило довіри</value>
+  </data>
   <data name="Trust rules" xml:space="preserve">
     <value>Правила довіри</value>
   </data>
@@ -258,8 +291,23 @@
   <data name="Vulnerability auditing is stale. Reported versions are hidden until a new audit completes." xml:space="preserve">
     <value>Аудит вразливостей застарів. Звітовані версії приховані, доки не завершиться новий аудит.</value>
   </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Правило з шаблонним символом</value>
+  </data>
   <data name="Wildcard rules automatically admit future versions; first-seen hashes are still recorded." xml:space="preserve">
     <value>Правила з шаблонами підстановки автоматично дозволяють майбутні версії; хеші фіксуються під час першої появи.</value>
+  </data>
+  <data name="Wildcard rules can cover packages not yet listed here. Use the exact-package lookup, then review the full dependency graph." xml:space="preserve">
+    <value>Правила з підстановочними символами можуть покривати пакети, які ще не перелічені тут. Використовуйте пошук за точним пакетом, а потім перегляньте повний граф залежностей.</value>
+  </data>
+  <data name="{0} CVE" xml:space="preserve">
+    <value>{0} CVE</value>
+  </data>
+  <data name="{0} excl." xml:space="preserve">
+    <value>{0} викл.</value>
+  </data>
+  <data name="{0} unparsed" xml:space="preserve">
+    <value>{0} необробл.</value>
   </data>
 
 </root>

@@ -36,6 +36,9 @@
   <data name="Actions" xml:space="preserve">
     <value>कार्रवाइयाँ</value>
   </data>
+  <data name="Actions for {0}" xml:space="preserve">
+    <value>{0} के लिए क्रियाएँ</value>
+  </data>
   <data name="Active" xml:space="preserve">
     <value>सक्रिय</value>
   </data>
@@ -158,6 +161,9 @@
   </data>
   <data name="Send the key using X-S360-Key, or set S360_CHECK_KEY for the CLI. Never include keys in URLs, source control or logs." xml:space="preserve">
     <value>कुंजी को X-S360-Key के माध्यम से भेजें, या CLI के लिए S360_CHECK_KEY सेट करें। कुंजियों को कभी भी URLs, स्रोत नियंत्रण या लॉग में शामिल न करें।</value>
+  </data>
+  <data name="Showing {0}-{1} of {2}" xml:space="preserve">
+    <value>{2} में से {0}-{1} दिखाया जा रहा है</value>
   </data>
   <data name="Sort API keys" xml:space="preserve">
     <value>API कुंजियाँ क्रमबद्ध करें</value>

@@ -48,6 +48,12 @@
   <data name="A practical workflow" xml:space="preserve">
     <value>Практичний робочий процес</value>
   </data>
+  <data name="A published vulnerability notice. Some use CVE identifiers; others use GHSA or another identifier." xml:space="preserve">
+    <value>Опубліковане повідомлення про вразливість. Деякі використовують ідентифікатори CVE; інші — GHSA або інший ідентифікатор.</value>
+  </data>
+  <data name="A rule can cover future versions. Blocks, revocation, and known vulnerabilities still apply." xml:space="preserve">
+    <value>Правило може охоплювати майбутні версії. Блокування, скасування та відомі вразливості все одно застосовуються.</value>
+  </data>
   <data name="A searchable allowed catalog" xml:space="preserve">
     <value>Каталог дозволених пакетів із пошуком</value>
   </data>
@@ -86,6 +92,9 @@
   </data>
   <data name="Anduin Xue" xml:space="preserve">
     <value>Anduin Xue</value>
+  </data>
+  <data name="Approval covers a package name and version range; package servers validate and cache the files." xml:space="preserve">
+    <value>Затвердження охоплює назву пакета та діапазон версій; сервери пакетів валідують і кешують файли.</value>
   </data>
   <data name="Approve a report-backed batch while retaining the individual package decisions and their review history." xml:space="preserve">
     <value>Схваліть пакет, сформований на основі звіту, зберігши окремі рішення щодо кожного пакета та історію їх перегляду.</value>
@@ -216,6 +225,9 @@
   <data name="Built-in timezone support with USE_TZ" xml:space="preserve">
     <value>Вбудована підтримка часових поясів із USE_TZ</value>
   </data>
+  <data name="CI reports both direct and transitive dependencies. S360 checks each reported package against the rules." xml:space="preserve">
+    <value>CI звітує як про прямі, так і про транзитні залежності. S360 перевіряє кожен звітний пакет відповідно до правил.</value>
+  </data>
   <data name="CI reports its dependency list. S360 uses it to identify projects affected by a vulnerability." xml:space="preserve">
     <value>CI повідомляє свій список залежностей. S360 використовує його, щоб ідентифікувати проекти, уражені вразливістю.</value>
   </data>
@@ -314,6 +326,9 @@
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Досвід розробника</value>
+  </data>
+  <data name="Direct and transitive" xml:space="preserve">
+    <value>Прямі та транзитні</value>
   </data>
   <data name="Direct request" xml:space="preserve">
     <value>Прямий запит</value>
@@ -711,6 +726,9 @@
   <data name="Open Source" xml:space="preserve">
     <value>Відкритий код</value>
   </data>
+  <data name="Open a workspace page for explanations specific to each task." xml:space="preserve">
+    <value>Відкрийте сторінку робочого простору, щоб переглянути пояснення, специфічні для кожної задачі.</value>
+  </data>
   <data name="Open your workspace" xml:space="preserve">
     <value>Відкрити робочий простір</value>
   </data>
@@ -722,6 +740,9 @@
   </data>
   <data name="Out-of-the-box" xml:space="preserve">
     <value>Вбудовано</value>
+  </data>
+  <data name="Package policy" xml:space="preserve">
+    <value>Політика пакетів</value>
   </data>
   <data name="Package rules and CVE alerts" xml:space="preserve">
     <value>Правила пакетів і сповіщення про CVE</value>
@@ -849,6 +870,9 @@
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
     <value>Безперешкодна інтеграція з будь-яким постачальником OpenID Connect із автоматичною синхронізацією ролей.</value>
   </data>
+  <data name="Security advisory" xml:space="preserve">
+    <value>Інформаційний бюлетень про безпеку</value>
+  </data>
   <data name="See how it works" xml:space="preserve">
     <value>Дізнайтеся, як це працює</value>
   </data>
@@ -963,6 +987,9 @@
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
     <value>Цей шаблон створено для простоти розгортання. Він включає повну підтримку Docker, тому ви можете контейнеризувати ваш додаток і запускати його де завгодно. Ви також можете розгорнути його безпосередньо в IIS, Azure App Service або на будь-якому сервері, що підтримує ASP.NET Core.</value>
   </data>
+  <data name="The words behind the workflow" xml:space="preserve">
+    <value>Терміни за робочим процесом</value>
+  </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Це шаблонний проєкт</value>
   </data>
@@ -1019,6 +1046,9 @@
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>Чому варто використовувати шаблон Aiursoft?</value>
+  </data>
+  <data name="Wildcard rule" xml:space="preserve">
+    <value>Правило з підстановкою</value>
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>

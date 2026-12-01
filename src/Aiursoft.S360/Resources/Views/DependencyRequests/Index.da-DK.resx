@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>Et paket, der indføres af et andet paket. CI rapporterer disse relationer fra listen over build-afhængigheder.</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>En enkelt publiceret version, f.eks. 10.0.12. Anmod ikke om 10.*, latest eller et versionsinterval i dette format.</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Når løsning er fuldført, skal du kontakte en af revidererne nedenfor for at få godkendt din anmodning.</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI rapporterer, hvilke versioner der blev valgt for hver build. Denne anmodning indeholder kun de pakker, der er indtastet ovenfor.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Vælg et pakkeregister til det valgte økosystem. Kilden indgår i dokumentationen for gennemgangen.</value>
@@ -36,6 +45,9 @@
   <data name="Direct dependencies, one name@version per line" xml:space="preserve">
     <value>Direkte afhængigheder, én pakke@version pr. linje</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>Direkte afhængighed</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Økosystem</value>
   </data>
@@ -47,6 +59,9 @@
   </data>
   <data name="Enter only the packages you choose directly; S360 will discover their transitive dependencies. Use an exact version, not a wildcard." xml:space="preserve">
     <value>Angiv kun de pakker, du selv vælger direkte; S360 finder deres transitive afhængigheder. Brug en præcis version, ikke et jokertegn.</value>
+  </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>Præcis version</value>
   </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>F.eks.: Microsoft.EntityFrameworkCore@10.0.12. Indtast hver pakke, der kræver godkendelse.</value>
@@ -69,6 +84,9 @@
   <data name="Package details" xml:space="preserve">
     <value>Pakkeoplysninger</value>
   </data>
+  <data name="Package source" xml:space="preserve">
+    <value>Pakkekilde</value>
+  </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>Pakkekilden er ikke længere tilladt til S360-kontroller.</value>
   </data>
@@ -80,6 +98,9 @@
   </data>
   <data name="Project (optional)" xml:space="preserve">
     <value>Projekt (valgfrit)</value>
+  </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>Klar til gennemgang</value>
   </data>
   <data name="Recent requests" xml:space="preserve">
     <value>Seneste forespørgsler</value>
@@ -93,8 +114,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>Anmod om godkendelse af præcise pakkeversioner, før du tilføjer dem til dit projekt.</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>Løsningskontekst</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Kilde</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>Start med de præcise pakker, dit projekt har brug for. Tjek den resulterende rapport, før du stoler på en godkendelse.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
@@ -105,11 +132,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>Send anmodning</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>Det pakke og den præcise version, du selv angiver. Tilføj ét name@version pr. linje.</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>Det registreringskontor, der er valgt til denne anmodning. Et identisk navn og en version fra en anden kilde er en anden gennemgangsinput.</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>Det register, der leverer pakkearkivet. En pakke fra et andet register skal gennemgås separat.</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>Den anmodede pakkeliste er klar til inspektion. Det betyder ikke, at anmodningen er godkendt.</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>Følg behandlingsforløbet og afgørelserne for de afhængigheder, du har anmodet om.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>Transitiv afhængighed</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>Forstå din anmodning</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>Hvem kan godkende din anmodning</value>

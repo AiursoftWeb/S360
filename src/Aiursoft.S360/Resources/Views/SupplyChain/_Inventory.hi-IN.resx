@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>एक नई रिपोर्ट अधूरी है। अंतिम पूर्ण स्नैपशॉट दिखाया गया है; वर्तमान कवरेज सत्यापित नहीं है।</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>सभी ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>सभी प्रोजेक्ट</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>वर्तमान जाँच सफल</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>वर्तमान जाँच उत्तीर्ण ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>एक और डाउनलोड को अस्वीकार करने से पहले से तैनात संस्करण ठीक नहीं होगा। प्रभावित प्रोजेक्ट्स को अपग्रेड करें और नए बेसलाइन सबमिट करें।</value>
   </data>
@@ -111,6 +117,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>जाने-माने खाली</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>ज्ञात कमजोरियाँ ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>नीति द्वारा स्वीकृत ज्ञात संवेदनशीलता जोखिम</value>
   </data>
@@ -125,6 +134,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>ध्यान की आवश्यकता</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>ध्यान देने की आवश्यकता ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>केवल ध्यान की आवश्यकता</value>
@@ -146,6 +158,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>सत्यापित नहीं</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>सत्यापित नहीं ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet और npm</value>
@@ -216,6 +231,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>जोखिम स्वीकार किया गया</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>जोखिम स्वीकार किया गया ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>S360 अनुपालन बैज</value>
   </data>
@@ -261,11 +279,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: इस ऑडिट में शामिल नहीं है।</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} सक्रिय CVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} ब्लॉकिंग / {1} कुल</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} निर्भरता प्रदर्शनावली</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} पैकेज आर्टिफ़ैक्ट · {1} पर ध्यान देना ज़रूरी है</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} पास</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} प्रोजेक्ट फ़ाइलें · {1} पैकेज संस्करण</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} परिणाम · पृष्ठ {1} / {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} जोखिम स्वीकार किया गया</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} असुरक्षित पैकेज · {1} अन्य पैकेज जिन पर ध्यान देने की आवश्यकता है</value>

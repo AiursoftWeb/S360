@@ -81,6 +81,9 @@
   <data name="Fit view" xml:space="preserve">
     <value>Sovita näkymään</value>
   </data>
+  <data name="From your project to every package" xml:space="preserve">
+    <value>Projektistasi jokaiseen pakettiin</value>
+  </data>
   <data name="Full screen" xml:space="preserve">
     <value>Koko näyttö</value>
   </data>
@@ -131,6 +134,9 @@
   </data>
   <data name="Package source" xml:space="preserve">
     <value>Paketin lähde</value>
+  </data>
+  <data name="Project dependencies" xml:space="preserve">
+    <value>Projektin riippuvuudet</value>
   </data>
   <data name="Project file" xml:space="preserve">
     <value>Projektitiedosto</value>
@@ -203,6 +209,12 @@
   </data>
   <data name="{0} of {1} nodes shown" xml:space="preserve">
     <value>{0}/{1} solmua näytetään</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} projektitiedostoa · {1} pakettiversiota</value>
+  </data>
+  <data name="{0} vulnerable package versions below" xml:space="preserve">
+    <value>{0} haavoittuvaa pakettiversiota alla</value>
   </data>
   <data name="{0} vulnerable packages in this diagram, including {1} hidden by depth or filters." xml:space="preserve">
     <value>{0} haavoittuvaa pakettia tässä kaaviossa, joista {1} on piilotettu syvyyden tai suodattimien vuoksi.</value>

@@ -18,8 +18,17 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
+      <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
+    <value>Paket koji dolazi uz drugi paket. CI izvještava o ovim odnosima iz popisa ovisnosti o gradnji.</value>
+  </data>
+  <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
+    <value>Jedna objavljena verzija, npr. 10.0.12. Ne zatražite 10.*, latest ili raspon verzija u ovom obrascu.</value>
+  </data>
+  <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Nakon završetka rješavanja, kontaktirajte bilo kojeg preglednika navedenog ispod kako biste odobrili svoj zahtjev.</value>
+  </data>
+  <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
+    <value>CI izvještava koje su verzije odabrane za svaku izgradnju. Ova zahtjev sadrži samo pakete unesene gore.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Odaberite registar za odabrani ekosustav. Izvor je dio dokaza za pregled.</value>
@@ -33,14 +42,23 @@
   <data name="Details" xml:space="preserve">
     <value>Detalji</value>
   </data>
+  <data name="Direct dependency" xml:space="preserve">
+    <value>Direktna ovisnost</value>
+  </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>Ekosustav</value>
   </data>
   <data name="Enter exact names and versions. CI reports transitive dependencies; S360 does not restore them." xml:space="preserve">
     <value>Unesite točne nazive i verzije. CI izvještava o tranzitivnim ovisnostima; S360 ih ne vraća.</value>
   </data>
+  <data name="Exact version" xml:space="preserve">
+    <value>Točna verzija</value>
+  </data>
   <data name="For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval." xml:space="preserve">
     <value>Primjer: Microsoft.EntityFrameworkCore@10.0.12. Unesite svaki paket koji zahtijeva odobrenje.</value>
+  </data>
+  <data name="My dependency requests" xml:space="preserve">
+    <value>Moje zahtjevi za ovisnostima</value>
   </data>
   <data name="No reviewers with approval permission are currently configured. Contact your system administrator." xml:space="preserve">
     <value>Trenutno nije konfiguriran nijedan preglednik s dopuštenjem za odobravanje. Kontaktirajte svog sustavskog administratora.</value>
@@ -50,6 +68,9 @@
   </data>
   <data name="Package details" xml:space="preserve">
     <value>Podaci o paketu</value>
+  </data>
+  <data name="Package source" xml:space="preserve">
+    <value>Izvor paketa</value>
   </data>
   <data name="Package source is no longer permitted for S360 checks." xml:space="preserve">
     <value>Izvor paketa više nije dopušten za S360 provjere.</value>
@@ -63,6 +84,9 @@
   <data name="Project (optional)" xml:space="preserve">
     <value>Projekt (neobavezno)</value>
   </data>
+  <data name="Ready for review" xml:space="preserve">
+    <value>Spremno za pregled</value>
+  </data>
   <data name="Recent requests" xml:space="preserve">
     <value>Nedavne zahtjeve</value>
   </data>
@@ -72,8 +96,14 @@
   <data name="Request approval for exact package versions before adding them to your project." xml:space="preserve">
     <value>Zatražite odobrenje za točne verzije paketa prije nego što ih dodate u svoj projekt.</value>
   </data>
+  <data name="Resolution context" xml:space="preserve">
+    <value>Kontekst rezolucije</value>
+  </data>
   <data name="Source" xml:space="preserve">
     <value>Izvor</value>
+  </data>
+  <data name="Start with the exact packages your project needs. Check the resulting report before relying on an approval." xml:space="preserve">
+    <value>Započnite s točnim paketima koje vaš projekt zahtijeva. Provjerite nastali izvještaj prije nego što se oslonite na odobrenje.</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>
@@ -81,11 +111,26 @@
   <data name="Submit request" xml:space="preserve">
     <value>Pošalji zahtjev</value>
   </data>
+  <data name="The package and exact version you enter yourself. Add one name@version per line." xml:space="preserve">
+    <value>Paket i točnu verziju unosite sami. Dodajte jedno ime@verzija po retku.</value>
+  </data>
+  <data name="The registry selected for this request. An identical name and version from a different source is a different review input." xml:space="preserve">
+    <value>Registracija odabrana za ovaj zahtjev. Ista oznaka i verzija iz drugog izvora predstavljaju različiti ulaz za pregled.</value>
+  </data>
   <data name="The registry that supplies the package archive. A package from another registry needs its own review." xml:space="preserve">
     <value>Registracija koja opskrbljuje arhivu paketa. Paket iz druge registracije zahtijeva vlastitu provjeru.</value>
   </data>
+  <data name="The requested package list is ready to inspect. It does not mean the request is approved." xml:space="preserve">
+    <value>Zatraženi popis paketa spreman je za pregled. To ne znači da je zahtjev odobren.</value>
+  </data>
   <data name="Track review progress and decisions for the dependencies you requested." xml:space="preserve">
     <value>Pratite napredak pregleda i odluke za ovisnosti koje ste zatražili.</value>
+  </data>
+  <data name="Transitive dependency" xml:space="preserve">
+    <value>Transitivna ovisnost</value>
+  </data>
+  <data name="Understand your request" xml:space="preserve">
+    <value>Razumijte svoj zahtjev</value>
   </data>
   <data name="Who can approve your request" xml:space="preserve">
     <value>Tko može odobriti vaš zahtjev</value>

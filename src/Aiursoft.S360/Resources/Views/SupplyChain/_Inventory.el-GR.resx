@@ -27,6 +27,9 @@
   <data name="A newer report is incomplete. The last complete snapshot is shown; current coverage is not verified." xml:space="preserve">
     <value>Μια νεότερη αναφορά είναι ελλιπής. Εμφανίζεται το τελευταίο πλήρες στιγμιότυπο· η τρέχουσα κάλυψη δεν έχει επαληθευτεί.</value>
   </data>
+  <data name="All ({0})" xml:space="preserve">
+    <value>Όλα ({0})</value>
+  </data>
   <data name="All projects" xml:space="preserve">
     <value>Όλα τα έργα</value>
   </data>
@@ -75,6 +78,9 @@
   <data name="Current check passed" xml:space="preserve">
     <value>Ο τρέχων έλεγχος πέρασε</value>
   </data>
+  <data name="Current check passed ({0})" xml:space="preserve">
+    <value>Ο τρέχων έλεγχος ολοκληρώθηκε επιτυχώς ({0})</value>
+  </data>
   <data name="Denying another download will not repair an existing deployment. Upgrade the affected projects and submit new baselines." xml:space="preserve">
     <value>Η άρνηση μιας ακόμη λήψης δεν θα διορθώσει μια ήδη υπάρχουσα εγκατάσταση. Αναβαθμίστε τα έργα που επηρεάζονται και υποβάλετε νέα baselines.</value>
   </data>
@@ -111,6 +117,9 @@
   <data name="Known vulnerabilities" xml:space="preserve">
     <value>Γνωστά ευρήματα</value>
   </data>
+  <data name="Known vulnerabilities ({0})" xml:space="preserve">
+    <value>Γνωστά ευρήματα ({0})</value>
+  </data>
   <data name="Known vulnerability risks accepted by policy" xml:space="preserve">
     <value>Γνωστοί κίνδυνοι ευρωστίας που αποδεχτήκαν βάσει πολιτικής</value>
   </data>
@@ -125,6 +134,9 @@
   </data>
   <data name="Needs attention" xml:space="preserve">
     <value>Απαιτεί προσοχή</value>
+  </data>
+  <data name="Needs attention ({0})" xml:space="preserve">
+    <value>Απαιτεί προσοχή ({0})</value>
   </data>
   <data name="Needs attention only" xml:space="preserve">
     <value>Μόνο αυτά που χρειάζονται προσοχή</value>
@@ -146,6 +158,9 @@
   </data>
   <data name="Not verified" xml:space="preserve">
     <value>Μη επαληθευμένο</value>
+  </data>
+  <data name="Not verified ({0})" xml:space="preserve">
+    <value>Μη επαληθευμένο ({0})</value>
   </data>
   <data name="NuGet and npm" xml:space="preserve">
     <value>NuGet και npm</value>
@@ -216,6 +231,9 @@
   <data name="Risk accepted" xml:space="preserve">
     <value>Αποδεκτός κίνδυνος</value>
   </data>
+  <data name="Risk accepted ({0})" xml:space="preserve">
+    <value>Αποδεκτός κίνδυνος ({0})</value>
+  </data>
   <data name="S360 compliance badge" xml:space="preserve">
     <value>Σήμα συμμόρφωσης S360</value>
   </data>
@@ -261,11 +279,29 @@
   <data name="npm: not included in this audit." xml:space="preserve">
     <value>npm: δεν συμπεριλαμβάνεται σε αυτόν τον έλεγχο.</value>
   </data>
+  <data name="{0} active CVE" xml:space="preserve">
+    <value>{0} ενεργές CVE</value>
+  </data>
+  <data name="{0} blocking / {1} total" xml:space="preserve">
+    <value>{0} αποκλειστικά / {1} συνολικά</value>
+  </data>
+  <data name="{0} dependency manifests" xml:space="preserve">
+    <value>{0} manifests εξαρτήσεων</value>
+  </data>
   <data name="{0} package artifacts · {1} need attention" xml:space="preserve">
     <value>{0} πακέτα · {1} χρειάζονται προσοχή</value>
   </data>
+  <data name="{0} passed" xml:space="preserve">
+    <value>{0} πέρασαν</value>
+  </data>
+  <data name="{0} project files · {1} package versions" xml:space="preserve">
+    <value>{0} αρχεία έργου · {1} εκδόσεις πακέτων</value>
+  </data>
   <data name="{0} results · Page {1} of {2}" xml:space="preserve">
     <value>{0} αποτελέσματα · Σελίδα {1} από {2}</value>
+  </data>
+  <data name="{0} risk accepted" xml:space="preserve">
+    <value>{0} αποδεκτός κίνδυνος</value>
   </data>
   <data name="{0} vulnerable packages · {1} other packages needing attention" xml:space="preserve">
     <value>{0} ευάλωτα πακέτα · {1} άλλα πακέτα που χρειάζονται προσοχή</value>

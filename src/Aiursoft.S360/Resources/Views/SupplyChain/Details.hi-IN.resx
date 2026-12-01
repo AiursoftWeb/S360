@@ -18,7 +18,13 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="Archive SHA-256" xml:space="preserve">
+      <data name="A reported package name, version and policy source. Package files belong to your registry." xml:space="preserve">
+    <value>एक रिपोर्ट किया गया पैकेज नाम, संस्करण और नीति स्रोत। पैकेज फ़ाइलें आपके रजिस्ट्री से संबंधित हैं।</value>
+  </data>
+  <data name="An active rule and current vulnerability data allow this version. Expiry, revocation, or new findings can change that answer." xml:space="preserve">
+    <value>एक सक्रिय नियम और वर्तमान कमजोरी डेटा इस संस्करण की अनुमति देते हैं। समाप्ति, निरस्करण, या नए निष्कर्ष उस उत्तर को बदल सकते हैं।</value>
+  </data>
+  <data name="Archive SHA-256" xml:space="preserve">
     <value>आर्काइव SHA-256</value>
   </data>
   <data name="Authorization expires" xml:space="preserve">
@@ -26,6 +32,12 @@
   </data>
   <data name="Back to available dependencies" xml:space="preserve">
     <value>उपलब्ध निर्भरताओं पर वापस जाएँ</value>
+  </data>
+  <data name="Check the complete resolved graph for every actual build, even when this package appears in the catalog." xml:space="preserve">
+    <value>प्रत्येक वास्तविक बिल्ड के लिए पूर्ण रिज़ॉल्व्ड ग्राफ़ की जाँच करें, भले ही यह पैकेज कैटलॉग में दिखाई दे।</value>
+  </data>
+  <data name="Current authorization" xml:space="preserve">
+    <value>वर्तमान अधिकृत</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>पारिस्थितिकी तंत्र</value>
@@ -45,6 +57,9 @@
   <data name="No direct child relationship is recorded in approved request reports." xml:space="preserve">
     <value>स्वीकृत अनुरोध रिपोर्टों में कोई प्रत्यक्ष चाइल्ड संबंध दर्ज नहीं है।</value>
   </data>
+  <data name="No expiry recorded" xml:space="preserve">
+    <value>कोई समाप्ति दर्ज नहीं</value>
+  </data>
   <data name="No parent relationship is recorded in approved request reports. This package may have been requested directly." xml:space="preserve">
     <value>स्वीकृत अनुरोध रिपोर्टों में कोई मूल पैकेज संबंध दर्ज नहीं है। हो सकता है कि इस पैकेज का अनुरोध सीधे किया गया हो।</value>
   </data>
@@ -57,6 +72,9 @@
   <data name="Package" xml:space="preserve">
     <value>पैकेज</value>
   </data>
+  <data name="Package artifact" xml:space="preserve">
+    <value>पैकेज आर्टिफैक्ट</value>
+  </data>
   <data name="Package file and current authorization" xml:space="preserve">
     <value>पैकेज फ़ाइल और वर्तमान प्राधिकरण</value>
   </data>
@@ -68,6 +86,9 @@
   </data>
   <data name="Packages this artifact brought in" xml:space="preserve">
     <value>इस आर्टिफ़ैक्ट द्वारा शामिल किए गए पैकेज</value>
+  </data>
+  <data name="Read this package record" xml:space="preserve">
+    <value>यह पैकेज रिकॉर्ड पढ़ें</value>
   </data>
   <data name="Source" xml:space="preserve">
     <value>स्रोत</value>

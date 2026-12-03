@@ -117,6 +117,7 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
                                 Title = $"Security findings in {repository.Repository}"[..Math.Min(200, 21 + repository.Repository.Length)],
                                 Content = Describe(repository, settings),
                                 InvestigateUrl = link,
+                                ReferenceUrl = "https://worknote.aiursoft.com/AlertRunbooks/S360SecurityFindings.html",
                                 Context = new JObject { ["repository"] = repository.Repository, ["findings"] = JObject.Parse(repository.FindingsJson) },
                                 Metadata = new JObject { ["source"] = Source, ["repository"] = repository.Repository,
                                     ["assessment"] = JObject.Parse(repository.FindingsJson) }

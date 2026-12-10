@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Applicants cannot approve their own requests." xml:space="preserve">
+    <value>ผู้ยื่นคำขอไม่สามารถอนุมัติคำขอของตนเองได้</value>
+  </data>
+  <data name="Enter a reason for approving these packages." xml:space="preserve">
+    <value>ระบุเหตุผลสำหรับการอนุมัติแพ็กเกจเหล่านี้</value>
+  </data>
+  <data name="Enter a valid UTC date and time in the future." xml:space="preserve">
+    <value>ป้อนวันที่และเวลา UTC ที่ถูกต้องในอนาคต</value>
+  </data>
+  <data name="The UTC expiration date can be at most two years from now." xml:space="preserve">
+    <value>วันที่หมดอายุ UTC ได้สูงสุดไม่เกินสองปีนับจากนี้</value>
+  </data>
+  <data name="The approval reason must be 2000 characters or fewer." xml:space="preserve">
+    <value>เหตุผลในการอนุมัติต้องไม่เกิน 2000 ตัวอักษร</value>
+  </data>
+  <data name="The review report is unavailable or has changed." xml:space="preserve">
+    <value>รายงานการตรวจสอบไม่สามารถใช้ได้หรือมีการเปลี่ยนแปลง</value>
+  </data>
+
+</root>

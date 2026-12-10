@@ -48,6 +48,9 @@
   <data name="Approved" xml:space="preserve">
     <value>已批准</value>
   </data>
+  <data name="Ask another reviewer to approve a request you submitted." xml:space="preserve">
+    <value>请另一位审核员批准您提交的请求。</value>
+  </data>
   <data name="Authorized items on hold" xml:space="preserve">
     <value>已授权但被暂缓处理的项目</value>
   </data>
@@ -155,6 +158,9 @@
   </data>
   <data name="Resolve the checks shown above before approving. Approving cannot bypass a security check." xml:space="preserve">
     <value>请先解决上方所示的检查问题，再进行批准。批准操作不能绕过安全检查。</value>
+  </data>
+  <data name="Return to the review list to review the updated report." xml:space="preserve">
+    <value>返回审查列表以查看更新后的报告。</value>
   </data>
   <data name="Review the complete report before making a batch decision. The action is bound to its report hash." xml:space="preserve">
     <value>请先查看完整报告，再作出批量决定。该操作与报告哈希绑定。</value>

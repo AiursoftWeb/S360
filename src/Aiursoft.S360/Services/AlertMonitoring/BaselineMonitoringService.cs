@@ -14,6 +14,11 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
     ILogger<BaselineMonitoringService> logger, IBaselineLifecycle lifecycle, BaselineReviewControls reviewControls)
 {
     public const string Source = "S360.ProductionBaseline";
+    public const string InitialSeverity = "sev4";
+    public const string ElevatedSeverity = "sev3";
+    public const string EscalatedSeverity = "sev2";
+    public static readonly TimeSpan ElevateAfter = TimeSpan.FromHours(24);
+    public static readonly TimeSpan EscalateAfter = TimeSpan.FromDays(3);
 
     public Task<BaselinePreview> PreviewAsync() => VulnerabilityAuditSnapshot.ReadAsync(db, async () =>
     {
@@ -47,6 +52,14 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
     public static bool IsCompanyRepository(string repository) => repository.StartsWith("aiursoft/", StringComparison.Ordinal) &&
         repository.Length <= 240 && repository.Split('/').All(part => part.Length > 0 && part is not ("." or "..") &&
             part.All(c => char.IsAsciiLetterOrDigit(c) || c is '-' or '_' or '.')) && repository != "aiursoft/hom";
+
+    public static string TargetSeverity(DateTimeOffset occurredAtUtc, DateTimeOffset nowUtc)
+    {
+        var age = nowUtc - occurredAtUtc;
+        if (age >= EscalateAfter) return EscalatedSeverity;
+        if (age >= ElevateAfter) return ElevatedSeverity;
+        return InitialSeverity;
+    }
 
     public async Task<bool> StopReviewAsync(string repository)
     {
@@ -113,7 +126,7 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
                             var link = settings.PublicBaseUrl.TrimEnd('/') + "/SupplyChain?tab=projects&scope=baseline&query=" + Uri.EscapeDataString(repository.Repository);
                             var created = await client.CreateAsync(new CreateIncidentRequest
                             {
-                                ReportId = Guid.NewGuid(), Level = "sev2", OccurredAtUtc = DateTimeOffset.UtcNow,
+                                ReportId = Guid.NewGuid(), Level = InitialSeverity, OccurredAtUtc = DateTimeOffset.UtcNow,
                                 Title = $"Security findings in {repository.Repository}"[..Math.Min(200, 21 + repository.Repository.Length)],
                                 Content = Describe(repository, settings),
                                 InvestigateUrl = link,
@@ -126,15 +139,37 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
                         }
                         else
                         {
-                            links[repository.Repository] = incidents[0].IncidentId;
-                            if (!JToken.DeepEquals(incidents[0].Metadata["assessment"], JObject.Parse(repository.FindingsJson)))
-                                await client.PatchAsync(incidents[0].IncidentId, new PatchIncidentMetadataRequest
-                                    { Version = incidents[0].Version, Property = "assessment", Value = JObject.Parse(repository.FindingsJson) });
+                            var primary = incidents[0];
+                            var version = primary.Version;
+                            links[repository.Repository] = primary.IncidentId;
+                            if (!JToken.DeepEquals(primary.Metadata["assessment"], JObject.Parse(repository.FindingsJson)))
+                            {
+                                var patched = await client.PatchAsync(primary.IncidentId, new PatchIncidentMetadataRequest
+                                    { Version = version, Property = "assessment", Value = JObject.Parse(repository.FindingsJson) });
+                                if (patched.Version != Guid.Empty) version = patched.Version;
+                            }
                             // Preserve one unmitigated incident even when a previous ambiguous request created duplicates.
                             if (settings.AutoMitigate)
                                 foreach (var duplicate in incidents.Skip(1))
                                     await client.MitigateAsync(duplicate.IncidentId, new MitigateIncidentRequest
-                                        { Version = duplicate.Version, Reason = $"Duplicate of S360 incident {incidents[0].IncidentId}; the security findings remain active there." });
+                                        { Version = duplicate.Version, Reason = $"Duplicate of S360 incident {primary.IncidentId}; the security findings remain active there." });
+
+                            var referenceTime = primary.OccurredAtUtc != default ? primary.OccurredAtUtc : primary.ReceivedAtUtc;
+                            if (referenceTime != default)
+                            {
+                                var nowUtc = DateTimeOffset.UtcNow;
+                                var targetLevel = TargetSeverity(referenceTime, nowUtc);
+                                if (ShouldEscalate(primary.Level, targetLevel))
+                                {
+                                    var elapsedHours = Math.Max(0, (int)Math.Floor((nowUtc - referenceTime).TotalHours));
+                                    await client.ChangeSeverityAsync(primary.IncidentId, new ChangeIncidentSeverityRequest
+                                    {
+                                        Version = version,
+                                        Level = targetLevel,
+                                        Reason = EscalationReason(repository.Repository, targetLevel, elapsedHours)
+                                    });
+                                }
+                            }
                         }
                     }
                     else if (repository.CanMitigate && settings.AutoMitigate)
@@ -166,6 +201,26 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
         }
         finally { state.Gate.Release(); }
     }
+
+    private static bool ShouldEscalate(string? currentLevel, string targetLevel) =>
+        SeverityRank(currentLevel) is { } current && SeverityRank(targetLevel) is { } target && target < current;
+
+    private static int? SeverityRank(string? level) => level?.ToLowerInvariant() switch
+    {
+        "sev0" => 0,
+        "sev1" => 1,
+        "sev2" => 2,
+        "sev3" => 3,
+        "sev4" => 4,
+        _ => null
+    };
+
+    private static string EscalationReason(string repository, string targetLevel, int elapsedHours) => targetLevel switch
+    {
+        EscalatedSeverity => $"Production baseline security findings in {repository} have remained unmitigated for {elapsedHours} hours (threshold: 72 hours); escalating incident severity to {EscalatedSeverity}.",
+        ElevatedSeverity => $"Production baseline security findings in {repository} have remained unmitigated for {elapsedHours} hours (threshold: 24 hours); escalating incident severity to {ElevatedSeverity}.",
+        _ => $"Escalating incident severity for {repository} to {targetLevel} after {elapsedHours} hours unmitigated."
+    };
 
     private async Task<bool> MitigateInactiveAsync(string path, IReadOnlyList<IncidentDetails> incidents,
         Dictionary<string, Guid> links, string reason)

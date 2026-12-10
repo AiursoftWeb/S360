@@ -12,6 +12,7 @@ public interface IBaselineIncidentClient
     Task<CreateIncidentResponse> CreateAsync(CreateIncidentRequest request);
     Task<MitigateIncidentResponse> MitigateAsync(Guid id, MitigateIncidentRequest request);
     Task<PatchIncidentMetadataResponse> PatchAsync(Guid id, PatchIncidentMetadataRequest request);
+    Task<ChangeIncidentSeverityResponse> ChangeSeverityAsync(Guid id, ChangeIncidentSeverityRequest request);
 }
 
 public sealed class BaselineIncidentClient(AiurProtocolClient http, AlertCenterSettingsProvider settingsProvider,
@@ -32,6 +33,7 @@ public sealed class BaselineIncidentClient(AiurProtocolClient http, AlertCenterS
     public async Task<CreateIncidentResponse> CreateAsync(CreateIncidentRequest request) => await (await GetAsync()).CreateIncidentAsync(request);
     public async Task<MitigateIncidentResponse> MitigateAsync(Guid id, MitigateIncidentRequest request) => await (await GetAsync()).MitigateIncidentAsync(id, request);
     public async Task<PatchIncidentMetadataResponse> PatchAsync(Guid id, PatchIncidentMetadataRequest request) => await (await GetAsync()).PatchIncidentMetadataAsync(id, request);
+    public async Task<ChangeIncidentSeverityResponse> ChangeSeverityAsync(Guid id, ChangeIncidentSeverityRequest request) => await (await GetAsync()).ChangeIncidentSeverityAsync(id, request);
 
     private sealed class SnapshotKeyProvider(string key) : IAlertCenterApiKeyProvider
     {

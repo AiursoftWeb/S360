@@ -1,4 +1,6 @@
+@using System.Globalization
 @using Aiursoft.S360.Models.SupplyChainViewModels
+@using Aiursoft.S360.Services.Vulnerability
 @using Aiursoft.WebTools
 @model Aiursoft.S360.Models.AlertMonitoring.MonitoringViewModel
 
@@ -30,7 +32,12 @@
                         @if (Model.ApiKeyConfigured) { <span>@Localizer["Configured"]</span> }
                         else { <span>@Localizer["Not configured"]</span> }
                     </dd>
-                    <dt class="col-sm-5">@Localizer["Severity"]</dt><dd class="col-sm-7">@Localizer["sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)"]</dd>
+                    <dt class="col-sm-5">@Localizer["Severity"]</dt>
+                    <dd class="col-sm-7">
+                        <div>@Localizer["Critical (CVSS ≥ 9.0): sev2 immediately"]</div>
+                        <div>@Localizer["High (CVSS 7.6–8.9): sev3 (initial) → sev2 (after 24h)"]</div>
+                        <div>@Localizer["Standard (CVSS ≤ 7.5 / policy): sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)"]</div>
+                    </dd>
                     <dt class="col-sm-5">@Localizer["Last synchronization"]</dt>
                     <dd class="col-sm-7">
                         @if (Model.LastRun is { } run)
@@ -65,7 +72,22 @@
                             <tr>
                                 <td class="text-break"><a asp-controller="SupplyChain" asp-action="Index" asp-route-tab="projects" asp-route-scope="baseline" asp-route-query="@repository.Repository">@repository.Repository</a></td>
                                 <td>
-                                    @if (repository.Status == InventoryStatus.NonCompliant) { <span class="badge text-bg-danger">@Localizer["Confirmed findings"]</span> }
+                                    @if (repository.Status == InventoryStatus.NonCompliant)
+                                    {
+                                        <span class="badge text-bg-danger">@Localizer["Confirmed findings"]</span>
+                                        @if (repository.SeverityTier == BaselineSeverityTier.Critical)
+                                        {
+                                            <span class="badge text-bg-dark ms-1">sev2@(repository.MaxCvssScore >= CvssScoreCalculator.CriticalThreshold ? $" · CVSS {repository.MaxCvssScore.Value.ToString("0.0", CultureInfo.InvariantCulture)}" : " · CRITICAL")</span>
+                                        }
+                                        else if (repository.SeverityTier == BaselineSeverityTier.High)
+                                        {
+                                            <span class="badge text-bg-warning ms-1">sev3@(repository.MaxCvssScore is { } highScore ? $" · CVSS {highScore.ToString("0.0", CultureInfo.InvariantCulture)}" : "")</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge text-bg-secondary ms-1">sev4@(repository.MaxCvssScore is { } stdScore ? $" · CVSS {stdScore.ToString("0.0", CultureInfo.InvariantCulture)}" : "")</span>
+                                        }
+                                    }
                                     else if (repository.CanMitigate) { <span class="badge text-bg-success">@Localizer["Confirmed compliant"]</span> }
                                     else { <span class="badge text-bg-warning">@Localizer["Pending verification"]</span> }
                                 </td>
@@ -106,7 +128,7 @@
         <div class="card"><div class="card-body">
             <h2 class="h5">@Localizer["Two incidents, independent recovery"]</h2>
             <p>@Localizer["S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project."]</p>
-            <p>@Localizer["New security incidents start at sev4, escalate to sev3 after 24 hours unmitigated, and escalate to sev2 after 3 days unmitigated."]</p>
+            <p>@Localizer["Incident severity is routed by the highest blocking CVSS 3.x score: critical findings (CVSS ≥ 9.0 or CRITICAL) open directly at sev2; high findings (7.6–8.9) start at sev3 and escalate to sev2 after 24 hours; standard findings (≤ 7.5, unscored, or policy violations) start at sev4, escalate to sev3 after 24 hours, and escalate to sev2 after 3 days. Severity escalates immediately if a higher-tier vulnerability appears and never downgrades automatically."]</p>
             <p>@Localizer["GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence."]</p>
             <p>@Localizer["Upgrade the dependency and run the default-branch pipeline. S360 mitigates after the complete baseline is confirmed compliant; GitLab mitigates only after the entire pipeline succeeds."]</p>
             <p>@Localizer["MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual."]</p>

@@ -249,7 +249,7 @@ public class BaselineMonitoringTests : TestBase
     }
 
     [TestMethod]
-    public async Task KnownFindingCreatesSev2AndRepeatedRunsOrProcessorRestartsDoNotDuplicate()
+    public async Task KnownFindingCreatesSev4AndRepeatedRunsOrProcessorRestartsDoNotDuplicate()
     {
         using var scope = Server!.Services.CreateScope();
         var db = _db;
@@ -259,11 +259,126 @@ public class BaselineMonitoringTests : TestBase
         var state = new BaselineMonitorState();
         for (var i = 0; i < 3; i++) await (await Monitor(scope, client, state)).SynchronizeAsync();
         Assert.HasCount(1, client.Created);
-        Assert.AreEqual("sev2", client.Created[0].Level);
+        Assert.AreEqual("sev4", client.Created[0].Level);
+        Assert.IsEmpty(client.SeverityChanges);
         Assert.Contains("Unapproved.Package@1.0.0", client.Created[0].Content!);
         Assert.Contains("entire pipeline succeeds", client.Created[0].Content!);
         Assert.AreEqual(BaselineMonitoringService.Source, client.Created[0].Metadata!.Value<string>("source"));
         Assert.IsTrue(state.LastRun!.Succeeded);
+    }
+
+    [TestMethod]
+    public async Task UnmitigatedFindingEscalatesFromSev4ToSev3After24HoursAndSev2After3Days()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var db = _db;
+        db.BuildChecks.Add(Report(_repository, false));
+        await db.SaveChangesAsync();
+        var client = new FakeClient();
+        var state = new BaselineMonitorState();
+        var monitoring = await Monitor(scope, client, state);
+
+        await monitoring.SynchronizeAsync();
+        Assert.HasCount(1, client.Created);
+        Assert.AreEqual("sev4", client.Items[0].Level);
+        Assert.IsEmpty(client.SeverityChanges);
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-23).AddMinutes(-50);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev4", client.Items[0].Level);
+        Assert.IsEmpty(client.SeverityChanges);
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-24).AddMinutes(-5);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev3", client.Items[0].Level);
+        Assert.HasCount(1, client.SeverityChanges);
+        Assert.AreEqual("sev3", client.SeverityChanges[0].Level);
+        StringAssert.Contains(client.SeverityChanges[0].Reason, "24 hours");
+
+        await monitoring.SynchronizeAsync();
+        Assert.HasCount(1, client.SeverityChanges);
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-71).AddMinutes(-50);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev3", client.Items[0].Level);
+        Assert.HasCount(1, client.SeverityChanges);
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddDays(-3).AddMinutes(-5);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev2", client.Items[0].Level);
+        Assert.HasCount(2, client.SeverityChanges);
+        Assert.AreEqual("sev2", client.SeverityChanges[1].Level);
+        StringAssert.Contains(client.SeverityChanges[1].Reason, "72 hours");
+
+        await monitoring.SynchronizeAsync();
+        Assert.HasCount(2, client.SeverityChanges);
+        Assert.IsTrue(state.LastRun!.Succeeded);
+    }
+
+    [TestMethod]
+    public async Task EscalationSkipsDirectlyToSev2After3DaysAndNeverDowngradesHigherSeverity()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var db = _db;
+        db.BuildChecks.Add(Report(_repository, false));
+        await db.SaveChangesAsync();
+        var client = new FakeClient();
+        var state = new BaselineMonitorState();
+        var monitoring = await Monitor(scope, client, state);
+
+        await monitoring.SynchronizeAsync();
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddDays(-4);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev2", client.Items[0].Level);
+        Assert.HasCount(1, client.SeverityChanges);
+
+        // Manually escalated or legacy higher-severity incidents are never downgraded.
+        client.Items[0].Level = "sev1";
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-1);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev1", client.Items[0].Level);
+        Assert.HasCount(1, client.SeverityChanges);
+
+        client.Items[0].Level = "sev2";
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-2);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev2", client.Items[0].Level);
+        Assert.HasCount(1, client.SeverityChanges);
+        Assert.IsTrue(state.LastRun!.Succeeded);
+    }
+
+    [TestMethod]
+    public async Task MetadataPatchAndSeverityEscalationChainUpdatedVersionAndFailureDoesNotDuplicate()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var db = _db;
+        db.BuildChecks.Add(Report(_repository, false));
+        await db.SaveChangesAsync();
+        var client = new FakeClient();
+        var state = new BaselineMonitorState();
+        var monitoring = await Monitor(scope, client, state);
+
+        await monitoring.SynchronizeAsync();
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-25);
+        db.BuildChecks.Add(Report(_repository, false));
+        await db.SaveChangesAsync();
+
+        client.ThrowOnChangeSeverity = true;
+        await monitoring.SynchronizeAsync();
+        Assert.IsFalse(state.LastRun!.Succeeded);
+        Assert.AreEqual(1, client.Patches);
+        Assert.HasCount(1, client.Created);
+        Assert.AreEqual("sev4", client.Items[0].Level);
+
+        client.ThrowOnChangeSeverity = false;
+        db.BuildChecks.Add(Report(_repository, false));
+        await db.SaveChangesAsync();
+        await monitoring.SynchronizeAsync();
+        Assert.IsTrue(state.LastRun!.Succeeded);
+        Assert.AreEqual(2, client.Patches);
+        Assert.HasCount(1, client.SeverityChanges);
+        Assert.AreEqual("sev3", client.Items[0].Level);
+        Assert.HasCount(1, client.Created);
     }
 
     [TestMethod]
@@ -324,6 +439,7 @@ public class BaselineMonitoringTests : TestBase
         await db.SaveChangesAsync();
         await monitoring.SynchronizeAsync();
         Assert.HasCount(1, client.Created);
+        Assert.AreEqual("sev4", client.Created[0].Level);
         Assert.Contains("CVE-2099-1234", client.Created[0].Content!);
         Assert.AreEqual(report.Id, (await db.BuildChecks.SingleAsync()).Id);
     }
@@ -401,7 +517,7 @@ public class BaselineMonitoringTests : TestBase
         var monitoring = await Monitor(scope, client, new BaselineMonitorState());
         await monitoring.SynchronizeAsync();
         Assert.HasCount(1, client.Created);
-        Assert.AreEqual("sev2", client.Created[0].Level);
+        Assert.AreEqual("sev4", client.Created[0].Level);
         db.BuildChecks.Add(Report(_repository + "//App.sln", true));
         await db.SaveChangesAsync();
         await monitoring.SynchronizeAsync();
@@ -529,6 +645,8 @@ public class BaselineMonitoringTests : TestBase
         builder.WebHost.UseUrls("http://127.0.0.1:0");
         await using var endpoint = builder.Build();
         var requests = 0;
+        var createdId = Guid.NewGuid();
+        var version = Guid.NewGuid();
         endpoint.MapGet("/api/v1/incidents", (HttpRequest request) =>
         {
             Assert.AreEqual("Bearer isolated-sdk-key", request.Headers.Authorization.ToString());
@@ -541,7 +659,24 @@ public class BaselineMonitoringTests : TestBase
             Assert.AreEqual("Bearer isolated-sdk-key", request.Headers.Authorization.ToString());
             Assert.Contains("SDK protocol test", await new StreamReader(request.Body).ReadToEndAsync());
             requests++;
-            return Results.Json(new CreateIncidentResponse { Code = Code.ResultShown, Message = "Result shown.", ProtocolVersion = typeof(AiurProtocolClient).Assembly.GetName().Version, IncidentId = Guid.NewGuid() });
+            return Results.Json(new CreateIncidentResponse { Code = Code.ResultShown, Message = "Result shown.", ProtocolVersion = typeof(AiurProtocolClient).Assembly.GetName().Version, IncidentId = createdId });
+        });
+        endpoint.MapPost("/api/v1/incidents/{id:guid}/severity", async (Guid id, HttpRequest request) =>
+        {
+            Assert.AreEqual("Bearer isolated-sdk-key", request.Headers.Authorization.ToString());
+            Assert.AreEqual(createdId, id);
+            var body = await new StreamReader(request.Body).ReadToEndAsync();
+            Assert.Contains("\"sev3\"", body);
+            requests++;
+            return Results.Json(new ChangeIncidentSeverityResponse
+            {
+                Code = Code.JobDone,
+                Message = "The incident severity was changed by its application.",
+                ProtocolVersion = typeof(AiurProtocolClient).Assembly.GetName().Version,
+                IncidentId = id,
+                Version = Guid.NewGuid(),
+                Level = "sev3"
+            });
         });
         await endpoint.StartAsync();
         await settings.UpdateSettingAsync(SettingsMap.AlertCenterEndpoint, endpoint.Urls.Single());
@@ -560,11 +695,18 @@ public class BaselineMonitoringTests : TestBase
         {
             ReportId = Guid.NewGuid(),
             Title = "SDK protocol test",
-            Level = "sev2",
+            Level = "sev4",
             OccurredAtUtc = DateTimeOffset.UtcNow
         });
-        Assert.AreNotEqual(Guid.Empty, created.IncidentId);
-        Assert.AreEqual(2, requests);
+        Assert.AreEqual(createdId, created.IncidentId);
+        var changed = await client.ChangeSeverityAsync(created.IncidentId, new ChangeIncidentSeverityRequest
+        {
+            Version = version,
+            Level = "sev3",
+            Reason = "Escalated after 24 hours."
+        });
+        Assert.AreEqual("sev3", changed.Level);
+        Assert.AreEqual(3, requests);
         await endpoint.StopAsync();
     }
 
@@ -574,18 +716,24 @@ public class BaselineMonitoringTests : TestBase
         public List<CreateIncidentRequest> Created { get; } = [];
         public List<Guid> Mitigated { get; } = [];
         public List<string> RecoveryReasons { get; } = [];
+        public List<ChangeIncidentSeverityRequest> SeverityChanges { get; } = [];
         public int Queries { get; private set; }
         public int Patches { get; private set; }
         public bool BadPage { get; set; }
         public bool ThrowOnQuery { get; set; }
         public bool ThrowOnPatch { get; set; }
+        public bool ThrowOnChangeSeverity { get; set; }
         public IncidentDetails Add(string repository, string source = BaselineMonitoringService.Source)
         {
+            var now = DateTimeOffset.UtcNow;
             var item = new IncidentDetails
             {
                 IncidentId = Guid.NewGuid(),
                 Version = Guid.NewGuid(),
                 Status = "new",
+                Level = BaselineMonitoringService.InitialSeverity,
+                OccurredAtUtc = now,
+                ReceivedAtUtc = now,
                 Metadata = new JObject { ["source"] = source, ["repository"] = repository }
             };
             Items.Add(item); return item;
@@ -605,7 +753,12 @@ public class BaselineMonitoringTests : TestBase
         }
         public Task<CreateIncidentResponse> CreateAsync(CreateIncidentRequest request)
         {
-            Created.Add(request); var item = Add(request.Metadata!.Value<string>("repository")!); item.Metadata = (JObject)request.Metadata.DeepClone();
+            Created.Add(request);
+            var item = Add(request.Metadata!.Value<string>("repository")!);
+            item.Level = request.Level;
+            item.OccurredAtUtc = request.OccurredAtUtc;
+            item.ReceivedAtUtc = request.OccurredAtUtc;
+            item.Metadata = (JObject)request.Metadata.DeepClone();
             return Task.FromResult(new CreateIncidentResponse { IncidentId = item.IncidentId });
         }
         public Task<MitigateIncidentResponse> MitigateAsync(Guid id, MitigateIncidentRequest request)
@@ -617,8 +770,22 @@ public class BaselineMonitoringTests : TestBase
         public Task<PatchIncidentMetadataResponse> PatchAsync(Guid id, PatchIncidentMetadataRequest request)
         {
             if (ThrowOnPatch) throw new InvalidOperationException("Version conflict");
-            Patches++; Items.Single(i => i.IncidentId == id).Metadata[request.Property] = request.Value;
-            return Task.FromResult(new PatchIncidentMetadataResponse());
+            var item = Items.Single(i => i.IncidentId == id);
+            if (item.Version != request.Version) throw new InvalidOperationException("Version mismatch on patch");
+            Patches++;
+            item.Metadata[request.Property] = request.Value;
+            item.Version = Guid.NewGuid();
+            return Task.FromResult(new PatchIncidentMetadataResponse { IncidentId = item.IncidentId, Version = item.Version, Metadata = item.Metadata });
+        }
+        public Task<ChangeIncidentSeverityResponse> ChangeSeverityAsync(Guid id, ChangeIncidentSeverityRequest request)
+        {
+            if (ThrowOnChangeSeverity) throw new InvalidOperationException("Severity change failed");
+            var item = Items.Single(i => i.IncidentId == id);
+            if (item.Version != request.Version) throw new InvalidOperationException("Version mismatch on severity change");
+            SeverityChanges.Add(request);
+            item.Level = request.Level;
+            item.Version = Guid.NewGuid();
+            return Task.FromResult(new ChangeIncidentSeverityResponse { IncidentId = item.IncidentId, Version = item.Version, Level = item.Level });
         }
     }
 }

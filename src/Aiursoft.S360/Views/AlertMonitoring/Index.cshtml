@@ -30,7 +30,7 @@
                         @if (Model.ApiKeyConfigured) { <span>@Localizer["Configured"]</span> }
                         else { <span>@Localizer["Not configured"]</span> }
                     </dd>
-                    <dt class="col-sm-5">@Localizer["Severity"]</dt><dd class="col-sm-7">sev2</dd>
+                    <dt class="col-sm-5">@Localizer["Severity"]</dt><dd class="col-sm-7">@Localizer["sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)"]</dd>
                     <dt class="col-sm-5">@Localizer["Last synchronization"]</dt>
                     <dd class="col-sm-7">
                         @if (Model.LastRun is { } run)
@@ -65,7 +65,7 @@
                             <tr>
                                 <td class="text-break"><a asp-controller="SupplyChain" asp-action="Index" asp-route-tab="projects" asp-route-scope="baseline" asp-route-query="@repository.Repository">@repository.Repository</a></td>
                                 <td>
-                                    @if (repository.Status == InventoryStatus.NonCompliant) { <span class="badge text-bg-danger">@Localizer["Confirmed findings · sev2"]</span> }
+                                    @if (repository.Status == InventoryStatus.NonCompliant) { <span class="badge text-bg-danger">@Localizer["Confirmed findings"]</span> }
                                     else if (repository.CanMitigate) { <span class="badge text-bg-success">@Localizer["Confirmed compliant"]</span> }
                                     else { <span class="badge text-bg-warning">@Localizer["Pending verification"]</span> }
                                 </td>
@@ -106,6 +106,7 @@
         <div class="card"><div class="card-body">
             <h2 class="h5">@Localizer["Two incidents, independent recovery"]</h2>
             <p>@Localizer["S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project."]</p>
+            <p>@Localizer["New security incidents start at sev4, escalate to sev3 after 24 hours unmitigated, and escalate to sev2 after 3 days unmitigated."]</p>
             <p>@Localizer["GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence."]</p>
             <p>@Localizer["Upgrade the dependency and run the default-branch pipeline. S360 mitigates after the complete baseline is confirmed compliant; GitLab mitigates only after the entire pipeline succeeds."]</p>
             <p>@Localizer["MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual."]</p>

@@ -48,6 +48,9 @@
   <data name="Connection settings" xml:space="preserve">
     <value>Cài đặt kết nối</value>
   </data>
+  <data name="Critical (CVSS ≥ 9.0): sev2 immediately" xml:space="preserve">
+    <value>Nghiêm trọng (CVSS ≥ 9.0): sev2 ngay lập tức</value>
+  </data>
   <data name="Current assessment" xml:space="preserve">
     <value>Đánh giá hiện tại</value>
   </data>
@@ -63,8 +66,14 @@
   <data name="GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence." xml:space="preserve">
     <value>GitLab báo cáo riêng rằng pipeline trên nhánh mặc định bị lỗi. Cả hai sự cố có thể cùng xuất phát từ một vấn đề về dependency, nhưng mỗi sự cố vẫn có bằng chứng khắc phục riêng.</value>
   </data>
+  <data name="High (CVSS 7.6–8.9): sev3 (initial) → sev2 (after 24h)" xml:space="preserve">
+    <value>Cao (CVSS 7.6–8.9): sev3 (ban đầu) → sev2 (sau 24 giờ)</value>
+  </data>
   <data name="Incident" xml:space="preserve">
     <value>Sự cố</value>
+  </data>
+  <data name="Incident severity is routed by the highest blocking CVSS 3.x score: critical findings (CVSS ≥ 9.0 or CRITICAL) open directly at sev2; high findings (7.6–8.9) start at sev3 and escalate to sev2 after 24 hours; standard findings (≤ 7.5, unscored, or policy violations) start at sev4, escalate to sev3 after 24 hours, and escalate to sev2 after 3 days. Severity escalates immediately if a higher-tier vulnerability appears and never downgrades automatically." xml:space="preserve">
+    <value>Mức độ nghiêm trọng của sự cố được phân loại dựa trên điểm CVSS 3.x chặn cao nhất: các phát hiện nghiêm trọng (CVSS ≥ 9.0 hoặc CRITICAL) được mở trực tiếp ở mức sev2; các phát hiện cao (7.6–8.9) bắt đầu ở mức sev3 và nâng cấp lên sev2 sau 24 giờ; các phát hiện tiêu chuẩn (≤ 7.5, chưa được chấm điểm, hoặc vi phạm chính sách) bắt đầu ở mức sev4, nâng cấp lên sev3 sau 24 giờ và nâng cấp lên sev2 sau 3 ngày. Mức độ nghiêm trọng sẽ được nâng cấp ngay lập tức nếu xuất hiện lỗ hổng ở cấp độ cao hơn và không bao giờ được hạ cấp tự động.</value>
   </data>
   <data name="Integration status" xml:space="preserve">
     <value>Trạng thái tích hợp</value>
@@ -119,6 +128,9 @@
   </data>
   <data name="Severity" xml:space="preserve">
     <value>Mức độ nghiêm trọng</value>
+  </data>
+  <data name="Standard (CVSS ≤ 7.5 / policy): sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>Tiêu chuẩn (CVSS ≤ 7.5 / chính sách): sev4 (ban đầu) → sev3 (sau 24h) → sev2 (sau 3 ngày)</value>
   </data>
   <data name="Stop baseline review" xml:space="preserve">
     <value>Dừng xem xét baseline</value>

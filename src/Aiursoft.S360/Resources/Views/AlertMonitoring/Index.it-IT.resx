@@ -48,6 +48,9 @@
   <data name="Connection settings" xml:space="preserve">
     <value>Impostazioni di connessione</value>
   </data>
+  <data name="Critical (CVSS ≥ 9.0): sev2 immediately" xml:space="preserve">
+    <value>Critica (CVSS ≥ 9.0): sev2 immediatamente</value>
+  </data>
   <data name="Current assessment" xml:space="preserve">
     <value>Valutazione attuale</value>
   </data>
@@ -63,8 +66,14 @@
   <data name="GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence." xml:space="preserve">
     <value>GitLab segnala separatamente una pipeline del ramo predefinito non riuscita. Entrambi gli incidenti potrebbero essere dovuti allo stesso problema di dipendenza, ma ciascuno mantiene le proprie evidenze di ripristino.</value>
   </data>
+  <data name="High (CVSS 7.6–8.9): sev3 (initial) → sev2 (after 24h)" xml:space="preserve">
+    <value>Alta (CVSS 7.6–8.9): sev3 (iniziale) → sev2 (dopo 24 ore)</value>
+  </data>
   <data name="Incident" xml:space="preserve">
     <value>Incidente</value>
+  </data>
+  <data name="Incident severity is routed by the highest blocking CVSS 3.x score: critical findings (CVSS ≥ 9.0 or CRITICAL) open directly at sev2; high findings (7.6–8.9) start at sev3 and escalate to sev2 after 24 hours; standard findings (≤ 7.5, unscored, or policy violations) start at sev4, escalate to sev3 after 24 hours, and escalate to sev2 after 3 days. Severity escalates immediately if a higher-tier vulnerability appears and never downgrades automatically." xml:space="preserve">
+    <value>La gravità dell&apos;incidente viene determinata dal punteggio CVSS 3.x bloccante più alto: i risultati critici (CVSS ≥ 9.0 o CRITICAL) vengono aperti direttamente a sev2; i risultati di alta gravità (7.6–8.9) iniziano a sev3 e vengono escalati a sev2 dopo 24 ore; i risultati standard (≤ 7.5, non classificati o violazioni delle policy) iniziano a sev4, vengono escalati a sev3 dopo 24 ore e a sev2 dopo 3 giorni. La gravità viene escalata immediatamente se compare una vulnerabilità di livello superiore e non viene mai declassata automaticamente.</value>
   </data>
   <data name="Integration status" xml:space="preserve">
     <value>Stato di integrazione</value>
@@ -119,6 +128,9 @@
   </data>
   <data name="Severity" xml:space="preserve">
     <value>Gravità</value>
+  </data>
+  <data name="Standard (CVSS ≤ 7.5 / policy): sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>Standard (CVSS ≤ 7,5 / policy): sev4 (iniziale) → sev3 (dopo 24h) → sev2 (dopo 3 giorni)</value>
   </data>
   <data name="Stop baseline review" xml:space="preserve">
     <value>Interrompi revisione baseline</value>

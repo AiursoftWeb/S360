@@ -48,6 +48,9 @@
   <data name="Connection settings" xml:space="preserve">
     <value>कनेक्शन सेटिंग्स</value>
   </data>
+  <data name="Critical (CVSS ≥ 9.0): sev2 immediately" xml:space="preserve">
+    <value>गंभीर (CVSS ≥ 9.0): sev2 तुरंत</value>
+  </data>
   <data name="Current assessment" xml:space="preserve">
     <value>वर्तमान आकलन</value>
   </data>
@@ -63,8 +66,14 @@
   <data name="GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence." xml:space="preserve">
     <value>GitLab अलग से एक विफल डिफ़ॉल्ट-ब्रांच पाइपलाइन की रिपोर्ट करता है। दोनों घटनाएँ एक ही निर्भरता समस्या साझा कर सकती हैं, लेकिन प्रत्येक अपनी-अपनी रिकवरी प्रमाणिकाओं को बनाए रखती है।</value>
   </data>
+  <data name="High (CVSS 7.6–8.9): sev3 (initial) → sev2 (after 24h)" xml:space="preserve">
+    <value>उच्च (CVSS 7.6–8.9): sev3 (प्रारंभिक) → sev2 (24 घंटे के बाद)</value>
+  </data>
   <data name="Incident" xml:space="preserve">
     <value>घटना</value>
+  </data>
+  <data name="Incident severity is routed by the highest blocking CVSS 3.x score: critical findings (CVSS ≥ 9.0 or CRITICAL) open directly at sev2; high findings (7.6–8.9) start at sev3 and escalate to sev2 after 24 hours; standard findings (≤ 7.5, unscored, or policy violations) start at sev4, escalate to sev3 after 24 hours, and escalate to sev2 after 3 days. Severity escalates immediately if a higher-tier vulnerability appears and never downgrades automatically." xml:space="preserve">
+    <value>इнциडेंट की गंभीरता सबसे ऊँचे ब्लॉकिंग CVSS 3.x स्कोर के आधार पर राउट की जाती है: गंभीर खोजें (CVSS ≥ 9.0 या CRITICAL) सीधे sev2 पर खुलती हैं; उच्च खोजें (7.6–8.9) sev3 पर शुरू होती हैं और 24 घंटों के बाद sev2 तक बढ़ जाती हैं; मानक खोजें (≤ 7.5, बिना स्कोर के, या नीति उल्लंघन) sev4 पर शुरू होती हैं, 24 घंटों के बाद sev3 तक बढ़ जाती हैं, और 3 दिनों के बाद sev2 तक बढ़ जाती हैं। यदि किसी उच्च-स्तरीय कमज़ोरी (vulnerability) का पता चलता है, तो गंभीरता तुरंत बढ़ जाती है और स्वतः कभी नहीं घटती है।</value>
   </data>
   <data name="Integration status" xml:space="preserve">
     <value>एकीकरण की स्थिति</value>
@@ -119,6 +128,9 @@
   </data>
   <data name="Severity" xml:space="preserve">
     <value>गंभीरता</value>
+  </data>
+  <data name="Standard (CVSS ≤ 7.5 / policy): sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>मानक (CVSS ≤ 7.5 / नीति): sev4 (प्रारंभिक) → sev3 (24 घंटे के बाद) → sev2 (3 दिनों के बाद)</value>
   </data>
   <data name="Stop baseline review" xml:space="preserve">
     <value>बेसलाइन समीक्षा रोकें</value>

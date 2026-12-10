@@ -48,6 +48,9 @@
   <data name="Connection settings" xml:space="preserve">
     <value>Postavke povezivanja</value>
   </data>
+  <data name="Critical (CVSS ≥ 9.0): sev2 immediately" xml:space="preserve">
+    <value>Kritično (CVSS ≥ 9.0): sev2 odmah</value>
+  </data>
   <data name="Current assessment" xml:space="preserve">
     <value>Trenutna procjena</value>
   </data>
@@ -63,8 +66,14 @@
   <data name="GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence." xml:space="preserve">
     <value>GitLab zasebno prijavljuje neuspjelu cijev (pipeline) zadane grane. Oba incidenta mogu dijeliti isti problem ovisnosti, ali svaki zadržava vlastite dokaze o oporavku.</value>
   </data>
+  <data name="High (CVSS 7.6–8.9): sev3 (initial) → sev2 (after 24h)" xml:space="preserve">
+    <value>Visoko (CVSS 7.6–8.9): sev3 (početno) → sev2 (nakon 24 h)</value>
+  </data>
   <data name="Incident" xml:space="preserve">
     <value>Incident</value>
+  </data>
+  <data name="Incident severity is routed by the highest blocking CVSS 3.x score: critical findings (CVSS ≥ 9.0 or CRITICAL) open directly at sev2; high findings (7.6–8.9) start at sev3 and escalate to sev2 after 24 hours; standard findings (≤ 7.5, unscored, or policy violations) start at sev4, escalate to sev3 after 24 hours, and escalate to sev2 after 3 days. Severity escalates immediately if a higher-tier vulnerability appears and never downgrades automatically." xml:space="preserve">
+    <value>Ozbiljnost incidenta usmjerava se prema najvišoj blokirajućoj CVSS 3.x ocjeni: kritična otkrića (CVSS ≥ 9.0 ili CRITICAL) otvaraju se izravno kao sev2; visoka otkrića (7.6–8.9) počinju kao sev3 i eskaliraju u sev2 nakon 24 sata; standardna otkrića (≤ 7.5, bez ocjene ili kršenja pravila) počinju kao sev4, eskaliraju u sev3 nakon 24 sata i u sev2 nakon 3 dana. Ozbiljnost eskalira odmah ako se pojavi ranjivost višeg ranga i nikada se automatski ne smanjuje.</value>
   </data>
   <data name="Integration status" xml:space="preserve">
     <value>Status integracije</value>
@@ -119,6 +128,9 @@
   </data>
   <data name="Severity" xml:space="preserve">
     <value>Ozbiljnost</value>
+  </data>
+  <data name="Standard (CVSS ≤ 7.5 / policy): sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>Standardno (CVSS ≤ 7.5 / politika): sev4 (početno) → sev3 (nakon 24 sata) → sev2 (nakon 3 dana)</value>
   </data>
   <data name="Stop baseline review" xml:space="preserve">
     <value>Zaustavi pregled baze</value>

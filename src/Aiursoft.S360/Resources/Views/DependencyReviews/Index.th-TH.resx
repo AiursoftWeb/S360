@@ -48,6 +48,9 @@
   <data name="Approved" xml:space="preserve">
     <value>อนุมัติ</value>
   </data>
+  <data name="Ask another reviewer to approve a request you submitted." xml:space="preserve">
+    <value>ขอให้ผู้ตรวจสอบอีกคนอนุมัติคำขอที่คุณได้ส่งไว้</value>
+  </data>
   <data name="Authorized items on hold" xml:space="preserve">
     <value>รายการที่ได้รับอนุมัติแต่ถูกระงับไว้</value>
   </data>
@@ -155,6 +158,9 @@
   </data>
   <data name="Resolve the checks shown above before approving. Approving cannot bypass a security check." xml:space="preserve">
     <value>แก้ไขรายการตรวจสอบที่แสดงไว้ข้างต้นให้เรียบร้อยก่อนอนุมัติ การอนุมัติไม่สามารถข้ามการตรวจสอบความปลอดภัยได้</value>
+  </data>
+  <data name="Return to the review list to review the updated report." xml:space="preserve">
+    <value>กลับไปที่รายการตรวจสอบเพื่อตรวจสอบรายงานที่อัปเดตแล้ว</value>
   </data>
   <data name="Review the complete report before making a batch decision. The action is bound to its report hash." xml:space="preserve">
     <value>โปรดตรวจสอบรายงานฉบับสมบูรณ์ก่อนตัดสินใจเป็นชุด การดำเนินการนี้จะผูกกับแฮชของรายงาน</value>

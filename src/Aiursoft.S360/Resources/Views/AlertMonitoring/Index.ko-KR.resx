@@ -48,6 +48,9 @@
   <data name="Connection settings" xml:space="preserve">
     <value>연결 설정</value>
   </data>
+  <data name="Critical (CVSS ≥ 9.0): sev2 immediately" xml:space="preserve">
+    <value>심각 (CVSS ≥ 9.0): 즉시 sev2</value>
+  </data>
   <data name="Current assessment" xml:space="preserve">
     <value>현재 평가</value>
   </data>
@@ -63,8 +66,14 @@
   <data name="GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence." xml:space="preserve">
     <value>GitLab은 기본적으로 설정된 브랜치의 파이프라인 실패를 별도로 보고합니다. 두 인시던트는 동일한 종속성 문제를 공유할 수 있지만, 각 인시던트는 자체 복구 증거를 별도로 유지합니다.</value>
   </data>
+  <data name="High (CVSS 7.6–8.9): sev3 (initial) → sev2 (after 24h)" xml:space="preserve">
+    <value>높음 (CVSS 7.6–8.9): sev3 (초기) → sev2 (24시간 후)</value>
+  </data>
   <data name="Incident" xml:space="preserve">
     <value>인시던트</value>
+  </data>
+  <data name="Incident severity is routed by the highest blocking CVSS 3.x score: critical findings (CVSS ≥ 9.0 or CRITICAL) open directly at sev2; high findings (7.6–8.9) start at sev3 and escalate to sev2 after 24 hours; standard findings (≤ 7.5, unscored, or policy violations) start at sev4, escalate to sev3 after 24 hours, and escalate to sev2 after 3 days. Severity escalates immediately if a higher-tier vulnerability appears and never downgrades automatically." xml:space="preserve">
+    <value>이벤트 심각도는 가장 높은 차단 CVSS 3.x 점수에 따라 라우팅됩니다: 치명적 발견(CVSS ≥ 9.0 또는 CRITICAL)은 sev2로 직접 생성되며, 고위험 발견(7.6–8.9)은 sev3으로 시작하여 24시간 후 sev2로 에스컬레이션됩니다. 표준 발견(≤ 7.5, 미점수화, 또는 정책 위반)은 sev4로 시작하여 24시간 후 sev3으로, 3일 후 sev2로 에스컬레이션됩니다. 더 높은 등급의 취약성이 발견되면 심각도는 즉시 상승하며, 자동으로 하향 조정되지 않습니다.</value>
   </data>
   <data name="Integration status" xml:space="preserve">
     <value>연동 상태</value>
@@ -119,6 +128,9 @@
   </data>
   <data name="Severity" xml:space="preserve">
     <value>중요도</value>
+  </data>
+  <data name="Standard (CVSS ≤ 7.5 / policy): sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>표준 (CVSS ≤ 7.5 / 정책): sev4 (초기) → sev3 (24시간 후) → sev2 (3일 후)</value>
   </data>
   <data name="Stop baseline review" xml:space="preserve">
     <value>베이스라인 검토 중지</value>

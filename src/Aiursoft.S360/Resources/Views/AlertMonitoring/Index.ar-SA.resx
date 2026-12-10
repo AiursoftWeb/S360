@@ -48,6 +48,9 @@
   <data name="Connection settings" xml:space="preserve">
     <value>إعدادات الاتصال</value>
   </data>
+  <data name="Critical (CVSS ≥ 9.0): sev2 immediately" xml:space="preserve">
+    <value>حرجة (CVSS ≥ 9.0): sev2 فوراً</value>
+  </data>
   <data name="Current assessment" xml:space="preserve">
     <value>التقييم الحالي</value>
   </data>
@@ -63,8 +66,14 @@
   <data name="GitLab separately reports a failing default-branch pipeline. Both incidents may share one dependency issue, but each retains its own recovery evidence." xml:space="preserve">
     <value>تُبليغ GitLab بشكل منفصل عن فشل خط أنابيب الفرع الافتراضي. قد يتشارك الحادثان مشكلة اعتماد واحدة، لكن كل منهما يحتفظ بأدلة استرداد خاصة به.</value>
   </data>
+  <data name="High (CVSS 7.6–8.9): sev3 (initial) → sev2 (after 24h)" xml:space="preserve">
+    <value>مرتفع (CVSS 7.6–8.9): sev3 (مبدئيًا) → sev2 (بعد 24 ساعة)</value>
+  </data>
   <data name="Incident" xml:space="preserve">
     <value>حادثة</value>
+  </data>
+  <data name="Incident severity is routed by the highest blocking CVSS 3.x score: critical findings (CVSS ≥ 9.0 or CRITICAL) open directly at sev2; high findings (7.6–8.9) start at sev3 and escalate to sev2 after 24 hours; standard findings (≤ 7.5, unscored, or policy violations) start at sev4, escalate to sev3 after 24 hours, and escalate to sev2 after 3 days. Severity escalates immediately if a higher-tier vulnerability appears and never downgrades automatically." xml:space="preserve">
+    <value>يُوجَّه شدة الحادث بناءً على أعلى درجة CVSS 3.x العالقة: النتائج الحرجة (CVSS ≥ 9.0 أو CRITICAL) تُفتح مباشرة عند sev2؛ النتائج العالية (7.6–8.9) تبدأ عند sev3 وتتصاعد إلى sev2 بعد 24 ساعة؛ النتائج القياسية (≤ 7.5، أو غير مُقيَّمة، أو مخالفات السياسات) تبدأ عند sev4، وتتصاعد إلى sev3 بعد 24 ساعة، ثم إلى sev2 بعد 3 أيام. تتصاعد الشدة فورًا إذا ظهرت ثغرة من فئة أعلى، ولا تُخفَّض تلقائيًا أبدًا.</value>
   </data>
   <data name="Integration status" xml:space="preserve">
     <value>حالة التكامل</value>
@@ -119,6 +128,9 @@
   </data>
   <data name="Severity" xml:space="preserve">
     <value>الشدة</value>
+  </data>
+  <data name="Standard (CVSS ≤ 7.5 / policy): sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>قياسي (CVSS ≤ 7.5 / سياسة): sev4 (مبدئيًا) → sev3 (بعد 24 ساعة) → sev2 (بعد 3 أيام)</value>
   </data>
   <data name="Stop baseline review" xml:space="preserve">
     <value>إيقاف مراجعة الخط الأساسي</value>

@@ -39,6 +39,9 @@
   <data name="Confirmed compliant" xml:space="preserve">
     <value>Potvrđeno usklađeno</value>
   </data>
+  <data name="Confirmed findings" xml:space="preserve">
+    <value>Potvrđeni nalazi</value>
+  </data>
   <data name="Confirmed findings · sev2" xml:space="preserve">
     <value>Potvrđene nalaze · sev2</value>
   </data>
@@ -74,6 +77,9 @@
   </data>
   <data name="Monitoring checks every minute. Vulnerability discovery follows the existing six-hour audit schedule. Credentials and enablement use Global Settings, with environment overrides supported." xml:space="preserve">
     <value>Praćenje provjerava svake minute. Otkrivanje ranjivosti prati postojeći šestosatni raspored revizije. Povjerenja i omogućavanje koriste Globalne postavke, uz podršku za nadogradnje okruženja.</value>
+  </data>
+  <data name="New security incidents start at sev4, escalate to sev3 after 24 hours unmitigated, and escalate to sev2 after 3 days unmitigated." xml:space="preserve">
+    <value>Novi sigurnosni incidenti počinju na razini sev4, eskaliraju na sev3 nakon 24 sata bez mitigacije i na sev2 nakon 3 dana bez mitigacije.</value>
   </data>
   <data name="No" xml:space="preserve">
     <value>Ne</value>
@@ -134,6 +140,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Da</value>
+  </data>
+  <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>sev4 (početno) → sev3 (nakon 24 sata) → sev2 (nakon 3 dana)</value>
   </data>
 
 </root>

@@ -39,6 +39,9 @@
   <data name="Confirmed compliant" xml:space="preserve">
     <value>Cumplimiento confirmado</value>
   </data>
+  <data name="Confirmed findings" xml:space="preserve">
+    <value>Hallazgos confirmados</value>
+  </data>
   <data name="Confirmed findings · sev2" xml:space="preserve">
     <value>Hallazgos confirmados · sev2</value>
   </data>
@@ -74,6 +77,9 @@
   </data>
   <data name="Monitoring checks every minute. Vulnerability discovery follows the existing six-hour audit schedule. Credentials and enablement use Global Settings, with environment overrides supported." xml:space="preserve">
     <value>La supervisión realiza comprobaciones cada minuto. El descubrimiento de vulnerabilidades sigue el horario de auditoría existente de seis horas. Las credenciales y la activación utilizan la Configuración global, con soporte para invalidaciones de entorno.</value>
+  </data>
+  <data name="New security incidents start at sev4, escalate to sev3 after 24 hours unmitigated, and escalate to sev2 after 3 days unmitigated." xml:space="preserve">
+    <value>Los nuevos incidentes de seguridad se inician en sev4, escalan a sev3 tras 24 horas sin mitigar y escalan a sev2 tras 3 días sin mitigar.</value>
   </data>
   <data name="No" xml:space="preserve">
     <value>No</value>
@@ -134,6 +140,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Sí</value>
+  </data>
+  <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
+    <value>sev4 (inicial) → sev3 (después de 24 h) → sev2 (después de 3 días)</value>
   </data>
 
 </root>

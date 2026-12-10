@@ -15,6 +15,13 @@ public class ReviewApplicationsViewModel : UiStackLayoutViewModel
     public int PendingCount { get; set; }
     public int ExpiringCount { get; set; }
     public int ExpiredCount { get; set; }
+    public string? ReviewerUserId { get; set; }
+    public string? ApprovalError { get; set; }
+    public string? ApprovalExpiryError { get; set; }
+    public string? ApprovalReasonError { get; set; }
+    public string? SubmittedExpiry { get; set; }
+    public string? SubmittedReason { get; set; }
+    public string? SubmittedReportHash { get; set; }
 }
 
 public record ReviewPackageLine(PackageVersion Artifact, bool IsDirect, bool AlreadyAuthorized,

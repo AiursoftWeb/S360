@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text.Json;
 using Aiursoft.AlertCenter.SDK.Models;
 using Aiursoft.S360.Configuration;
@@ -18,6 +19,7 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
     public const string ElevatedSeverity = "sev3";
     public const string EscalatedSeverity = "sev2";
     public static readonly TimeSpan ElevateAfter = TimeSpan.FromHours(24);
+    public static readonly TimeSpan HighEscalateAfter = TimeSpan.FromHours(24);
     public static readonly TimeSpan EscalateAfter = TimeSpan.FromDays(3);
 
     public Task<BaselinePreview> PreviewAsync() => VulnerabilityAuditSnapshot.ReadAsync(db, async () =>
@@ -32,19 +34,32 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
             {
                 var items = g.OrderBy(p => p.Name, StringComparer.Ordinal).ToList();
                 var verdict = items.Max(p => p.Status);
+                var assessment = CvssScoreCalculator.Assess(items.SelectMany(p => p.Versions
+                    .Where(v => v.Status == InventoryStatus.NonCompliant)
+                    .SelectMany(v => v.State?.BlockingAdvisories ?? [])));
                 var findings = items.SelectMany(p => p.Versions.Where(v => v.Status == InventoryStatus.NonCompliant)
                         .Select(v => new { project = p.Name, package = v.Dependency.Name, version = v.Dependency.Version,
                             reason = v.Reason, advisories = v.Advisories }))
                     .OrderBy(f => f.project, StringComparer.Ordinal).ThenBy(f => f.package, StringComparer.Ordinal)
                     .ThenBy(f => f.version, StringComparer.Ordinal).ToList();
                 // Bound remote metadata and descriptions without changing the assessment itself.
-                var summary = JsonSerializer.Serialize(new { total = findings.Count, items = findings.Take(5).Select(f => new
-                    { project = f.project[..Math.Min(f.project.Length, 160)], package = f.package[..Math.Min(f.package.Length, 160)],
-                        version = f.version[..Math.Min(f.version.Length, 100)], reason = f.reason[..Math.Min(f.reason.Length, 200)],
-                        advisories = f.advisories.Take(3).Select(a => a[..Math.Min(a.Length, 80)]) }),
-                    reports = items.SelectMany(p => p.Reports).OrderBy(r => r.CheckId).Select(r => r.CheckId).Take(100) });
+                var summary = JsonSerializer.Serialize(new
+                {
+                    total = findings.Count,
+                    severityTier = assessment.Tier.ToString().ToLowerInvariant(),
+                    maxCvss = assessment.MaxCvssScore,
+                    items = findings.Take(5).Select(f => new
+                    {
+                        project = f.project[..Math.Min(f.project.Length, 160)],
+                        package = f.package[..Math.Min(f.package.Length, 160)],
+                        version = f.version[..Math.Min(f.version.Length, 100)],
+                        reason = f.reason[..Math.Min(f.reason.Length, 200)],
+                        advisories = f.advisories.Take(3).Select(a => a[..Math.Min(a.Length, 80)])
+                    }),
+                    reports = items.SelectMany(p => p.Reports).OrderBy(r => r.CheckId).Select(r => r.CheckId).Take(100)
+                });
                 return new BaselineRepository(g.Key, verdict, fresh && verdict == InventoryStatus.Compliant,
-                    items, summary);
+                    items, summary, assessment.Tier, assessment.MaxCvssScore);
             }).OrderBy(p => p.Repository, StringComparer.Ordinal).ToList();
         return new BaselinePreview(current, stopped);
     });
@@ -53,12 +68,25 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
         repository.Length <= 240 && repository.Split('/').All(part => part.Length > 0 && part is not ("." or "..") &&
             part.All(c => char.IsAsciiLetterOrDigit(c) || c is '-' or '_' or '.')) && repository != "aiursoft/hom";
 
-    public static string TargetSeverity(DateTimeOffset occurredAtUtc, DateTimeOffset nowUtc)
+    public static string InitialSeverityFor(BaselineSeverityTier tier) => tier switch
+    {
+        BaselineSeverityTier.Critical => EscalatedSeverity,
+        BaselineSeverityTier.High => ElevatedSeverity,
+        _ => InitialSeverity
+    };
+
+    public static string TargetSeverity(DateTimeOffset occurredAtUtc, DateTimeOffset nowUtc) =>
+        TargetSeverity(BaselineSeverityTier.Standard, occurredAtUtc, nowUtc);
+
+    public static string TargetSeverity(BaselineSeverityTier tier, DateTimeOffset occurredAtUtc, DateTimeOffset nowUtc)
     {
         var age = nowUtc - occurredAtUtc;
-        if (age >= EscalateAfter) return EscalatedSeverity;
-        if (age >= ElevateAfter) return ElevatedSeverity;
-        return InitialSeverity;
+        return tier switch
+        {
+            BaselineSeverityTier.Critical => EscalatedSeverity,
+            BaselineSeverityTier.High => age >= HighEscalateAfter ? EscalatedSeverity : ElevatedSeverity,
+            _ => age >= EscalateAfter ? EscalatedSeverity : age >= ElevateAfter ? ElevatedSeverity : InitialSeverity
+        };
     }
 
     public async Task<bool> StopReviewAsync(string repository)
@@ -126,7 +154,7 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
                             var link = settings.PublicBaseUrl.TrimEnd('/') + "/SupplyChain?tab=projects&scope=baseline&query=" + Uri.EscapeDataString(repository.Repository);
                             var created = await client.CreateAsync(new CreateIncidentRequest
                             {
-                                ReportId = Guid.NewGuid(), Level = InitialSeverity, OccurredAtUtc = DateTimeOffset.UtcNow,
+                                ReportId = Guid.NewGuid(), Level = InitialSeverityFor(repository.SeverityTier), OccurredAtUtc = DateTimeOffset.UtcNow,
                                 Title = $"Security findings in {repository.Repository}"[..Math.Min(200, 21 + repository.Repository.Length)],
                                 Content = Describe(repository, settings),
                                 InvestigateUrl = link,
@@ -154,21 +182,22 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
                                     await client.MitigateAsync(duplicate.IncidentId, new MitigateIncidentRequest
                                         { Version = duplicate.Version, Reason = $"Duplicate of S360 incident {primary.IncidentId}; the security findings remain active there." });
 
+                            var nowUtc = DateTimeOffset.UtcNow;
                             var referenceTime = primary.OccurredAtUtc != default ? primary.OccurredAtUtc : primary.ReceivedAtUtc;
-                            if (referenceTime != default)
+                            var targetLevel = referenceTime != default
+                                ? TargetSeverity(repository.SeverityTier, referenceTime, nowUtc)
+                                : InitialSeverityFor(repository.SeverityTier);
+                            if (ShouldEscalate(primary.Level, targetLevel))
                             {
-                                var nowUtc = DateTimeOffset.UtcNow;
-                                var targetLevel = TargetSeverity(referenceTime, nowUtc);
-                                if (ShouldEscalate(primary.Level, targetLevel))
+                                var elapsedHours = referenceTime != default
+                                    ? Math.Max(0, (int)Math.Floor((nowUtc - referenceTime).TotalHours))
+                                    : 0;
+                                await client.ChangeSeverityAsync(primary.IncidentId, new ChangeIncidentSeverityRequest
                                 {
-                                    var elapsedHours = Math.Max(0, (int)Math.Floor((nowUtc - referenceTime).TotalHours));
-                                    await client.ChangeSeverityAsync(primary.IncidentId, new ChangeIncidentSeverityRequest
-                                    {
-                                        Version = version,
-                                        Level = targetLevel,
-                                        Reason = EscalationReason(repository.Repository, targetLevel, elapsedHours)
-                                    });
-                                }
+                                    Version = version,
+                                    Level = targetLevel,
+                                    Reason = EscalationReason(repository, targetLevel, elapsedHours)
+                                });
                             }
                         }
                     }
@@ -215,12 +244,29 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
         _ => null
     };
 
-    private static string EscalationReason(string repository, string targetLevel, int elapsedHours) => targetLevel switch
+    private static string EscalationReason(BaselineRepository repository, string targetLevel, int elapsedHours)
     {
-        EscalatedSeverity => $"Production baseline security findings in {repository} have remained unmitigated for {elapsedHours} hours (threshold: 72 hours); escalating incident severity to {EscalatedSeverity}.",
-        ElevatedSeverity => $"Production baseline security findings in {repository} have remained unmitigated for {elapsedHours} hours (threshold: 24 hours); escalating incident severity to {ElevatedSeverity}.",
-        _ => $"Escalating incident severity for {repository} to {targetLevel} after {elapsedHours} hours unmitigated."
-    };
+        var scoreText = repository.SeverityTier == BaselineSeverityTier.Critical &&
+                        repository.MaxCvssScore is not >= CvssScoreCalculator.CriticalThreshold
+            ? "CRITICAL severity"
+            : repository.MaxCvssScore is { } score
+                ? $"CVSS {score.ToString("0.0", CultureInfo.InvariantCulture)}"
+                : "CRITICAL severity";
+
+        if (repository.SeverityTier == BaselineSeverityTier.Critical && targetLevel == EscalatedSeverity)
+            return $"Production baseline security findings in {repository.Repository} include a critical vulnerability ({scoreText}); escalating incident severity to {EscalatedSeverity}.";
+        if (repository.SeverityTier == BaselineSeverityTier.High && targetLevel == ElevatedSeverity)
+            return $"Production baseline security findings in {repository.Repository} include a high-severity vulnerability ({scoreText}); escalating incident severity to {ElevatedSeverity}.";
+        if (repository.SeverityTier == BaselineSeverityTier.High && targetLevel == EscalatedSeverity)
+            return $"High-severity production baseline security findings ({scoreText}) in {repository.Repository} have remained unmitigated for {elapsedHours} hours (threshold: 24 hours); escalating incident severity to {EscalatedSeverity}.";
+
+        return targetLevel switch
+        {
+            EscalatedSeverity => $"Production baseline security findings in {repository.Repository} have remained unmitigated for {elapsedHours} hours (threshold: 72 hours); escalating incident severity to {EscalatedSeverity}.",
+            ElevatedSeverity => $"Production baseline security findings in {repository.Repository} have remained unmitigated for {elapsedHours} hours (threshold: 24 hours); escalating incident severity to {ElevatedSeverity}.",
+            _ => $"Escalating incident severity for {repository.Repository} to {targetLevel} after {elapsedHours} hours unmitigated."
+        };
+    }
 
     private async Task<bool> MitigateInactiveAsync(string path, IReadOnlyList<IncidentDetails> incidents,
         Dictionary<string, Guid> links, string reason)
@@ -278,7 +324,7 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
     private static string Describe(BaselineRepository repository, AlertCenterSettings settings)
     {
         var details = string.Join('\n', repository.Projects.SelectMany(p => p.Versions.Where(v => v.Status == InventoryStatus.NonCompliant)
-            .Select(v => $"{v.Dependency.Name}@{v.Dependency.Version}: {v.Reason}")));
+            .Select(FormatVersionFinding)));
         var reports = string.Join('\n', repository.Projects.SelectMany(p => p.Reports.Select(r =>
             $"{p.DisplayName}: commit {r.Commit ?? "unknown"}; pipeline {r.Pipeline ?? "unknown"}")));
         var link = settings.PublicBaseUrl.TrimEnd('/') + "/SupplyChain?tab=projects&scope=baseline&query=" + Uri.EscapeDataString(repository.Repository);
@@ -290,5 +336,21 @@ public sealed class BaselineMonitoringService(TemplateDbContext db, CatalogInven
         var evidence = details[..Math.Min(details.Length, 1800)] + "\n\nBaseline evidence:\n" + reports[..Math.Min(reports.Length, 800)];
         var budget = 4000 - header.Length - footer.Length;
         return header + evidence[..Math.Min(evidence.Length, budget)] + footer;
+    }
+
+    private static string FormatVersionFinding(InventoryVersion version)
+    {
+        var baseLine = $"{version.Dependency.Name}@{version.Dependency.Version}: {version.Reason}";
+        var blocking = version.State?.BlockingAdvisories;
+        if (blocking == null || blocking.Count == 0) return baseLine;
+        var assessment = CvssScoreCalculator.Assess(blocking);
+        if (assessment.Tier == BaselineSeverityTier.Critical &&
+            assessment.MaxCvssScore is { } lowerScore && lowerScore < CvssScoreCalculator.CriticalThreshold)
+            return $"{baseLine} (CRITICAL; CVSS {lowerScore.ToString("0.0", CultureInfo.InvariantCulture)})";
+        if (assessment.MaxCvssScore is { } score)
+            return $"{baseLine} (CVSS {score.ToString("0.0", CultureInfo.InvariantCulture)})";
+        if (assessment.Tier == BaselineSeverityTier.Critical)
+            return $"{baseLine} (CRITICAL)";
+        return baseLine;
     }
 }

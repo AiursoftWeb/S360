@@ -710,6 +710,305 @@ public class BaselineMonitoringTests : TestBase
         await endpoint.StopAsync();
     }
 
+    private async Task<PackageVersion> SeedApprovedPackageBaselineAsync(string packageName = "Approved.Package",
+        string ecosystem = "nuget", string? source = null)
+    {
+        source ??= ecosystem == "npm" ? "https://npm.aiursoft.com" : PackageSource;
+        FreshAudit(_db);
+        var artifact = new PackageVersion
+        {
+            Ecosystem = ecosystem,
+            Name = packageName,
+            Version = "1.0.0",
+            Source = source,
+            LastCheckedAtUtc = DateTime.UtcNow.AddSeconds(-90)
+        };
+        _db.Rules.Add(new PackageRule
+        {
+            RequestedAtUtc = DateTime.UtcNow.AddDays(-1),
+            ApplicationId = null,
+            Ecosystem = ecosystem,
+            Source = source,
+            PackagePattern = artifact.Name,
+            Version = "1.*",
+            Status = RuleStatus.Approved
+        });
+        var template = Report(_repository, true, ecosystem: ecosystem);
+        _db.BuildChecks.Add(new BuildCheck
+        {
+            Project = template.Project,
+            RunId = template.RunId,
+            ScannedProjectCount = template.ScannedProjectCount,
+            ContextJson = template.ContextJson,
+            Trusted = true,
+            Commit = template.Commit,
+            Pipeline = template.Pipeline,
+            Dependencies = [new BuildCheckDependency
+            {
+                BuildCheckId = 0, PackageVersionId = 0, PackageVersion = artifact, Ecosystem = ecosystem,
+                Name = artifact.Name, Version = artifact.Version, Source = source, Trusted = true
+            }]
+        });
+        await _db.SaveChangesAsync();
+        return artifact;
+    }
+
+    [TestMethod]
+    [DataRow("CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "(CVSS 9.8)")]
+    [DataRow("CRITICAL", "(CRITICAL)")]
+    public async Task CriticalCveCreatesSev2ImmediatelyAndIncludesCvssContext(string severity, string expectedContentMarker)
+    {
+        using var scope = Server!.Services.CreateScope();
+        var artifact = await SeedApprovedPackageBaselineAsync();
+        _db.VulnerabilityMatches.Add(new VulnerabilityMatch
+        {
+            VulnerabilityId = 0,
+            PackageVersion = artifact,
+            PackageVersionId = artifact.Id,
+            Active = true,
+            Vulnerability = new Vulnerability
+            {
+                SourceId = "GHSA-crit-1",
+                Aliases = "[\"CVE-2099-9999\"]",
+                Ecosystem = "nuget",
+                PackageName = artifact.Name,
+                Severity = severity
+            }
+        });
+        await _db.SaveChangesAsync();
+
+        var client = new FakeClient();
+        var state = new BaselineMonitorState();
+        var monitoring = await Monitor(scope, client, state);
+        await monitoring.SynchronizeAsync();
+
+        Assert.HasCount(1, client.Created);
+        Assert.AreEqual("sev2", client.Created[0].Level);
+        Assert.IsEmpty(client.SeverityChanges);
+        Assert.Contains("CVE-2099-9999", client.Created[0].Content!);
+        Assert.Contains(expectedContentMarker, client.Created[0].Content!);
+        Assert.AreEqual("critical", client.Created[0].Metadata!["assessment"]!.Value<string>("severityTier"));
+        Assert.IsTrue(state.LastRun!.Succeeded);
+    }
+
+    [TestMethod]
+    public async Task HighCvssCveStartsAtSev3AndEscalatesToSev2After24Hours()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var artifact = await SeedApprovedPackageBaselineAsync();
+        _db.VulnerabilityMatches.Add(new VulnerabilityMatch
+        {
+            VulnerabilityId = 0,
+            PackageVersion = artifact,
+            PackageVersionId = artifact.Id,
+            Active = true,
+            Vulnerability = new Vulnerability
+            {
+                SourceId = "GHSA-high-1",
+                Aliases = "[\"CVE-2099-8800\"]",
+                Ecosystem = "nuget",
+                PackageName = artifact.Name,
+                Severity = "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+            }
+        });
+        await _db.SaveChangesAsync();
+
+        var client = new FakeClient();
+        var state = new BaselineMonitorState();
+        var monitoring = await Monitor(scope, client, state);
+        await monitoring.SynchronizeAsync();
+
+        Assert.HasCount(1, client.Created);
+        Assert.AreEqual("sev3", client.Items[0].Level);
+        Assert.Contains("(CVSS 8.8)", client.Created[0].Content!);
+        Assert.AreEqual("high", client.Created[0].Metadata!["assessment"]!.Value<string>("severityTier"));
+        Assert.IsEmpty(client.SeverityChanges);
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-23).AddMinutes(-50);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev3", client.Items[0].Level);
+        Assert.IsEmpty(client.SeverityChanges);
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-24).AddMinutes(-5);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev2", client.Items[0].Level);
+        Assert.HasCount(1, client.SeverityChanges);
+        StringAssert.Contains(client.SeverityChanges[0].Reason, "CVSS 8.8");
+        StringAssert.Contains(client.SeverityChanges[0].Reason, "24 hours");
+        Assert.IsTrue(state.LastRun!.Succeeded);
+    }
+
+    [TestMethod]
+    public async Task StandardCvss75DosStartsAtSev4AndFollowsFullEscalationSchedule()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var artifact = await SeedApprovedPackageBaselineAsync();
+        _db.VulnerabilityMatches.Add(new VulnerabilityMatch
+        {
+            VulnerabilityId = 0,
+            PackageVersion = artifact,
+            PackageVersionId = artifact.Id,
+            Active = true,
+            Vulnerability = new Vulnerability
+            {
+                SourceId = "GHSA-dos-75",
+                Aliases = "[\"CVE-2026-128145\"]",
+                Ecosystem = "nuget",
+                PackageName = artifact.Name,
+                Severity = "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            }
+        });
+        await _db.SaveChangesAsync();
+
+        var client = new FakeClient();
+        var monitoring = await Monitor(scope, client, new BaselineMonitorState());
+        await monitoring.SynchronizeAsync();
+
+        Assert.HasCount(1, client.Created);
+        Assert.AreEqual("sev4", client.Items[0].Level);
+        Assert.Contains("(CVSS 7.5)", client.Created[0].Content!);
+        Assert.AreEqual("standard", client.Created[0].Metadata!["assessment"]!.Value<string>("severityTier"));
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddHours(-24).AddMinutes(-5);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev3", client.Items[0].Level);
+
+        client.Items[0].OccurredAtUtc = DateTimeOffset.UtcNow.AddDays(-3).AddMinutes(-5);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev2", client.Items[0].Level);
+        Assert.HasCount(2, client.SeverityChanges);
+    }
+
+    [TestMethod]
+    public async Task NewlyDisclosedHigherTierCveImmediatelyEscalatesOpenIncidentAndNeverDowngrades()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var artifact = await SeedApprovedPackageBaselineAsync();
+        _db.VulnerabilityMatches.Add(new VulnerabilityMatch
+        {
+            VulnerabilityId = 0,
+            PackageVersion = artifact,
+            PackageVersionId = artifact.Id,
+            Active = true,
+            Vulnerability = new Vulnerability
+            {
+                SourceId = "GHSA-std-1",
+                Aliases = "[\"CVE-2099-7500\"]",
+                Ecosystem = "nuget",
+                PackageName = artifact.Name,
+                Severity = "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            }
+        });
+        await _db.SaveChangesAsync();
+
+        var client = new FakeClient();
+        var state = new BaselineMonitorState();
+        var monitoring = await Monitor(scope, client, state);
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev4", client.Items[0].Level);
+
+        // High CVE arrives within 1 hour: chains metadata patch version and immediately escalates sev4 -> sev3.
+        var highMatch = new VulnerabilityMatch
+        {
+            VulnerabilityId = 0,
+            PackageVersion = artifact,
+            PackageVersionId = artifact.Id,
+            Active = true,
+            Vulnerability = new Vulnerability
+            {
+                SourceId = "GHSA-high-2",
+                Aliases = "[\"CVE-2099-8801\"]",
+                Ecosystem = "nuget",
+                PackageName = artifact.Name,
+                Severity = "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+            }
+        };
+        _db.VulnerabilityMatches.Add(highMatch);
+        await _db.SaveChangesAsync();
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev3", client.Items[0].Level);
+        Assert.HasCount(1, client.SeverityChanges);
+        StringAssert.Contains(client.SeverityChanges[0].Reason, "CVSS 8.8");
+
+        // Critical CVE arrives: immediately escalates sev3 -> sev2.
+        var critMatch = new VulnerabilityMatch
+        {
+            VulnerabilityId = 0,
+            PackageVersion = artifact,
+            PackageVersionId = artifact.Id,
+            Active = true,
+            Vulnerability = new Vulnerability
+            {
+                SourceId = "GHSA-crit-2",
+                Aliases = "[\"CVE-2099-9801\"]",
+                Ecosystem = "nuget",
+                PackageName = artifact.Name,
+                Severity = "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+        };
+        _db.VulnerabilityMatches.Add(critMatch);
+        await _db.SaveChangesAsync();
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev2", client.Items[0].Level);
+        Assert.HasCount(2, client.SeverityChanges);
+        StringAssert.Contains(client.SeverityChanges[1].Reason, "CVSS 9.8");
+
+        // Even if Critical and High CVEs are cleared while Standard CVE remains, severity never downgrades.
+        highMatch.Active = false;
+        critMatch.Active = false;
+        await _db.SaveChangesAsync();
+        await monitoring.SynchronizeAsync();
+        Assert.AreEqual("sev2", client.Items[0].Level);
+        Assert.HasCount(2, client.SeverityChanges);
+        Assert.IsTrue(state.LastRun!.Succeeded);
+    }
+
+    [TestMethod]
+    public async Task AcceptedCriticalCveDoesNotElevateTierForOtherStandardFindings()
+    {
+        using var scope = Server!.Services.CreateScope();
+        var db = _db;
+        FreshAudit(db);
+        var template = Report(_repository, false, ecosystem: "npm");
+        var unapproved = template.Dependencies.Single();
+        var acceptedDependency = new BuildCheckDependency
+        {
+            BuildCheckId = 0, PackageVersionId = null, Name = "picomatch", Version = "4.0.7",
+            Ecosystem = "npm", Source = unapproved.Source, Trusted = true
+        };
+        db.BuildChecks.Add(new BuildCheck
+        {
+            Project = template.Project,
+            RunId = template.RunId,
+            ScannedProjectCount = template.ScannedProjectCount,
+            ContextJson = template.ContextJson,
+            Trusted = false,
+            Commit = template.Commit,
+            Pipeline = template.Pipeline,
+            Dependencies = [unapproved, acceptedDependency]
+        });
+        db.Rules.Add(new PackageRule
+        {
+            Ecosystem = "npm", PackagePattern = "picomatch", Version = "*",
+            Source = unapproved.Source, Status = RuleStatus.Approved, RequestedAtUtc = DateTime.UtcNow.AddDays(-1)
+        });
+        var advisory = RiskAcceptancePolicyTests.Advisory();
+        advisory.Severity = "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H";
+        db.Vulnerabilities.Add(advisory);
+        var acceptance = RiskAcceptancePolicyTests.Acceptance();
+        acceptance.Source = unapproved.Source;
+        db.Rules.Add(acceptance);
+        await db.SaveChangesAsync();
+
+        var client = new FakeClient();
+        var monitoring = await Monitor(scope, client, new BaselineMonitorState());
+        await monitoring.SynchronizeAsync();
+
+        Assert.HasCount(1, client.Created);
+        Assert.AreEqual("sev4", client.Created[0].Level);
+        Assert.AreEqual("standard", client.Created[0].Metadata!["assessment"]!.Value<string>("severityTier"));
+    }
+
     private sealed class FakeClient : IBaselineIncidentClient
     {
         public List<IncidentDetails> Items { get; } = [];

@@ -120,7 +120,19 @@ public class DarkModeReadabilityBrowserTests : BrowserTestBase
 
         try
         {
-            await Page.EvaluateAsync("() => fetch('/api/switch-theme', { method: 'POST', credentials: 'same-origin' })");
+            var switchStatus = await Page.EvaluateAsync<int>(
+                """
+                async () => {
+                    const res = await fetch('/api/switch-theme', {
+                        method: 'POST',
+                        credentials: 'same-origin',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ theme: 'dark' })
+                    });
+                    return res.status;
+                }
+                """);
+            Assert.AreEqual(200, switchStatus, "Expected POST /api/switch-theme to return 200 OK.");
 
             // 1. Home page dark mode readability
             await NavigateAsync("/");

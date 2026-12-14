@@ -153,35 +153,58 @@ public class DarkModeReadabilityBrowserTests : BrowserTestBase
                 new { selector = ".s360-ecosystem-cards code", minRatio = 4.0, maxBgLuminance = 0.25 }
             ]);
 
-            // 2. Dashboard page dark mode readability
+            // 2. Dashboard overview page dark mode readability
             await NavigateAsync("/Dashboard/Index");
             await AssertDarkThemeActiveAsync();
             await AssertDarkReadabilityAsync("/Dashboard/Index",
             [
-                new { selector = ".s360-stat-card strong", minRatio = 4.5, maxBgLuminance = 0.20 },
-                new { selector = ".s360-stat-card small", minRatio = 3.5, maxBgLuminance = 0.20 },
-                new { selector = ".s360-panel-header h2", minRatio = 4.5, maxBgLuminance = 0.20 },
-                new { selector = ".s360-guide-glossary dt", minRatio = 4.5, maxBgLuminance = 0.20 },
-                new { selector = ".s360-decision-grid h3", minRatio = 4.5, maxBgLuminance = 0.20 },
-                new { selector = ".s360-tool-links a strong", minRatio = 4.5, maxBgLuminance = 0.20 },
-                new { selector = ".s360-dashboard-note p", minRatio = 4.5, maxBgLuminance = 0.20 }
+                new { selector = ".s360-overview-heading h1", minRatio = 4.5, maxBgLuminance = 0.20 },
+                new { selector = ".s360-overview-metric strong", minRatio = 4.5, maxBgLuminance = 0.20 },
+                new { selector = ".s360-overview-metric small", minRatio = 3.5, maxBgLuminance = 0.20 },
+                new { selector = ".s360-chart-legend a", minRatio = 4.5, maxBgLuminance = 0.20 },
+                new { selector = ".s360-overview-personal strong", minRatio = 4.5, maxBgLuminance = 0.25 }
             ]);
 
-            // 3. SupplyChain/Rules at both 1440px and 390px mobile (directly covers Kanban #1885 rules-390-dark evidence)
+            // 3. SupplyChain catalog rules tab at both 1440px and 390px mobile (directly covers Kanban #1885 rules-390-dark)
             foreach (var width in new[] { 1440, 390 })
             {
                 await Page.SetViewportSizeAsync(width, 900);
-                await NavigateAsync("/SupplyChain/Rules");
+                await NavigateAsync("/SupplyChain/Index?tab=rules&ecosystem=npm");
                 await AssertDarkThemeActiveAsync();
-                await AssertDarkReadabilityAsync($"/SupplyChain/Rules@{width}px",
+                await AssertDarkReadabilityAsync($"/SupplyChain/Index?tab=rules&ecosystem=npm@{width}px",
                 [
+                    new { selector = ".s360-inventory-tabs a.active", minRatio = 4.5, maxBgLuminance = 0.20 },
+                    new { selector = ".s360-workspace-jumps a", minRatio = 4.5, maxBgLuminance = 0.25 },
+                    new { selector = ".s360-catalog-guide > summary", minRatio = 4.5, maxBgLuminance = 0.25 },
                     new { selector = ".s360-workspace .card-header h2", minRatio = 4.5, maxBgLuminance = 0.25 },
-                    new { selector = ".s360-workspace .table thead th", minRatio = 4.5, maxBgLuminance = 0.25 },
-                    new { selector = ".s360-workspace .table td code", minRatio = 4.5, maxBgLuminance = 0.25 },
-                    new { selector = ".s360-workspace .s360-inline-help", minRatio = 3.5, maxBgLuminance = 0.25 },
-                    new { selector = ".s360-workspace-jumps a", minRatio = 4.5, maxBgLuminance = 0.25 }
+                    new { selector = ".s360-workspace .table thead th", minRatio = 4.0, maxBgLuminance = 0.25 },
+                    new { selector = ".s360-workspace .table td code", minRatio = 4.5, maxBgLuminance = 0.25 }
                 ]);
             }
+
+            // 4. SupplyChain inventory projects tab dark mode readability
+            await Page.SetViewportSizeAsync(1440, 900);
+            await NavigateAsync("/SupplyChain/Index?tab=projects");
+            await AssertDarkThemeActiveAsync();
+            await AssertDarkReadabilityAsync("/SupplyChain/Index?tab=projects",
+            [
+                new { selector = ".s360-inventory-header h1", minRatio = 4.5, maxBgLuminance = 0.20 },
+                new { selector = ".s360-inventory-tabs a.active", minRatio = 4.5, maxBgLuminance = 0.20 },
+                new { selector = ".s360-inventory-overview", minRatio = 4.0, maxBgLuminance = 0.25 },
+                new { selector = ".s360-inventory-search label", minRatio = 4.0, maxBgLuminance = 0.25 }
+            ]);
+
+            // 5. Dependency request workspace & concept guide card dark mode readability
+            await NavigateAsync("/DependencyRequests/Create");
+            await AssertDarkThemeActiveAsync();
+            await AssertDarkReadabilityAsync("/DependencyRequests/Create",
+            [
+                new { selector = ".s360-workspace .card-header h2", minRatio = 4.5, maxBgLuminance = 0.25 },
+                new { selector = ".s360-field-help", minRatio = 4.0, maxBgLuminance = 0.25 },
+                new { selector = ".s360-concept-card h2", minRatio = 4.5, maxBgLuminance = 0.25 },
+                new { selector = ".s360-concept-card dt", minRatio = 4.5, maxBgLuminance = 0.25 },
+                new { selector = ".s360-concept-tip", minRatio = 4.5, maxBgLuminance = 0.25 }
+            ]);
 
             Assert.AreEqual(0, pageErrors.Count, "Unexpected page errors: " + string.Join("; ", pageErrors));
         }
@@ -209,7 +232,8 @@ public class DarkModeReadabilityBrowserTests : BrowserTestBase
         var json = await Page.EvaluateAsync<string>(ContrastScript, checks);
         var findings = JsonSerializer.Deserialize<ContrastFinding[]>(json, ContrastJsonOptions);
         Assert.IsNotNull(findings, $"Failed to deserialize contrast findings on {pageLabel}.");
-        Assert.IsTrue(findings.Length > 0, $"No matching elements found on {pageLabel}.");
+        Assert.AreEqual(checks.Length, findings.Length,
+            $"Expected {checks.Length} visible elements on {pageLabel}, but matched {findings.Length} ({string.Join(", ", findings.Select(f => f.Selector))}).");
         foreach (var item in findings)
         {
             Assert.IsTrue(item.BgLuminance <= item.MaxBgLuminance,

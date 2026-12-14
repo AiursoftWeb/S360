@@ -142,10 +142,11 @@ public class ViewModelArgsInjector(
         HttpContext context,
         UiStackLayoutViewModel toInject)
     {
+        var preferDarkTheme = context.Request.Cookies[ThemeController.ThemeCookieKey] == true.ToString();
         toInject.PageTitle = localizer[toInject.PageTitle ?? "View"];
         toInject.AppName = globalSettingsService.GetSettingValueAsync(SettingsMap.ProjectName).GetAwaiter().GetResult();
-        toInject.Theme = UiTheme.Light;
-        toInject.SidebarTheme = UiSidebarTheme.Default;
+        toInject.Theme = preferDarkTheme ? UiTheme.Dark : UiTheme.Light;
+        toInject.SidebarTheme = preferDarkTheme ? UiSidebarTheme.Dark : UiSidebarTheme.Default;
         toInject.Layout = UiLayout.Fluid;
         toInject.ContentNoPadding = true;
     }

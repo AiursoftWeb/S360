@@ -1,3 +1,4 @@
+using System.Text.Json;
 using System.Text.RegularExpressions;
 using Aiursoft.S360.Entities;
 using Microsoft.EntityFrameworkCore;
@@ -75,9 +76,14 @@ public class DarkModeReadabilityBrowserTests : BrowserTestBase
                     bg: `rgb(${Math.round(bg[0])},${Math.round(bg[1])},${Math.round(bg[2])})`
                 });
             }
-            return findings;
+            return JSON.stringify(findings);
         }
         """;
+
+    private static readonly JsonSerializerOptions ContrastJsonOptions = new()
+    {
+        PropertyNameCaseInsensitive = true
+    };
 
     private sealed record ContrastFinding(
         string Selector,
@@ -200,7 +206,9 @@ public class DarkModeReadabilityBrowserTests : BrowserTestBase
 
     private async Task AssertDarkReadabilityAsync(string pageLabel, object[] checks)
     {
-        var findings = await Page.EvaluateAsync<ContrastFinding[]>(ContrastScript, checks);
+        var json = await Page.EvaluateAsync<string>(ContrastScript, checks);
+        var findings = JsonSerializer.Deserialize<ContrastFinding[]>(json, ContrastJsonOptions);
+        Assert.IsNotNull(findings, $"Failed to deserialize contrast findings on {pageLabel}.");
         Assert.IsTrue(findings.Length > 0, $"No matching elements found on {pageLabel}.");
         foreach (var item in findings)
         {

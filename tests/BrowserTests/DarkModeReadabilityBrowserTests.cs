@@ -114,8 +114,8 @@ public class DarkModeReadabilityBrowserTests : BrowserTestBase
                 Status = RuleStatus.Approved,
                 Ecosystem = "npm",
                 PackagePattern = "reveal.js",
-                Version = "^6.0.2",
-                Source = "https://registry.npmjs.org/",
+                Version = "6.0.2",
+                Source = "https://npm.aiursoft.com",
                 Justification = "Dark mode contrast verification rule",
                 RequestedByUserId = admin.Id
             };

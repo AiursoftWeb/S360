@@ -233,6 +233,8 @@ The Docker image copies this file to `/data/appsettings.json` on its first start
   "SupplyChain": {
     // Shared per-instance OSV request spacing, including retries (100-60000 ms).
     "OsvRequestIntervalMilliseconds": 500,
+    // Days to keep historical build checks beyond each project's latest complete baseline. Set to 0 to disable pruning.
+    "BuildCheckRetentionDays": 30,
     // Employee resolution is restricted to these administrator-configured sources.
     "NuGetSources": ["https://nuget.aiursoft.com/v3/index.json"],
     "NpmSources": ["https://npm.aiursoft.com"],
@@ -301,7 +303,9 @@ The Docker image copies this file to `/data/appsettings.json` on its first start
       // Minimum level for application logs. Typical values: Debug, Information, Warning, Error, or None.
       "Default": "Information",
       // Separate minimum level for ASP.NET Core framework logs; Warning reduces routine request noise.
-      "Microsoft.AspNetCore": "Warning"
+      "Microsoft.AspNetCore": "Warning",
+      // Suppress routine EF Core SQL command logs to avoid log I/O bloat under load.
+      "Microsoft.EntityFrameworkCore.Database.Command": "Warning"
     },
     "Clickhouse": {
       // False: do not send logs to ClickHouse. True: create TableName at startup and send logs in batches.

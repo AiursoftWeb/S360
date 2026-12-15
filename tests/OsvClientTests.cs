@@ -283,6 +283,44 @@ public class OsvClientTests
             [("npm", "sample", "1.0.0")], new Dictionary<(string, string), List<OsvAdvisory>>()));
     }
 
+    [TestMethod]
+    public async Task NanosecondModifiedTimestampNormalizesToMicrosecondAndHitsCache()
+    {
+        var detailFetches = 0;
+        using var http = new HttpClient(new CallbackHandler(request =>
+        {
+            if (request.Method == HttpMethod.Get)
+            {
+                detailFetches++;
+                return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)
+                {
+                    Content = new StringContent("""{"id":"GHSA-68w7-72jg-6qpp","modified":"2026-09-10T03:50:10.202208758Z","affected":[]}""")
+                });
+            }
+            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK)
+            {
+                Content = new StringContent("""{"results":[{"vulns":[{"id":"GHSA-68w7-72jg-6qpp","modified":"2026-09-10T03:50:10.202208758Z"}]}]}""")
+            });
+        }));
+
+        // Simulate MySQL DATETIME(6) reading back the same advisory truncated to microsecond precision and Unspecified kind.
+        var storedInMySql = new DateTime(2026, 9, 10, 3, 50, 10, 202, 208, DateTimeKind.Unspecified);
+        var normalized = OsvAdvisory.NormalizeTimestamp(storedInMySql);
+        Assert.AreEqual(DateTimeKind.Utc, normalized.Kind);
+        Assert.AreEqual(0, normalized.Ticks % TimeSpan.TicksPerMicrosecond);
+
+        var known = new Dictionary<(string, string), List<OsvAdvisory>>
+        {
+            [("nuget", "NuGet.Packaging")] = [new OsvAdvisory("GHSA-68w7-72jg-6qpp", [], "", "", normalized, false, "[]")]
+        };
+
+        var result = await new OsvClient(http).QueryPackagesAsync([("nuget", "NuGet.Packaging")], known);
+
+        Assert.AreEqual(0, detailFetches, "Cached advisory with matching microsecond timestamp must not be re-fetched.");
+        Assert.HasCount(1, result[("nuget", "NuGet.Packaging")]);
+        Assert.AreEqual(normalized, result[("nuget", "NuGet.Packaging")][0].ModifiedAtUtc);
+    }
+
     private sealed class VersionedAdvisoryHandler : HttpMessageHandler
     {
         public bool QueriedExpectedVersion { get; private set; }

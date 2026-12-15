@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Kontrollera ett specifikt paket mot reglerna</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Välj den konfigurerade interna paketsregistret för detta ekosystem. Ange inte publika upströmsregister (såsom api.nuget.org eller registry.npmjs.org) eller uttjänta legacy-värdar; interna register speglar från upströms automatiskt.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Katalog över beroenden</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Återkalla</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Reglerna matchar den exakta interna registrikällan som är konfigurerad för detta ekosystem.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Leverantörens namn</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Den godkända interna registrets URL är en del av regeln. Använd inte publika uppströmsregistrar; interna registrar speglar automatiskt från uppströms.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Den godkända registeradressen ingår i regeln. Samma paket från en annan källa omfattas inte.</value>

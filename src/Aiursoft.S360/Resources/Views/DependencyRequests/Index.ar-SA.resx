@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>بعد اكتمال المعالجة، تواصل مع أي من المراجعين أدناه لموافقة على طلبك.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>اختر دائمًا سجل الحزم الداخلي للشركة (مثل Nupkg لـ NuGet أو Nopkg لـ npm). لا تُستخدم سجلات المنبع العامة أو مضيفات الجيل القديم المتقاعدة للامتثال بالبناء لأن السجلات الداخلية تُعكس من المنبع تلقائيًا.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>تُفيد CI بالإصدارات التي تم اختيارها لكل عملية بناء. تحتوي هذه الطلبات فقط على الحزم المدخلة أعلاه.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>اختر مستودع الحزم للبيئة المحددة. يُعد المصدر جزءًا من أدلة المراجعة.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>اختر سجل الحزم الداخلي المُهيأ لهذا النظام البيئي. لا تستخدم سجلات الأوفستريم العامة (مثل api.nuget.org أو registry.npmjs.org) أو مضيفات الأجيال السابقة المتقاعدة؛ حيث تنسخ سجلات الحزم الداخلية تلقائيًا من الأوفستريم.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>تاريخ الإنشاء</value>

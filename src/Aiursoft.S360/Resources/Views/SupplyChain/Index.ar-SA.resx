@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>تحقّق من حزمة محددة وفقًا للقواعد</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>اختر مستودع الحزم الداخلي المُهيأ لهذا النظام البيئي. لا تدخل مستودعات العلوية العامة (مثل api.nuget.org أو registry.npmjs.org) أو مضيفات التراثية المتقاعدة؛ فمستودعات الداخلية تُعكس من العلوية تلقائيًا.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>فهرس التبعيات</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>إلغاء</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>تطابق القواعد مع مصدر السجل الداخلي الدقيق المُهيأ لهذا النظام البيئي.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>اسم المورّد</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>عنوان URL للسجل الداخلي المعتمد جزء من القاعدة. لا تستخدم سجلات المصدر العلوي العامة؛ حيث تعكس السجلات الداخلية من المصدر العلوي تلقائيًا.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>عنوان URL لمستودع الحزم المعتمد جزء من القاعدة. ولا يشمل ذلك الحزمة نفسها إذا كانت من مصدر مختلف.</value>

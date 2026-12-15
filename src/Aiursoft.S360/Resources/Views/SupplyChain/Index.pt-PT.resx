@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Verificar um pacote específico face às regras</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Selecione o repositório interno de pacotes configurado para este ecossistema. Não introduza repositórios públicos upstream (como api.nuget.org ou registry.npmjs.org) nem hosts legados descontinuados; os repositórios internos espelham automaticamente a partir do upstream.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Catálogo de dependências</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Revogar</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>As regras correspondem à fonte interna do registo exata configurada para este ecossistema.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Nome do fornecedor</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>O URL do registo interno aprovado faz parte da regra. Não utilize registos públicos a montante; os registos internos espelham automaticamente a partir da montante.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>O URL do registo aprovado faz parte da regra. O mesmo pacote proveniente de uma fonte diferente não está abrangido.</value>

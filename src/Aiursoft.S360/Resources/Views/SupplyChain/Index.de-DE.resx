@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Ein konkretes Paket anhand von Regeln überprüfen</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Wählen Sie das konfigurierte interne Paketregister für dieses Ökosystem. Geben Sie keine öffentlichen Upstream-Register (wie api.nuget.org oder registry.npmjs.org) oder außer Kraft gesetzte Legacy-Hosts ein; interne Register spiegeln automatisch von Upstream.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Abhängigkeitskatalog</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Widerrufen</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Regeln entsprechen der exakten internen Registry-Quelle, die für dieses Ökosystem konfiguriert ist.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Name des Anbieters</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Die genehmigte interne Registry-URL ist Teil der Regel. Verwenden Sie keine öffentlichen Upstream-Registries; interne Registries spiegeln automatisch von Upstream.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Die genehmigte Registry-URL ist Bestandteil der Regel. Dasselbe Paket aus einer anderen Quelle ist nicht abgedeckt.</value>

@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Após a conclusão da resolução, entre em contato com qualquer revisor abaixo para aprovar sua solicitação.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Sempre escolha o registro interno de pacotes da empresa (como Nupkg para NuGet ou Nopkg para npm). Registros públicos upstream e hosts legados descontinuados não são usados para conformidade de build, pois os registros internos espelham automaticamente do upstream.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>O CI relata quais versões foram selecionadas para cada build. Esta solicitação contém apenas os pacotes inseridos acima.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Escolha um registro para o ecossistema selecionado. A origem faz parte das evidências da análise.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Selecione o repositório interno de pacotes configurado para este ecossistema. Não utilize repositórios públicos upstream (como api.nuget.org ou registry.npmjs.org) nem hosts legados descontinuados; os repositórios internos espelham automaticamente a partir dos upstreams.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Criado</value>

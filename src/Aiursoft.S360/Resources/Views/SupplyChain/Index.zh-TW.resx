@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>檢查特定套件是否符合規則</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>請選擇為此生態系統設定的內部套件註冊表。請勿輸入公開的上游註冊表（例如 api.nuget.org 或 registry.npmjs.org）或已退役的舊版主機；內部註冊表會自動從上游同步。</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>相依套件目錄</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>撤銷</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>規則會比對為此生態系統設定的精確內部登錄來源。</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>供應商名稱</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>已核准的內部登錄檔 URL 是規則的一部分。請勿使用公開的上游登錄檔；內部登錄檔會自動從上游鏡像。</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>核准的登錄檔 URL 是規則的一部分。相同套件若來自不同來源，則不適用此規則。</value>

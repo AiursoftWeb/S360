@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Una vez completada la resolución, contacte a cualquier revisor de la lista inferior para que apruebe su solicitud.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Seleccione siempre el registro interno de paquetes de la empresa (como Nupkg para NuGet o Nopkg para npm). Los registros públicos upstream y los hosts legados retirados no se utilizan para el cumplimiento de la compilación, ya que los registros internos se replican automáticamente desde upstream.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI informa qué versiones se seleccionaron para cada compilación. Esta solicitud contiene solo los paquetes introducidos arriba.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Elige un registro para el ecosistema seleccionado. El origen forma parte de las pruebas de revisión.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Seleccione el registro interno de paquetes configurado para este ecosistema. No utilice registros públicos aguas arriba (como api.nuget.org o registry.npmjs.org) ni hosts heredados retirados; los registros internos se sincronizan automáticamente desde el origen.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Creada</value>

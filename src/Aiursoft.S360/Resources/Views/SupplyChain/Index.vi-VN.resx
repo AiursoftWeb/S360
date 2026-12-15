@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Kiểm tra một gói cụ thể theo các quy tắc</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Chọn kho lưu trữ gói nội bộ đã cấu hình cho hệ sinh thái này. Không nhập các kho lưu trữ upstream công khai (chẳng hạn như api.nuget.org hoặc registry.npmjs.org) hoặc các máy chủ legacy đã ngừng sử dụng; các kho lưu trữ nội bộ sẽ tự động đồng bộ từ upstream.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Danh mục thư viện phụ thuộc</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Thu hồi</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Các quy tắc khớp với nguồn registry nội bộ chính xác được cấu hình cho hệ sinh thái này.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Tên nhà cung cấp</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>URL của registry nội bộ đã được phê duyệt là một phần của quy tắc. Không sử dụng các registry upstream công khai; các registry nội bộ tự động đồng bộ hóa từ upstream.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>URL của kho lưu trữ được phê duyệt là một phần của quy tắc. Gói tương tự từ một nguồn khác không nằm trong phạm vi áp dụng.</value>

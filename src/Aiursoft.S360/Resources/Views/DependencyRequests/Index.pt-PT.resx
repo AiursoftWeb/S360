@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Após a conclusão da resolução, contacte qualquer um dos revisores abaixo para aprovar o seu pedido.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Escolha sempre o registo interno de pacotes da empresa (como Nupkg para NuGet ou Nopkg para npm). Os registos públicos de origem e os anfitriões legados descontinuados não são utilizados para a conformidade de compilação, porque os registos internos espelham automaticamente a partir da origem.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>A CI relata quais versões foram selecionadas para cada compilação. Esta solicitação contém apenas os pacotes inseridos acima.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Escolha um registo para o ecossistema selecionado. A origem faz parte das evidências da análise.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Escolha o registo interno de pacotes configurado para este ecossistema. Não utilize registos públicos de montante (como api.nuget.org ou registry.npmjs.org) nem hosts legados descontinuados; os registos internos espelham automaticamente a partir do montante.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Criado</value>

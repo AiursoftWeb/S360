@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>După finalizarea rezolvării, contactați orice evaluator de mai jos pentru a aproba solicitarea dumneavoastră.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Alegeți întotdeauna registrul intern de pachete al companiei (de exemplu, Nupkg pentru NuGet sau Nopkg pentru npm). Registrurile publice upstream și găzduirile legacy retrase nu sunt folosite pentru conformitatea build-ului, deoarece registrurile interne oglindesc automat din upstream.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI raportează ce versiuni au fost selectate pentru fiecare build. Această cerere conține doar pachetele introduse mai sus.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Alegeți un registru pentru ecosistemul selectat. Sursa face parte din dovezile analizate.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Alegeți registrul intern de pachete configurat pentru acest ecosistem. Nu folosiți registre publice upstream (cum ar fi api.nuget.org sau registry.npmjs.org) sau găzduitori legacy retrase; registrele interne se oglindește automat de la upstream.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Creat</value>

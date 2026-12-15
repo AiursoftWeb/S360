@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>解析完成後，請聯絡以下任一審查員以核准您的請求。</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>請一律選擇公司內部套件註冊表（例如 NuGet 的 Nupkg 或 npm 的 Nopkg）。公開的上游註冊表及已退役的傳統主機不適用於建置合規性檢查，因為內部註冊表會自動從上游鏡像。</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI 會報告每次建置所選取的版本。此請求僅包含上方輸入的套件。</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>請為所選的生態系選擇套件登錄檔。來源是審查佐證的一部分。</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>請選擇此生態系統已設定的內部套件登錄伺服器。請勿使用公開的上游登錄伺服器（例如 api.nuget.org 或 registry.npmjs.org）或已退役的傳統主機；內部登錄伺服器會自動從上游同步。</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>建立時間</value>

@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>해결이 완료된 후, 아래 검토자 중 한 명에게 연락하여 요청을 승인받으세요.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>회사 내부 패키지 레지스트리(NuGet의 경우 Nupkg, npm의 경우 Nopkg 등)를 항상 선택하세요. 내부 레지스트리가 업스트림에서 자동으로 미러링하기 때문에 공개 업스트림 레지스트리와 폐지된 레거시 호스트는 빌드 준수에 사용되지 않습니다.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI는 각 빌드에서 선택된 버전을 보고합니다. 이 요청에는 위에 입력된 패키지만 포함됩니다.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>선택한 생태계에 사용할 레지스트리를 선택하세요. 소스는 검토 증거의 일부입니다.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>해당 생태계에 구성된 내부 패키지 레지스트리를 선택하세요. 공개된 상류 레지스트리(예: api.nuget.org 또는 registry.npmjs.org)나 폐지된 레거시 호스트를 사용하지 마세요. 내부 레지스트리는 자동으로 상류에서 미러링됩니다.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>생성일</value>

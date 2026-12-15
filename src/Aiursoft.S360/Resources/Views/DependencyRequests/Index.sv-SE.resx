@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>När åtgärdandet är slutfört, kontakta en av granskarna nedan för att godkänna din begäran.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Välj alltid företagets interna paketregister (t.ex. Nupkg för NuGet eller Nopkg för npm). Offentliga upstream-registrar och avstängda äldre värdar används inte för byggkompatibilitet eftersom interna register automatiskt speglar från upstream.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI-rapporterar vilka versioner som valts för varje build. Denna begäran innehåller endast paketen som angavs ovan.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Välj ett register för det valda ekosystemet. Källan ingår i granskningsunderlaget.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Välj den konfigurerade interna paketregistret för detta ekosystem. Använd inte publika uppströmsregistret (såsom api.nuget.org eller registry.npmjs.org) eller uttjänta äldre värdar; interna registret speglar automatiskt från uppströms.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Skapad</value>

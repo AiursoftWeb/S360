@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>नियमों के अनुसार किसी विशिष्ट पैकेज की जाँच करें</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>इस इकोसिस्टम के लिए कॉन्फ़िगर किया गया आंतरिक पैकेज रजिस्ट्री चुनें। सार्वजनिक अपस्ट्रीम रजिस्ट्री (जैसे api.nuget.org या registry.npmjs.org) या रिटायर्ड लीगसी होस्ट न दर्ज करें; आंतरिक रजिस्ट्री अपस्ट्रीम से स्वतः मिरर करती हैं।</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>निर्भरता सूची</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>रद्द करें</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>नियम इस पारिस्थितिकी तंत्र के लिए 구성된 आंतरिक रजिस्ट्री स्रोत से पूरी तरह मेल खाते हैं।</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>आपूर्तिकर्ता का नाम</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>स्वीकृत आंतरिक रजिस्ट्री URL नियम का हिस्सा है। सार्वजनिक अपस्ट्रीम रजिस्ट्री का उपयोग न करें; आंतरिक रजिस्ट्री अपस्ट्रीम से स्वतः मिरर करती हैं।</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>स्वीकृत रजिस्ट्री URL इस नियम का हिस्सा है। अलग स्रोत से मिला वही पैकेज इस नियम के दायरे में नहीं आता।</value>

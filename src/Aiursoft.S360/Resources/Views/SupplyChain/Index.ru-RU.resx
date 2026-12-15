@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Проверить конкретный пакет на соответствие правилам</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Выберите настроенный внутренний реестр пакетов для этой экосистемы. Не вводите публичные вышестоящие реестры (такие как api.nuget.org или registry.npmjs.org) или устаревшие хосты; внутренние реестры автоматически зеркалируют данные из вышестоящих источников.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Каталог зависимостей</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Отозвать</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Правила соответствуют точному внутреннему источнику реестра, настроенному для этой экосистемы.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Название поставщика</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>URL утверждённого внутреннего реестра является частью правила. Не используйте публичные исходные реестры; внутренние реестры автоматически зеркалят данные из исходных.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Одобренный URL реестра является частью правила. Это правило не распространяется на тот же пакет из другого источника.</value>

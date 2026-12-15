@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>После завершения разрешения обратитесь к любому из перечисленных ниже рецензентов для утверждения вашего запроса.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Всегда выбирайте внутренний реестр пакетов компании (например, Nupkg для NuGet или Nopkg для npm). Публичные вышестоящие реестры и выведенные из эксплуатации устаревшие хосты не используются для соответствия требованиям сборки, поскольку внутренние реестры автоматически дублируют содержимое из вышестоящих источников.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI сообщает, какие версии были выбраны для каждой сборки. Этот запрос содержит только пакеты, введённые выше.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Выберите реестр для выбранной экосистемы. Источник является частью материалов проверки.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Выберите настроенный внутренний реестр пакетов для этой экосистемы. Не используйте публичные исходные реестры (такие как api.nuget.org или registry.npmjs.org) или устаревшие хосты; внутренние реестры автоматически зеркалят данные из исходных.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Создано</value>

@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Once resolution is complete, contact any of the reviewers below to approve your request.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Always choose the company&apos;s internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI reports which versions were selected for each build. This request contains only the packages entered above.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Choose a registry for the selected ecosystem. The source is part of the review evidence.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Select the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Created</value>

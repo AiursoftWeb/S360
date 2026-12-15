@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Sprawdź konkretny pakiet pod kątem zgodności z regułami</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Wybierz skonfigurowany wewnętrzny rejestr pakietów dla tego ekosystemu. Nie wpisuj publicznych rejestrów nadrzędnych (takich jak api.nuget.org lub registry.npmjs.org) ani wycofanych starszych hostów; rejestry wewnętrzne automatycznie lustrują rejestry nadrzędne.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Katalog zależności</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Cofnij</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Zasady dopasowują dokładne wewnętrzne źródło rejestru skonfigurowane dla tego ekosystemu.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Nazwa dostawcy</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Zatwierdzony adres URL wewnętrznego rejestru jest częścią reguły. Nie używaj publicznych rejestrów nadrzędnych; wewnętrzne rejestry automatycznie lustrują je z rejestrów nadrzędnych.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Zatwierdzony adres URL rejestru jest częścią reguły. Ta sama paczka z innego źródła nie jest nią objęta.</value>

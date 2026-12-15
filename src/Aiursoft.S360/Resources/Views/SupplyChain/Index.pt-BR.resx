@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Verificar um pacote específico de acordo com as regras</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Selecione o registro interno de pacotes configurado para este ecossistema. Não insira registros públicos de origem (como api.nuget.org ou registry.npmjs.org) nem hosts legados descontinuados; os registros internos espelham a origem automaticamente.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Catálogo de dependências</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Revogar</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>As regras correspondem à fonte exata do registro interno configurada para este ecossistema.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Nome do fornecedor</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>A URL do repositório interno aprovado faz parte da regra. Não use repositórios upstream públicos; os repositórios internos espelham automaticamente a partir do upstream.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>A URL do registro aprovado faz parte da regra. O mesmo pacote de outra origem não está coberto.</value>

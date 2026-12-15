@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Periksa paket tertentu berdasarkan aturan</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Pilih registri paket internal yang dikonfigurasi untuk ekosistem ini. Jangan masukkan registri upstream publik (seperti api.nuget.org atau registry.npmjs.org) atau host legacy yang sudah tidak digunakan; registri internal menyalin dari upstream secara otomatis.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Katalog dependensi</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Cabut</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Aturan mencocokkan sumber registry internal yang tepat yang dikonfigurasi untuk ekosistem ini.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Nama pemasok</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>URL registri internal yang disetujui merupakan bagian dari aturan. Jangan gunakan registri upstream publik; registri internal mencerminkan dari upstream secara otomatis.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>URL registri yang disetujui merupakan bagian dari aturan. Paket yang sama dari sumber berbeda tidak tercakup.</value>

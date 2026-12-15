@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Setelah resolusi selesai, hubungi peninjau mana pun di bawah ini untuk menyetujui permintaan Anda.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Selalu pilih registry paket internal perusahaan (seperti Nupkg untuk NuGet atau Nopkg untuk npm). Registry upstream publik dan host legacy yang sudah tidak digunakan tidak dipakai untuk kepatuhan build karena registry internal memirror dari upstream secara otomatis.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI melaporkan versi mana yang dipilih untuk setiap build. Permintaan ini hanya berisi paket-paket yang dimasukkan di atas.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Pilih registri untuk ekosistem yang dipilih. Sumber ini merupakan bagian dari bukti peninjauan.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Pilih registri paket internal yang dikonfigurasi untuk ekosistem ini. Jangan gunakan registri upstream publik (seperti api.nuget.org atau registry.npmjs.org) atau host legacy yang telah dihentikan; registri internal menyalin dari upstream secara otomatis.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Dibuat</value>

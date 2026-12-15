@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Έλεγχος συγκεκριμένου πακέτου βάσει κανόνων</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Επιλέξτε το ρυθμισμένο εσωτερικό μητρώο πακέτων για αυτό το οικοσύστημα. Μην εισάγετε δημόσια ανώτερα μητρώα (όπως api.nuget.org ή registry.npmjs.org) ή παλιά κληρονομικά hosts· τα εσωτερικά μητρώα καθρέφτη από τα ανώτερα αυτόματα.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Κατάλογος εξαρτήσεων</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Ανάκληση</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Οι κανόνες ταιριάζουν με την ακριβή εσωτερική πηγή καταλόγου που έχει ρυθμιστεί για αυτό το οικοσύστημα.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Όνομα προμηθευτή</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Το одобрено URL εσωτερικού καταλόγου είναι μέρος του κανόνα. Μην χρησιμοποιείτε δημόσιους καταλόγους προέλευσης· οι εσωτερικοί κατάλογοι αναπαραγούν αυτόματα από την προέλευση.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Η εγκεκριμένη διεύθυνση URL του μητρώου αποτελεί μέρος του κανόνα. Το ίδιο πακέτο από διαφορετική πηγή δεν καλύπτεται.</value>

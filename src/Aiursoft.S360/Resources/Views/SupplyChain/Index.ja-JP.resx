@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>具体的なパッケージがルールに適合するか確認</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>このエコシステム用に設定された内部パッケージレジストリを選択してください。パブリックなアップストリームレジストリ（api.nuget.org や registry.npmjs.org など）や、廃止されたレガシーホストを入力しないでください。内部レジストリは自動的にアップストリームからミラーリングされます。</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>依存関係カタログ</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>無効化</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>ルールは、このエコシステムに設定された正確な内部レジストリソースに一致します。</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>サプライヤー名</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>承認済みの内部レジストリURLはルールの一部です。パブリックなアップストリームレジストリは使用しないでください。内部レジストリは自動的にアップストリームからミラーリングされます。</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>承認済みのレジストリ URL はルールの一部です。同じパッケージでも、別のソースから取得したものは対象外です。</value>

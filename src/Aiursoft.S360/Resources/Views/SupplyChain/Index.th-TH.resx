@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>ตรวจสอบแพ็กเกจที่ระบุว่าตรงตามกฎหรือไม่</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>เลือกเรจิสทรีแพ็กเกจภายในที่กำหนดไว้สำหรับระบบนิเวศนี้ อย่ากรอกเรจิสทรีอัปสตรีมสาธารณะ (เช่น api.nuget.org หรือ registry.npmjs.org) หรือโฮสต์รุ่นเก่าที่เลิกใช้แล้ว; เรจิสทรีภายในจะคัดลอกข้อมูลจากอัปสตรีมโดยอัตโนมัติ</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>แค็ตตาล็อกการพึ่งพา</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>เพิกถอน</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>กฎจะจับคู่กับแหล่ง registry ภายในที่ถูกต้องตามที่กำหนดไว้สำหรับระบบนิเวศนี้</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>ชื่อซัพพลายเออร์</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>URL ของ internal registry ที่ได้รับการอนุมัติเป็นส่วนหนึ่งของกฎ อย่าใช้ public upstream registries; internal registries จะ mirror จาก upstream โดยอัตโนมัติ</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>URL ของรีจิสทรีที่ได้รับอนุมัติเป็นส่วนหนึ่งของกฎนี้ แพ็กเกจเดียวกันจากแหล่งอื่นจะไม่อยู่ภายใต้กฎนี้</value>

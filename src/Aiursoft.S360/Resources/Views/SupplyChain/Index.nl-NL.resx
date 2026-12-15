@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Controleer een specifiek pakket aan de hand van regels</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Kies de geconfigureerde interne pakketregistratie voor dit ecosysteem. Voer geen openbare upstream-registraties in (zoals api.nuget.org of registry.npmjs.org) of afgeschafte legacy-hosts; interne registraties spiegelen automatisch vanuit upstream.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Afhankelijkhedencatalogus</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Intrekken</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Regels matchen de exacte interne registratiebron die voor dit ecosysteem is geconfigureerd.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Naam van de leverancier</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>De goedgekeurde interne registry-URL is onderdeel van de regel. Gebruik geen publieke upstream-registries; interne registries spiegelen automatisch vanuit upstream.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>De goedgekeurde register-URL maakt deel uit van de regel. Hetzelfde pakket van een andere bron valt hier niet onder.</value>

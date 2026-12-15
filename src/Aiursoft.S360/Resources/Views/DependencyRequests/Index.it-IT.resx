@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Dopo il completamento della risoluzione, contattare uno dei revisori sottostanti per approvare la richiesta.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Scegli sempre il registro dei pacchetti interno dell&apos;azienda (ad esempio Nupkg per NuGet o Nopkg per npm). I registri pubblici upstream e gli host legacy dismessi non vengono utilizzati per la conformità alla compilazione, poiché i registri interni specchiano automaticamente da upstream.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI riporta quali versioni sono state selezionate per ogni build. Questa richiesta contiene solo i pacchetti inseriti sopra.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Scegli un registro per l&apos;ecosistema selezionato. La fonte fa parte delle evidenze della revisione.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Seleziona il registro di pacchetti interno configurato per questo ecosistema. Non utilizzare registri upstream pubblici (come api.nuget.org o registry.npmjs.org) né host legacy dismessi; i registri interni creano automaticamente lo specchio da upstream.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Creato</value>

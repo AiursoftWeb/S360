@@ -63,6 +63,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Provjerite konkretni paket prema pravilima</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Odaberite konfigurirani interni registar paketa za ovaj ekosustav. Ne unosite javne upstream registre (poput api.nuget.org ili registry.npmjs.org) ni povučene legacy hostove; interni registri automatski zrcalje s upstream izvora.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Katalog ovisnosti</value>
   </data>
@@ -177,6 +180,9 @@
   <data name="Review legacy rules" xml:space="preserve">
     <value>Pregledajte zastarjele pravila</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Pravila podudaraju točan izvor internog registra konfiguriranog za ovaj ekosustav.</value>
+  </data>
   <data name="Search" xml:space="preserve">
     <value>Pretraži</value>
   </data>
@@ -185,6 +191,9 @@
   </data>
   <data name="Source" xml:space="preserve">
     <value>Izvor</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Odobrena URL adresa internog registra dio je pravila. Ne koristite javne upstream registre; interni registri automatski ogledaju iz upstream izvora.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Odobreni URL registra dio je pravila. Ista paketa iz drugog izvora nije obuhvaćena.</value>

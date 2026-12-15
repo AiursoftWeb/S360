@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Nakon završetka rješavanja, kontaktirajte bilo kojeg preglednika navedenog ispod kako biste odobrili svoj zahtjev.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Uvijek odaberite internu registarsku bazu paketa tvrtke (npr. Nupkg za NuGet ili Nopkg za npm). Javne registarske baze u gornjoj struji i povučeni nasljeđeni domaćini ne koriste se za usklađenost s izgradnjom jer interne registarske baze automatski zrcalje sadržaj iz gornje struje.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI izvještava koje su verzije odabrane za svaku izgradnju. Ova zahtjev sadrži samo pakete unesene gore.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Odaberite registar za odabrani ekosustav. Izvor je dio dokaza za pregled.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Odaberite konfigurirani intern registar paketa za ovaj ekosustav. Ne koristite javne izvorne registre (poput api.nuget.org ili registry.npmjs.org) niti povučene zastarjele domene; interni registri automatski odražavaju izvorne registre.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Kreirano</value>

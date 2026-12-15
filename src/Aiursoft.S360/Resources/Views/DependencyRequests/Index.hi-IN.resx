@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>समाधान पूरा होने के बाद, अपनी अनुरोध को स्वीकृत करने के लिए नीचे दिए गए किसी भी समीक्षक से संपर्क करें।</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>हमेशा कंपनी के आंतरिक पैकेज रजिस्ट्री (जैसे NuGet के लिए Nupkg या npm के लिए Nopkg) का चयन करें। बिल्ड अनुपालन के लिए सार्वजनिक अपस्ट्रीम रजिस्ट्री और रिटायर्ड लीगसी होस्ट का उपयोग नहीं किया जाता है, क्योंकि आंतरिक रजिस्ट्री स्वतः अपस्ट्रीम से मिरर करती हैं।</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI रिपोर्ट करता है कि प्रत्येक बिल्ड के लिए कौन-कौन से संस्करण चुने गए थे। इस अनुरोध में केवल ऊपर दर्ज किए गए पैकेज शामिल हैं।</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>चयनित इकोसिस्टम के लिए एक रजिस्ट्री चुनें। स्रोत समीक्षा के साक्ष्य का हिस्सा है।</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>इस इकोसिस्टम के लिए 구성된 आंतरिक पैकेज रजिस्ट्री का चयन करें। सार्वजनिक अपस्ट्रीम रजिस्ट्री (जैसे api.nuget.org या registry.npmjs.org) या बंद हो चुके पुराने होस्ट का उपयोग न करें; आंतरिक रजिस्ट्री स्वतः अपस्ट्रीम से मिरर करती हैं।</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>निर्मित</value>

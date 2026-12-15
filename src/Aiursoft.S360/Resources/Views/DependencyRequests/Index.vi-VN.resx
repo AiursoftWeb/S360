@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Sau khi giải quyết hoàn tất, hãy liên hệ với bất kỳ người xem xét nào bên dưới để phê duyệt yêu cầu của bạn.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Luôn luôn chọn registry gói nội bộ của công ty (chẳng hạn như Nupkg cho NuGet hoặc Nopkg cho npm). Các registry thượng nguồn công khai và các máy chủ cũ đã ngừng sử dụng không được dùng cho sự tuân thủ xây dựng vì các registry nội bộ tự động đồng bộ hóa từ thượng nguồn.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI báo cáo các phiên bản đã được chọn cho mỗi lần build. Yêu cầu này chỉ chứa các gói đã nhập ở trên.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Chọn kho đăng ký phù hợp với hệ sinh thái đã chọn. Nguồn này là một phần của bằng chứng đánh giá.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Chọn thanh ghi gói nội bộ đã cấu hình cho hệ sinh thái này. Không sử dụng các thanh ghi thượng nguồn công khai (chẳng hạn như api.nuget.org hoặc registry.npmjs.org) hoặc các máy chủ cũ đã ngừng hoạt động; các thanh ghi nội bộ tự động đồng bộ hóa từ thượng nguồn.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Ngày tạo</value>

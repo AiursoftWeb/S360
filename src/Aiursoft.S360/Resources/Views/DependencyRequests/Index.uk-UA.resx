@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Після завершення обробки зверніться до будь-якого рецензента нижче, щоб він схвалив вашу запит.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Завжди обирайте внутрішній реєстр пакетів компанії (наприклад, Nupkg для NuGet або Nopkg для npm). Публічні вихідні реєстри та виведені з експлуатації застарілі хости не використовуються для відповідності вимогам збірки, оскільки внутрішні реєстри автоматично дзеркаляться з вихідних джерел.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI звітує, які версії було обрано для кожної збірки. Ця запит містить лише пакети, вказані вище.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Виберіть реєстр для вибраної екосистеми. Джерело є частиною матеріалів перевірки.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Оберіть налаштований внутрішній реєстр пакетів для цієї екосистеми. Не використовуйте публічні вихідні реєстри (наприклад, api.nuget.org або registry.npmjs.org) або застарілі легасі-хости; внутрішні реєстри автоматично дзеркалюють дані з вихідних джерел.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Створено</value>

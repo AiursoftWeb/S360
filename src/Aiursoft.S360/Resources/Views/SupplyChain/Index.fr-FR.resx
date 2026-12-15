@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Vérifier un package précis au regard des règles</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Choisissez le registre interne de paquets configuré pour cet écosystème. N&apos;entrez pas de registres publics amont (tels que api.nuget.org ou registry.npmjs.org) ni d&apos;hôtes legacy retirés ; les registres internes se synchronisent automatiquement avec l&apos;amont.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Catalogue des dépendances</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>Révoquer</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Les règles correspondent à la source exacte du registre interne configurée pour cet écosystème.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Nom du fournisseur</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>L’URL du registre interne approuvé fait partie de la règle. N’utilisez pas de registres amont publics ; les registres internes effectuent un miroir depuis l’amont automatiquement.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>L’URL du registre approuvé fait partie de la règle. Le même paquet provenant d’une autre source n’est pas couvert.</value>

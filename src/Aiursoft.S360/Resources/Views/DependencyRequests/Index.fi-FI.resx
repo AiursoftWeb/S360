@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Kun ratkaisu on valmis, ota yhteyttä mihin tahansa alla olevaan arvioijaan, jotta hän voi hyväksyä pyyntösi.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Valitse aina yrityksen sisäinen pakettirekisteri (kuten Nupkg NuGetin tai Nopkg npm:n tapauksessa). Julkisia ylävirtarekistereitä ja vanhentuneita perinnepalvelimia ei käytetä buildin noudattamistarkastuksiin, koska sisäiset rekisterit peilaavat ylävirta-aineistot automaattisesti.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI-raportti kertoo, mitkä versiot valittiin kullekin buildille. Tämä pyyntö sisältää vain yllä syötetyt paketit.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Valitse valitulle ekosysteemille rekisteri. Lähde on osa tarkastuksen todisteaineistoa.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Valitse tämän ekosysteemin määritetty sisäinen pakettirekisteri. Älä käytä julkisia ylävirtarekistereitä (kuten api.nuget.org tai registry.npmjs.org) tai poistettuja perinteenäppäimiä; sisäiset rekisterit peilaavat ylävirtarekistereistä automaattisesti.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Luotu</value>

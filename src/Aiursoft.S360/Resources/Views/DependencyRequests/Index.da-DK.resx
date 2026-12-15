@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Når løsning er fuldført, skal du kontakte en af revidererne nedenfor for at få godkendt din anmodning.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Vælg altid virksomhedens interne pakke-register (f.eks. Nupkg til NuGet eller Nopkg til npm). Offentlige opstrøms-registre og udfasede arveværter bruges ikke til bygningsoverholdelse, fordi interne registre automatisk spejler fra opstrøms.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI rapporterer, hvilke versioner der blev valgt for hver build. Denne anmodning indeholder kun de pakker, der er indtastet ovenfor.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Vælg et pakkeregister til det valgte økosystem. Kilden indgår i dokumentationen for gennemgangen.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Vælg den konfigurerede interne pakke-registrering for dette økosystem. Brug ikke offentlige upstream-registreringer (såsom api.nuget.org eller registry.npmjs.org) eller afviklede legacy-værter; interne registreringer spejler fra upstream automatisk.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Oprettet</value>

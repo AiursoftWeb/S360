@@ -87,6 +87,9 @@
   <data name="Check a concrete package against rules" xml:space="preserve">
     <value>Somut bir paketi kurallara göre kontrol et</value>
   </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Bu ekosistem için yapılandırılmış dahili paket kayıt defterini seçin. Halka açık üst akış kayıt defterlerini (api.nuget.org veya registry.npmjs.org gibi) veya emekliye ayrılmış eski nesil ana bilgisayarları girmeyin; dahili kayıt defterleri, üst akıştan otomatik olarak aynalanır.</value>
+  </data>
   <data name="Dependency catalog" xml:space="preserve">
     <value>Bağımlılık kataloğu</value>
   </data>
@@ -231,6 +234,9 @@
   <data name="Revoke" xml:space="preserve">
     <value>İptal et</value>
   </data>
+  <data name="Rules match the exact internal registry source configured for this ecosystem." xml:space="preserve">
+    <value>Kurallar, bu ekosistem için yapılandırılmış tam dahili kayıt kaynağıyla eşleşir.</value>
+  </data>
   <data name="SHA-256" xml:space="preserve">
     <value>SHA-256</value>
   </data>
@@ -248,6 +254,9 @@
   </data>
   <data name="Supplier name" xml:space="preserve">
     <value>Tedarikçi adı</value>
+  </data>
+  <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Onaylanan iç kayıt defteri URL&apos;si kuralın bir parçasıdır. Halka açık yasal kayıt defterlerini kullanmayın; iç kayıt defterleri yasal kaynaklardan otomatik olarak aynalanır.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Onaylanan kayıt defteri URL&apos;si kuralın bir parçasıdır. Farklı bir kaynaktan gelen aynı paket kapsam dahilinde değildir.</value>

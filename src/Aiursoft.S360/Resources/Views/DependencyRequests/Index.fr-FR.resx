@@ -27,11 +27,17 @@
   <data name="After resolution completes, contact any reviewer below to approve your request." xml:space="preserve">
     <value>Une fois la résolution terminée, contactez l&apos;un des examinateurs ci-dessous pour faire approuver votre demande.</value>
   </data>
+  <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Toujours choisir le registre de paquets interne de l&apos;entreprise (tel que Nupkg pour NuGet ou Nopkg pour npm). Les registres publics amont et les hôtes legacy retirés ne sont pas utilisés pour la conformité de la compilation, car les registres internes sont synchronisés automatiquement depuis l&apos;amont.</value>
+  </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI signale les versions sélectionnées pour chaque build. Cette demande ne contient que les paquets saisis ci-dessus.</value>
   </data>
   <data name="Choose a registry for the selected ecosystem. The source is part of the review evidence." xml:space="preserve">
     <value>Choisissez un registre pour l’écosystème sélectionné. La source fait partie des éléments justificatifs de l’examen.</value>
+  </data>
+  <data name="Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically." xml:space="preserve">
+    <value>Sélectionnez le registre de paquets interne configuré pour cet écosystème. N&apos;utilisez pas les registres publics amont (tels que api.nuget.org ou registry.npmjs.org) ni les hôtes legacy retirés ; les registres internes se synchronisent automatiquement depuis l&apos;amont.</value>
   </data>
   <data name="Created" xml:space="preserve">
     <value>Créé</value>

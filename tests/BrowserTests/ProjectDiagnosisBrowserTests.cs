@@ -12,7 +12,7 @@ namespace Aiursoft.S360.Tests.BrowserTests;
 public class ProjectDiagnosisBrowserTests : BrowserTestBase
 {
     private const string NuGetSource = "https://nupkg.aiursoft.com/v3/index.json";
-    private const string NpmSource = "https://npm.aiursoft.com";
+    private const string NpmSource = "https://nopkg.aiursoft.com/npm";
 
     [TestMethod]
     public async Task ProjectDiagnosisFiltersLazyGraphAndPrefillWorkInRealBrowser()

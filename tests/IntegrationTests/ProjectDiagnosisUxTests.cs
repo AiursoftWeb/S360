@@ -12,7 +12,7 @@ namespace Aiursoft.S360.Tests.IntegrationTests;
 public class ProjectDiagnosisUxTests : TestBase
 {
     private const string NuGetSource = "https://nupkg.aiursoft.com/v3/index.json";
-    private const string NpmSource = "https://npm.aiursoft.com";
+    private const string NpmSource = "https://nopkg.aiursoft.com/npm";
 
     private static DependencyDecision Decision(Dependency dep, bool trusted, bool pending = false) => new()
     {

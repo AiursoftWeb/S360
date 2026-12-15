@@ -322,6 +322,27 @@ public class NavigationAndApproverUxTests : TestBase
         Assert.DoesNotContain("Audit data is stale", html);
     }
 
+    [TestMethod]
+    public async Task RulesAndRequestPagesRenderConfiguredSourceDropdownsAndGuidance()
+    {
+        await LoginAsAdmin();
+
+        var nugetRulesHtml = await Http.GetStringAsync("/SupplyChain/Index?tab=rules&ecosystem=nuget");
+        StringAssert.Contains(nugetRulesHtml, "<select name=\"lookupSource\"");
+        StringAssert.Contains(nugetRulesHtml, "<select class=\"form-select\" name=\"source\" required>");
+        StringAssert.Contains(nugetRulesHtml, "value=\"https://nupkg.aiursoft.com/v3/index.json\"");
+        StringAssert.Contains(nugetRulesHtml, "Do not enter public upstream registries");
+        Assert.DoesNotContain("placeholder=\"https://registry.example.com\"", nugetRulesHtml);
+
+        var npmRulesHtml = await Http.GetStringAsync("/SupplyChain/Index?tab=rules&ecosystem=npm");
+        StringAssert.Contains(npmRulesHtml, "value=\"https://nopkg.aiursoft.com/npm\"");
+
+        var requestHtml = await Http.GetStringAsync("/DependencyRequests/Create");
+        StringAssert.Contains(requestHtml, "value=\"https://nupkg.aiursoft.com/v3/index.json\"");
+        StringAssert.Contains(requestHtml, "value=\"https://nopkg.aiursoft.com/npm\"");
+        StringAssert.Contains(requestHtml, "Do not use public upstream registries");
+    }
+
     private async Task GrantPermissionsAndReloginAsync(string email, string password, params string[] permissions)
     {
         using (var scope = Server!.Services.CreateScope())

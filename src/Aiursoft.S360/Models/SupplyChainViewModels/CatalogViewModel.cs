@@ -12,6 +12,7 @@ public class CatalogViewModel : UiStackLayoutViewModel
     public InventoryViewModel? Inventory { get; set; }
     public string CatalogView { get; set; } = "rules";
     public string Ecosystem { get; set; } = "nuget";
+    public List<string> AllowedSources { get; set; } = [];
     public string? Query { get; set; }
     public List<PackageRule> Rules { get; set; } = [];
     public Dictionary<int, string> BlockedRuleReasons { get; set; } = [];

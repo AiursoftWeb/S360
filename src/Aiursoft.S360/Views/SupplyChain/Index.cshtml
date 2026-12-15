@@ -90,8 +90,31 @@ else if (Model.AuditStatus == CatalogAuditStatus.Stale)
             <input type="hidden" name="ecosystem" value="@Model.Ecosystem" />
             <div class="col-md-3"><input name="lookupName" value="@Model.LookupName" required maxlength="214" class="form-control" placeholder="@Localizer["Exact package name"]" /></div>
             <div class="col-md-2"><input name="lookupVersion" value="@Model.LookupVersion" required maxlength="128" class="form-control" placeholder="@Localizer["Exact version"]" /></div>
-            <div class="col-md-5"><input name="lookupSource" value="@Model.LookupSource" required type="url" maxlength="500" class="form-control" placeholder="@Localizer["HTTPS package source"]" /></div>
+            <div class="col-md-5">
+                @if (Model.AllowedSources.Count > 0)
+                {
+                    <select name="lookupSource" class="form-select" required aria-label="@Localizer["Package source"]">
+                        @if (!string.IsNullOrWhiteSpace(Model.LookupSource) && !Model.AllowedSources.Contains(Model.LookupSource, StringComparer.OrdinalIgnoreCase))
+                        {
+                            <option value="@Model.LookupSource" selected>@Model.LookupSource</option>
+                        }
+                        @for (var i = 0; i < Model.AllowedSources.Count; i++)
+                        {
+                            var source = Model.AllowedSources[i];
+                            var isSelected = string.IsNullOrWhiteSpace(Model.LookupSource)
+                                ? i == 0
+                                : string.Equals(Model.LookupSource, source, StringComparison.OrdinalIgnoreCase);
+                            <option value="@source" selected="@isSelected">@source</option>
+                        }
+                    </select>
+                }
+                else
+                {
+                    <input name="lookupSource" value="@Model.LookupSource" required type="url" maxlength="500" class="form-control" placeholder="@Localizer["HTTPS package source"]" />
+                }
+            </div>
             <div class="col-md-2"><button class="btn btn-outline-primary">@Localizer["Match rules"]</button></div>
+            <div class="col-12"><div class="form-text mt-0">@Localizer["Rules match the exact internal registry source configured for this ecosystem."]</div></div>
         </form>
         @if (Model.LookupStatus != null)
         {
@@ -211,8 +234,23 @@ else
             <input type="hidden" name="ecosystem" value="@Model.Ecosystem" />
             <div class="col-md-3"><label class="form-label">@Localizer["Exact package name"] <span class="s360-field-help" title="@Localizer["Approve one exact package name. New names need a separate approval."]" aria-label="@Localizer["Approve one exact package name. New names need a separate approval."]" tabindex="0">?</span></label><input class="form-control" name="packagePattern" required placeholder="Microsoft.Extensions.Logging" pattern="[^*]+" /></div>
             <div class="col-md-2"><label class="form-label">@Localizer["Version pattern"] <span class="s360-field-help" title="@Localizer["10.0.* can cover future releases. Prefer an exact version when the scope should be narrow."]" aria-label="@Localizer["10.0.* can cover future releases. Prefer an exact version when the scope should be narrow."]" tabindex="0">?</span></label><input class="form-control" name="version" required placeholder="10.0.*" /></div>
-            <div class="col-md-4"><label class="form-label">@Localizer["Package source"] <span class="s360-field-help" title="@Localizer["The approved registry URL is part of the rule. The same package from a different source is not covered."]" aria-label="@Localizer["The approved registry URL is part of the rule. The same package from a different source is not covered."]" tabindex="0">?</span></label><input class="form-control" name="source" type="url" required placeholder="https://registry.example.com" /></div>
-            <div class="col-12 s360-inline-help"><i data-lucide="circle-help" aria-hidden="true"></i><span>@Localizer["Package names are exact. A version range may allow future versions of this package only."]</span></div>
+            <div class="col-md-4"><label class="form-label">@Localizer["Package source"] <span class="s360-field-help" title="@Localizer["The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically."]" aria-label="@Localizer["The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically."]" tabindex="0">?</span></label>
+                @if (Model.AllowedSources.Count > 0)
+                {
+                    <select class="form-select" name="source" required>
+                        @foreach (var source in Model.AllowedSources)
+                        {
+                            var isDefault = string.Equals(source, Model.AllowedSources[0], StringComparison.OrdinalIgnoreCase);
+                            <option value="@source" selected="@isDefault">@source</option>
+                        }
+                    </select>
+                }
+                else
+                {
+                    <input class="form-control" name="source" type="url" required placeholder="https://registry.example.com" />
+                }
+            </div>
+            <div class="col-12 s360-inline-help"><i data-lucide="circle-help" aria-hidden="true"></i><span>@Localizer["Choose the configured internal package registry for this ecosystem. Do not enter public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically."]</span></div>
             <div class="col-md-5"><input class="form-control" name="justification" required minlength="10" maxlength="2000" placeholder="@Localizer["Approval reason"]" /></div>
             <div class="col-md-4"><label for="s360-rule-expiry" class="form-label">@Localizer["Expires at (UTC)"]</label><input id="s360-rule-expiry" class="form-control" name="expiresAtUtc" type="datetime-local" required /><div class="form-text">@Localizer["Enter the UTC time; this field does not convert your device's local time."]</div></div>
             <div class="col-md-3"><label class="form-check-label"><input type="checkbox" name="includePrerelease" value="true" /> @Localizer["Include prerelease"]</label></div>
@@ -226,7 +264,22 @@ else
                 <input type="hidden" name="ecosystem" value="@Model.Ecosystem" />
                 <div class="col-md-3"><input class="form-control" name="packagePattern" required maxlength="214" aria-label="@Localizer["Exact package name"]" placeholder="Microsoft.Extensions.Logging" pattern="[^*]+" /></div>
                 <div class="col-md-2"><input class="form-control" name="version" required maxlength="128" aria-label="@Localizer["Version pattern"]" placeholder="10.0.*" /></div>
-                <div class="col-md-4"><input class="form-control" name="source" type="url" required maxlength="500" aria-label="@Localizer["Package source"]" placeholder="https://registry.example.com" /></div>
+                <div class="col-md-4">
+                    @if (Model.AllowedSources.Count > 0)
+                    {
+                        <select class="form-select" name="source" required aria-label="@Localizer["Package source"]">
+                            @foreach (var source in Model.AllowedSources)
+                            {
+                                var isDefault = string.Equals(source, Model.AllowedSources[0], StringComparison.OrdinalIgnoreCase);
+                                <option value="@source" selected="@isDefault">@source</option>
+                            }
+                        </select>
+                    }
+                    else
+                    {
+                        <input class="form-control" name="source" type="url" required maxlength="500" aria-label="@Localizer["Package source"]" placeholder="https://registry.example.com" />
+                    }
+                </div>
                 <div class="col-md-1"><label class="form-check-label small"><input type="checkbox" name="includePrerelease" value="true" /> @Localizer["Prerelease"]</label></div>
                 <div class="col-md-2"><button class="btn btn-outline-primary w-100">@Localizer["Preview"]</button></div>
             </form>

@@ -54,8 +54,8 @@ public class DependencyRequestsController(TemplateDbContext db, UserManager<User
         var total = showHistory ? await query.CountAsync() : 0;
         page = Math.Min(page, Math.Max(1, (total + 49) / 50));
 
-        var nugetSources = configuration.GetSection("SupplyChain:NuGetSources").Get<string[]>()?.ToList() ?? [];
-        var npmSources = configuration.GetSection("SupplyChain:NpmSources").Get<string[]>()?.ToList() ?? [];
+        var nugetSources = AllowedPackageSources.ForEcosystem(configuration, "nuget");
+        var npmSources = AllowedPackageSources.ForEcosystem(configuration, "npm");
         var prefillEcosystem = string.Equals(ecosystem, "npm", StringComparison.OrdinalIgnoreCase)
             ? "npm"
             : "nuget";

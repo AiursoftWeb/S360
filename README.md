@@ -236,8 +236,8 @@ The Docker image copies this file to `/data/appsettings.json` on its first start
     // Days to keep historical build checks beyond each project's latest complete baseline. Set to 0 to disable pruning.
     "BuildCheckRetentionDays": 30,
     // Employee resolution is restricted to these administrator-configured sources.
-    "NuGetSources": ["https://nuget.aiursoft.com/v3/index.json"],
-    "NpmSources": ["https://npm.aiursoft.com"],
+    "NuGetSources": ["https://nupkg.aiursoft.com/v3/index.json"],
+    "NpmSources": ["https://nopkg.aiursoft.com/npm"],
     // Optional operator-defined internal registry -> independent upstream verification.
     // Example entry: { "Ecosystem": "nuget", "Source": "https://nupkg.aiursoft.com/v3/index.json", "Upstream": "https://api.nuget.org/v3/index.json" }
     "Mirrors": []

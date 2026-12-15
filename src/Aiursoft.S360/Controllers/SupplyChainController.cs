@@ -136,9 +136,7 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
             try { lookupSource = TrustPattern.NormalizeSource(lookupSource!); }
             catch (ArgumentException) { return BadRequest("Invalid package source."); }
         }
-        var allowedSources = configuration.GetSection(ecosystem == "nuget"
-                ? "SupplyChain:NuGetSources" : "SupplyChain:NpmSources")
-            .Get<string[]>()?.Select(TrustPattern.NormalizeSource).Distinct().ToArray() ?? [];
+        var allowedSources = AllowedPackageSources.ForEcosystem(configuration, ecosystem).ToArray();
         var now = DateTime.UtcNow;
         var allRules = await db.Rules.Where(r => r.Kind == RuleKind.Approval).AsNoTracking()
             .Where(r => r.Ecosystem == ecosystem && r.Status != RuleStatus.Pending).ToListAsync();
@@ -184,6 +182,7 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
             ArtifactPage = artifactPage,
             TotalArtifacts = available.Count,
             Ecosystem = ecosystem,
+            AllowedSources = allowedSources.ToList(),
             Query = query,
             LookupName = lookupName,
             LookupVersion = lookupVersion,

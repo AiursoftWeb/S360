@@ -59,7 +59,7 @@ public class BaselineMonitoringTests : TestBase
             Dependencies = clean ? [] : [new BuildCheckDependency
         {
             BuildCheckId = 0, PackageVersionId = null, Name = "Unapproved.Package", Version = "1.0.0",
-            Ecosystem = ecosystem, Source = ecosystem == "npm" ? "https://npm.aiursoft.com" : PackageSource, Trusted = false
+            Ecosystem = ecosystem, Source = ecosystem == "npm" ? "https://nopkg.aiursoft.com/npm" : PackageSource, Trusted = false
         }]
         };
 
@@ -383,7 +383,7 @@ public class BaselineMonitoringTests : TestBase
 
     [TestMethod]
     [DataRow("nuget", PackageSource)]
-    [DataRow("npm", "https://npm.aiursoft.com")]
+    [DataRow("npm", "https://nopkg.aiursoft.com/npm")]
     public async Task NewlyDisclosedCveUsesExistingBaselineWithoutAnotherBuild(string ecosystem, string source)
     {
         using var scope = Server!.Services.CreateScope();
@@ -713,7 +713,7 @@ public class BaselineMonitoringTests : TestBase
     private async Task<PackageVersion> SeedApprovedPackageBaselineAsync(string packageName = "Approved.Package",
         string ecosystem = "nuget", string? source = null)
     {
-        source ??= ecosystem == "npm" ? "https://npm.aiursoft.com" : PackageSource;
+        source ??= ecosystem == "npm" ? "https://nopkg.aiursoft.com/npm" : PackageSource;
         FreshAudit(_db);
         var artifact = new PackageVersion
         {

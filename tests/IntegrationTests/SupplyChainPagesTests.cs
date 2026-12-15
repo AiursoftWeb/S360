@@ -1092,7 +1092,7 @@ public class SupplyChainPagesTests : TestBase
             using var response = await PostForm("/DependencyRequests/Submit", new Dictionary<string, string>
             {
                 ["ecosystem"] = "npm",
-                ["source"] = "https://npm.aiursoft.com",
+                ["source"] = "https://nopkg.aiursoft.com/npm",
                 ["directPackages"] = "example@" + requestedVersion,
                 ["justification"] = "Ensure the requested package version is exact"
             }, tokenUrl: "/DependencyRequests/Index");
@@ -1393,7 +1393,7 @@ public class SupplyChainPagesTests : TestBase
         request.Context.Purpose = "baseline";
         request.Context.Ecosystem = "nuget";
         request.Dependencies = [new Dependency { Ecosystem = "npm", Name = "example", Version = "1.0.0",
-            Source = "https://npm.aiursoft.com" }];
+            Source = "https://nopkg.aiursoft.com/npm" }];
         using (var mixedScope = await Http.PostAsJsonAsync("/api/check", request))
             Assert.AreEqual(HttpStatusCode.BadRequest, mixedScope.StatusCode);
         request.Dependencies.Clear();

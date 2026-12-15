@@ -22,4 +22,25 @@ public class AllowedPackageSourcesTests
         Assert.IsFalse(AllowedPackageSources.Contains(configuration, "other", "https://nuget.aiursoft.com/v3/index.json"));
     }
 
+    [TestMethod]
+    public void ForEcosystemNormalizesDeduplicatesAndSkipsBlankEntries()
+    {
+        var configuration = new ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string, string?>
+        {
+            ["SupplyChain:NpmSources:0"] = "https://nopkg.aiursoft.com/npm/",
+            ["SupplyChain:NpmSources:1"] = "https://nopkg.aiursoft.com/npm",
+            ["SupplyChain:NpmSources:2"] = "   ",
+            ["SupplyChain:NuGetSources:0"] = "https://nupkg.aiursoft.com/v3/index.json",
+            ["SupplyChain:NuGetSources:1"] = ""
+        }).Build();
+
+        CollectionAssert.AreEqual(
+            new[] { "https://nopkg.aiursoft.com/npm" },
+            AllowedPackageSources.ForEcosystem(configuration, "npm"));
+        CollectionAssert.AreEqual(
+            new[] { "https://nupkg.aiursoft.com/v3/index.json" },
+            AllowedPackageSources.ForEcosystem(configuration, "nuget"));
+        Assert.IsEmpty(AllowedPackageSources.ForEcosystem(configuration, "unknown"));
+    }
+
 }

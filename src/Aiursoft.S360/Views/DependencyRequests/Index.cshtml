@@ -40,7 +40,7 @@ else
                 {
                     <option value="@source" data-ecosystem="npm" selected="@(Model.PrefillEcosystem == "npm" && string.Equals(Model.PrefillSource, source, StringComparison.OrdinalIgnoreCase))">npm — @source</option>
                 }
-            </select><div class="form-text">@Localizer["Choose a registry for the selected ecosystem. The source is part of the review evidence."]</div></div>
+            </select><div class="form-text">@Localizer["Choose the configured internal package registry for this ecosystem. Do not use public upstream registries (such as api.nuget.org or registry.npmjs.org) or retired legacy hosts; internal registries mirror from upstream automatically."]</div></div>
         <div class="col-md-7"><label class="form-label">@Localizer["Packages, one name@version per line"] <span class="s360-field-help" title="@Localizer["For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval."]" aria-label="@Localizer["For example: Microsoft.EntityFrameworkCore@10.0.12. Enter each package that needs approval."]" tabindex="0">?</span></label>
             <textarea name="directPackages" class="form-control" rows="5" maxlength="2000" required placeholder="Microsoft.EntityFrameworkCore@10.0.12">@Model.PrefillDirectPackages</textarea>
             <div class="form-text">@Localizer["Enter exact names and versions. CI reports transitive dependencies; S360 does not restore them."]</div></div>
@@ -140,7 +140,7 @@ else
     [
         new ConceptTerm(Localizer["Direct dependency"].Value, Localizer["The package and exact version you enter yourself. Add one name@version per line."].Value),
         new ConceptTerm(Localizer["Transitive dependency"].Value, Localizer["A package brought in by another package. CI reports these relationships from the build dependency list."].Value),
-        new ConceptTerm(Localizer["Package source"].Value, Localizer["The registry selected for this request. An identical name and version from a different source is a different review input."].Value),
+        new ConceptTerm(Localizer["Package source"].Value, Localizer["Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically."].Value),
         new ConceptTerm(Localizer["Resolution context"].Value, Localizer["CI reports which versions were selected for each build. This request contains only the packages entered above."].Value),
         new ConceptTerm(Localizer["Ready for review"].Value, Localizer["The requested package list is ready to inspect. It does not mean the request is approved."].Value),
         new ConceptTerm(Localizer["Exact version"].Value, Localizer["A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form."].Value)

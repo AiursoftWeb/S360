@@ -84,6 +84,7 @@ public class Startup : IWebStartup
         // Background jobs
         services.RegisterBackgroundJob<DummyJob>();
         var orphanAvatarCleanupJob = services.RegisterBackgroundJob<OrphanAvatarCleanupJob>();
+        var buildCheckRetentionJob = services.RegisterBackgroundJob<BuildCheckRetentionJob>();
         var baselineIncidentSyncJob = services.RegisterBackgroundJob<BaselineIncidentSyncJob>();
         var vulnerabilityAuditJob = services.RegisterBackgroundJob<VulnerabilityAuditJob>();
         var dependencyResolutionJob = services.RegisterBackgroundJob<DependencyResolutionJob>();
@@ -93,6 +94,10 @@ public class Startup : IWebStartup
             registration: orphanAvatarCleanupJob,
             period:     TimeSpan.FromHours(6),
             startDelay: TimeSpan.FromMinutes(5));
+        services.RegisterScheduledTask(
+            registration: buildCheckRetentionJob,
+            period:     TimeSpan.FromHours(24),
+            startDelay: TimeSpan.FromMinutes(10));
         services.RegisterScheduledTask(
             registration: vulnerabilityAuditJob,
             period: TimeSpan.FromHours(6),

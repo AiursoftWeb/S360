@@ -23,7 +23,7 @@
     <ProjectReference Include="..\src\Aiursoft.S360.Client\Aiursoft.S360.Client.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="../src/Aiursoft.S360/wwwroot/scripts/uploader.js" TargetPath="wwwroot/scripts/uploader.js" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.S360/wwwroot/scripts/*.js" TargetPath="wwwroot/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.S360/wwwroot/styles/uploader.css" TargetPath="wwwroot/styles/uploader.css" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.S360/wwwroot/styles/s360.css" TargetPath="wwwroot/styles/s360.css" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.S360/wwwroot/js/request-nudge.js" TargetPath="wwwroot/js/request-nudge.js" CopyToOutputDirectory="PreserveNewest" />

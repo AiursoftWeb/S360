@@ -17,7 +17,7 @@
                 <form asp-controller="Culture" asp-action="Set" method="post" class="d-inline"
                       asp-route-returnUrl="@(Context.Request.Path + Context.Request.QueryString)">
                     <label for="s360-footer-language" class="visually-hidden">@Localizer["Language"]</label>
-                    <select id="s360-footer-language" name="culture" onchange="this.form.submit()" class="form-select form-select-sm w-auto">
+                    <select id="s360-footer-language" name="culture" data-auto-submit="true" class="form-select form-select-sm w-auto">
                         @foreach (var culture in Aiursoft.WebTools.OfficialPlugins.LocalizationPlugin.SupportedCultures)
                         {
                             <option value="@culture.Key" selected="@(culture.Key == currentCulture ? "selected" : null)">@culture.Value</option>
@@ -56,3 +56,4 @@
         </div>
     </div>
 </footer>
+<script src="~/scripts/auto-submit.js" asp-append-version="true"></script>

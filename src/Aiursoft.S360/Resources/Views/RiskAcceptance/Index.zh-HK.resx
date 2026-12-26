@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="A dependency-request permission and an active advisory are required to submit an exception." xml:space="preserve">
-    <value>提交例外需要依賴請求權限及有效的建議。</value>
+    <value>提交例外需要依賴請求權限及有效的安全公告。</value>
   </data>
   <data name="Accept risk server-wide" xml:space="preserve">
     <value>全伺服器接受風險</value>
@@ -64,7 +64,7 @@
     <value>下一頁</value>
   </data>
   <data name="No risk acceptance rules match this view. Open a vulnerability finding to request an exception." xml:space="preserve">
-    <value>冇風險接受規則符合此檢視。請開啟一個漏洞發現以申請例外。</value>
+    <value>沒有符合此檢視的風險接受規則。請開啟一個漏洞發現以申請例外。</value>
   </data>
   <data name="Package source" xml:space="preserve">
     <value>套件來源</value>

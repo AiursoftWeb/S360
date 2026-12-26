@@ -37,7 +37,7 @@
     <value>已複製審批連結及訊息。</value>
   </data>
   <data name="Approval records a decision about this report. A future build still needs its own check of the packages it actually restored or installed." xml:space="preserve">
-    <value>批准記錄係針對呢份報告嘅決定。未來嘅建置仍然需要對實際還原或安裝嘅套件進行獨立檢查。</value>
+    <value>批准記錄是針對此報告的決定。未來的建置仍需對實際還原或安裝的套件進行獨立檢查。</value>
   </data>
   <data name="Approval withdrawn" xml:space="preserve">
     <value>批准已撤回</value>
@@ -118,7 +118,7 @@
     <value>申請時間</value>
   </data>
   <data name="Resolution context" xml:space="preserve">
-    <value>解決內容</value>
+    <value>解析情境</value>
   </data>
   <data name="Resolution failed; this request cannot be approved." xml:space="preserve">
     <value>解析失敗；此申請不能獲批。</value>
@@ -157,7 +157,7 @@
     <value>已提交</value>
   </data>
   <data name="The chain from your direct request to this package. It explains why a transitive dependency appears." xml:space="preserve">
-    <value>由你直接請求到該套件的路徑鏈。它解釋咗點解會出現間接依賴項。</value>
+    <value>由您的直接請求到此套件的路徑鏈，說明為何會出現間接依賴項。</value>
   </data>
   <data name="The failed request stays in your history. The new request is checked against today&apos;s source and blocklist rules." xml:space="preserve">
     <value>失敗的請求會保留在你的記錄中。新的請求會根據今日的來源及封鎖清單規則進行檢查。</value>
@@ -178,7 +178,7 @@
     <value>等待審批</value>
   </data>
   <data name="Who will review this request" xml:space="preserve">
-    <value>邊個會審核呢個申請</value>
+    <value>誰將審核此申請</value>
   </data>
   <data name="Withdraw request" xml:space="preserve">
     <value>撤回申請</value>

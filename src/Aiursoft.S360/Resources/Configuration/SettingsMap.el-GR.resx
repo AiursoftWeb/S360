@@ -28,25 +28,25 @@
     <value>Ένας εικονικός αριθμός για δοκιμές.</value>
   </data>
   <data name="AlertCenter application API key" xml:space="preserve">
-    <value>Πλήκτρο API εφαρμογής AlertCenter</value>
+    <value>Κλειδί API εφαρμογής AlertCenter</value>
   </data>
   <data name="AlertCenter endpoint" xml:space="preserve">
     <value>Τελικό σημείο του AlertCenter</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Επιτρέψτε στον Χρήστη να Τροποποιήσει το Παρασκήνιο Όνομα</value>
+    <value>Να Επιτρέπεται στον Χρήστη η Αλλαγή Ψευδωνύμου</value>
   </data>
   <data name="Allow anonymous review" xml:space="preserve">
     <value>Επιτρέπει ανώνυμη αξιολόγηση</value>
   </data>
   <data name="Allow dependency reviews without an API key. Anonymous reviews are recorded as unverified reports and never update production usage. Baseline reports always require their protected credential." xml:space="preserve">
-    <value>Επιτρέπεται η αξιολόγηση εξαρτήσεων χωρίς κλειδί API. Οι ανώνυμες αξιολογήσεις καταγράφονται ως μη επαληθευμένες αναφορές και δεν ενημερώνουν ποτέ τη χρήση παραγωγής. Οι αναφορές基準 απαιτούν πάντα το προστατευμένο διαπιστευτικό τους.</value>
+    <value>Επιτρέπεται η αξιολόγηση εξαρτήσεων χωρίς κλειδί API. Οι ανώνυμες αξιολογήσεις καταγράφονται ως μη επαληθευμένες αναφορές και δεν ενημερώνουν ποτέ τη χρήση παραγωγής. Οι αναφορές βάσης απαιτούν πάντα το προστατευμένο διαπιστευτήριό τους.</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Επιτρέψτε στους χρήστες να τροποποιήσουν το ψευδώνυμό τους στη σελίδα διαχείρισης προφίλ.</value>
   </data>
   <data name="Automatically mitigate recovered security incidents" xml:space="preserve">
-    <value>Αυτόματη μετριασμός αποκατασταθέντων περιστατικών ασφαλείας</value>
+    <value>Αυτόματος μετριασμός αποκατασταθέντων περιστατικών ασφαλείας</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL αρχικής σελίδας εμπορικού σήματος</value>
@@ -58,10 +58,10 @@
     <value>Ειδικό κλειδί εφαρμογής με δικαιώματα ερωτήματος, δημιουργίας, επεξεργασίας μεταδεδομένων και μετριασμού.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Προσχέδιο Επιλογής</value>
+    <value>Δοκιμαστική Επιλογή</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Τυχαίος Αριθμός</value>
+    <value>Δοκιμαστικός Αριθμός</value>
   </data>
   <data name="Enable AlertCenter integration" xml:space="preserve">
     <value>Ενεργοποίηση ολοκλήρωσης AlertCenter</value>
@@ -70,7 +70,7 @@
     <value>Βασικό URL HTTP(S) του AlertCenter.</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Αριθμός ΕΙΠ</value>
+    <value>Αριθμός ICP</value>
   </data>
   <data name="Mitigate only when the complete production baseline is confirmed compliant. Final resolution remains manual." xml:space="preserve">
     <value>Επιδιορθώστε μόνο όταν επιβεβαιωθεί ότι το πλήρες βασικό περιβάλλον παραγωγής συμμορφώνεται. Η τελική επίλυση παραμένει χειροκίνητη.</value>
@@ -94,13 +94,13 @@
     <value>Ο αριθμός άδειας ICP για χρήστες της κυρίως Κίνας. Αφήστε κενό για να κρυφτεί.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Το όνομα της εταιρείας που εμφανίζεται στον ποδόσκαλο.</value>
+    <value>Το όνομα της εταιρείας που εμφανίζεται στο υποσέλιδο.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον ποδοσκαλο. Υποστήριξη jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστηρίζει jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Το όνομα του έργου που εμφανίζεται στον προβολέα</value>
+    <value>Το όνομα του έργου που εμφανίζεται στο frontend.</value>
   </data>
 
 </root>

@@ -22,7 +22,7 @@
     <value>10.0.* は今後のリリースも対象にできます。対象範囲を狭くする場合は、正確なバージョンを指定してください。</value>
   </data>
   <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
-    <value>パッケージ名、バージョン、ソース、有効期限に関する条件。既知の脆弱性とブロックは承認を優先します。</value>
+    <value>パッケージ名、バージョン、ソース、有効期限に関する条件。既知の脆弱性とブロックは承認よりも優先されます。</value>
   </data>
   <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
     <value>禁止された名前またはバージョン。承認ルールや信頼ルール（間接的な依存関係を含む）よりも優先されます。</value>
@@ -49,7 +49,7 @@
     <value>有効な信頼ルール</value>
   </data>
   <data name="Add supplier" xml:space="preserve">
-    <value>仕入先を追加</value>
+    <value>サプライヤーを追加</value>
   </data>
   <data name="All suppliers" xml:space="preserve">
     <value>すべてのサプライヤー</value>
@@ -70,7 +70,7 @@
     <value>承認済みのバージョン範囲であっても、独立したアーカイブ検証と脆弱性チェックが必要です。</value>
   </data>
   <data name="Authorization" xml:space="preserve">
-    <value>Authorization</value>
+    <value>認可</value>
   </data>
   <data name="Available dependencies" xml:space="preserve">
     <value>利用可能な依存関係</value>

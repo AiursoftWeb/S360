@@ -64,7 +64,7 @@
     <value>Λεπτομέρειες διαθέσιμων εξαρτήσεων</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Ημικυκλικές Εργασίες</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Λάθος Αίτημα</value>
@@ -166,7 +166,7 @@
     <value>Πληροφορίες</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>Internal Server Error</value>
+    <value>Εσωτερικό Σφάλμα Διακομιστή</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>Μπλοκάρισμα</value>
@@ -238,7 +238,7 @@
     <value>Επισκόπηση παλαιών κανόνων πακέτων</value>
   </data>
   <data name="Revoke API Key" xml:space="preserve">
-    <value>Ανακάλυψη κλειδιού API</value>
+    <value>Ανάκληση κλειδιού API</value>
   </data>
   <data name="Risk acceptance" xml:space="preserve">
     <value>Αποδοχή κινδύνου</value>
@@ -292,10 +292,13 @@
     <value>Ευπάθειες</value>
   </data>
   <data name="Vulnerability audit" xml:space="preserve">
-    <value>Επιθεώρηση ευρωστίας</value>
+    <value>Έλεγχος ευπαθειών</value>
   </data>
   <data name="Vulnerability risk acceptance" xml:space="preserve">
-    <value>Αποδοχή κινδύνου ευρωστίας</value>
+    <value>Αποδοχή κινδύνου ευπαθειών</value>
   </data>
 
+  <data name="My dependency requests" xml:space="preserve">
+    <value>Τα αιτήματά μου για εξαρτήσεις</value>
+  </data>
 </root>

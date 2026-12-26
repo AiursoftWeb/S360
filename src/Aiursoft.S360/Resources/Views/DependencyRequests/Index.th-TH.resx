@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="A package brought in by another package. CI reports these relationships from the build dependency list." xml:space="preserve">
-    <value>แพ็กเกจที่ถูกดึงเข้ามาโดยแพ็กเกจอื่น CI รายงานความสัมพันธ์เหล่านี้จากรายการความพึงในการสร้าง</value>
+    <value>แพ็กเกจที่ถูกดึงเข้ามาโดยแพ็กเกจอื่น CI รายงานความสัมพันธ์เหล่านี้จากรายการการพึ่งพาในการบิลด์</value>
   </data>
   <data name="A single published version such as 10.0.12. Do not request 10.*, latest, or a version range in this form." xml:space="preserve">
     <value>เวอร์ชันที่เผยแพร่แล้วเพียงเวอร์ชันเดียว เช่น 10.0.12 ห้ามระบุ 10.*, latest หรือช่วงเวอร์ชันในฟอร์มนี้</value>
@@ -28,7 +28,7 @@
     <value>เมื่อการแก้ไขเสร็จสมบูรณ์ กรุณาติดต่อผู้ตรวจสอบคนใดคนหนึ่งด้านล่างเพื่ออนุมัติคำขอของคุณ</value>
   </data>
   <data name="Always choose the company internal package registry (such as Nupkg for NuGet or Nopkg for npm). Public upstream registries and retired legacy hosts are not used for build compliance because internal registries mirror from upstream automatically." xml:space="preserve">
-    <value>ให้เลือกรายการบรรจุภัณฑ์ภายในของบริษัท (เช่น Nupkg สำหรับ NuGet หรือ Nopkg สำหรับ npm) เสมอ รายการบรรจุภัณฑ์ upstream สาธารณะและโฮสต์ legacy ที่เลิกใช้แล้วไม่ถูกใช้สำหรับการปฏิบัติตามข้อกำหนดในการสร้าง เนื่องจากรายการบรรจุภัณฑ์ภายในจะทำสำเนาจาก upstream โดยอัตโนมัติ</value>
+    <value>ให้เลือกรีจิสทรีแพ็กเกจภายในของบริษัท (เช่น Nupkg สำหรับ NuGet หรือ Nopkg สำหรับ npm) เสมอ รีจิสทรี upstream สาธารณะและโฮสต์ legacy ที่เลิกใช้แล้วจะไม่ถูกใช้สำหรับการตรวจสอบการปฏิบัติตามข้อกำหนดของบิลด์ เนื่องจากรีจิสทรีภายในจะทำสำเนาจาก upstream โดยอัตโนมัติ</value>
   </data>
   <data name="CI reports which versions were selected for each build. This request contains only the packages entered above." xml:space="preserve">
     <value>CI รายงานเวอร์ชันที่ถูกเลือกสำหรับแต่ละ build คำขอนี้ประกอบด้วยเฉพาะแพ็กเกจที่ป้อนไว้ด้านบนเท่านั้น</value>
@@ -52,7 +52,7 @@
     <value>แพ็กเกจที่ใช้โดยตรง ระบุชื่อ@เวอร์ชันหนึ่งรายการต่อบรรทัด</value>
   </data>
   <data name="Direct dependency" xml:space="preserve">
-    <value>การพึ่งพาทันที</value>
+    <value>การพึ่งพาโดยตรง</value>
   </data>
   <data name="Ecosystem" xml:space="preserve">
     <value>ระบบนิเวศ</value>

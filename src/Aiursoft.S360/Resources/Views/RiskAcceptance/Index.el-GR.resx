@@ -40,7 +40,7 @@
     <value>Ιστορικό αποφάσεων</value>
   </data>
   <data name="Document why this vulnerability is not applicable or why the remaining risk is acceptable. A reviewer with the risk-acceptance permission must approve the request." xml:space="preserve">
-    <value>Επισημάνετε γιατί αυτό το ευρετήριο δεν ισχύει ή γιατί ο υπολειπόμενος κίνδυνος είναι αποδεκτός. Ένας εξεταστής με εξουσιοδότηση αποδοχής κινδύνου πρέπει να εγκρίνει το αίτημα.</value>
+    <value>Τεκμηριώστε γιατί αυτή η ευπάθεια δεν ισχύει ή γιατί ο υπολειπόμενος κίνδυνος είναι αποδεκτός. Ένας αξιολογητής με δικαίωμα αποδοχής κινδύνου πρέπει να εγκρίνει το αίτημα.</value>
   </data>
   <data name="Expired" xml:space="preserve">
     <value>Ληγμένη</value>
@@ -52,7 +52,7 @@
     <value>Λήξη ισχύος (UTC)</value>
   </data>
   <data name="Expiry or revocation restores blocking at the next check. Baseline incidents can be mitigated automatically only when no blocking findings remain and the evidence is current." xml:space="preserve">
-    <value>Η λήξη ή η ανάκληση επαναφέρει τον αποκλεισμό στον επόμενο έλεγχο. Τα περιστατικά αναφοράς μπορούν να μετριαστούν αυτόματα μόνο όταν δεν παραμένουν αποκλειστικά ευρήματα και τα αποδεικτικά στοιχεία είναι επικαιροποιημένα.</value>
+    <value>Η λήξη ή η ανάκληση επαναφέρει τον αποκλεισμό στον επόμενο έλεγχο. Τα περιστατικά της γραμμής βάσης μπορούν να μετριαστούν αυτόματα μόνο όταν δεν παραμένουν ευρήματα που προκαλούν αποκλεισμό και τα τεκμήρια είναι ενημερωμένα.</value>
   </data>
   <data name="For example: 4.0.7 or 4.*" xml:space="preserve">
     <value>Για παράδειγμα: 4.0.7 ή 4.*</value>
@@ -100,7 +100,7 @@
     <value>Αιτιολόγηση αξιολόγησης</value>
   </data>
   <data name="Revoke acceptance" xml:space="preserve">
-    <value>Ανακάλυψη αποδοχής</value>
+    <value>Ανάκληση αποδοχής</value>
   </data>
   <data name="Revoked" xml:space="preserve">
     <value>Ανακληθείσα</value>
@@ -121,7 +121,7 @@
     <value>Εμβέλεια έκδοσης</value>
   </data>
   <data name="Vulnerability records remain visible. An exception does not grant package approval or bypass stale vulnerability data." xml:space="preserve">
-    <value>Τα αρχεία ευρωστίας παραμένουν ορατά. Μια εξαίρεση δεν χορηγεί έγκριση πακέτου ούτε παρακάμπτει παλιά δεδομένα ευρωστίας.</value>
+    <value>Οι εγγραφές ευπαθειών παραμένουν ορατές. Μια εξαίρεση δεν χορηγεί έγκριση πακέτου ούτε παρακάμπτει παρωχημένα δεδομένα ευπαθειών.</value>
   </data>
   <data name="Vulnerability risk acceptance" xml:space="preserve">
     <value>Αποδοχή κινδύνου ευάλωτου σημείου</value>

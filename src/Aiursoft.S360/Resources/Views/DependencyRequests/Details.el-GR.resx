@@ -79,7 +79,7 @@
     <value>Διαδρομή εισαγωγής</value>
   </data>
   <data name="Needs review" xml:space="preserve">
-    <value>Απαιτείται εξετάσ</value>
+    <value>Απαιτείται έλεγχος</value>
   </data>
   <data name="New review items" xml:space="preserve">
     <value>Νέα στοιχεία προς έλεγχο</value>
@@ -163,7 +163,7 @@
     <value>Το αποτυχημένο αίτημα παραμένει στο ιστορικό σας. Το νέο αίτημα ελέγχεται με βάση τους σημερινούς κανόνες για τις πηγές και τη λίστα αποκλεισμού.</value>
   </data>
   <data name="The package has an approval, but a vulnerability audit or another current check condition still prevents CI from passing. Reapproval alone does not clear that hold." xml:space="preserve">
-    <value>Το πακέτο διαθέτει έγκριση, αλλά ένας έλεγχος ευρωστίας ή άλλη τρέχουσα συνθήκη ελέγχου εμποδίζει ακόμα την πέραση της CI. Η ξαναέγκριση από μόνη της δεν αφαιρεί αυτό το μπλοκάρισμα.</value>
+    <value>Το πακέτο διαθέτει έγκριση, αλλά ένας έλεγχος ευπαθειών ή άλλη τρέχουσα συνθήκη ελέγχου εξακολουθεί να εμποδίζει την επιτυχή ολοκλήρωση του CI. Η επανέγκριση από μόνη της δεν αίρει αυτή τη δέσμευση.</value>
   </data>
   <data name="This report is ready for administrator review. It is not an approval." xml:space="preserve">
     <value>Αυτή η αναφορά είναι έτοιμη για έλεγχο από τον διαχειριστή. Δεν αποτελεί έγκριση.</value>
@@ -184,7 +184,7 @@
     <value>Ανάκληση αιτήματος</value>
   </data>
   <data name="Withdrawn" xml:space="preserve">
-    <value>Συμβιβασμός</value>
+    <value>Ανακλήθηκε</value>
   </data>
   <data name="You — cannot self-approve" xml:space="preserve">
     <value>Εσείς — δεν μπορείτε να εγκρίνετε μόνοι σας</value>

@@ -22,7 +22,7 @@
     <value>封鎖規則的優先級高於精確核准及萬用字元信任規則，適用於所有套件來源。</value>
   </data>
   <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
-    <value>任何符合規則的套件一律拒收，不論其來源、核准狀態，或係以直接依賴或傳遞依賴方式引入。歷史核准紀錄與檢查結果將保留作為稽核證據。</value>
+    <value>任何符合規則的套件一律拒收，不論其來源、核准狀態，或是以直接依賴或傳遞依賴方式引入。歷史核准紀錄與檢查結果將保留作為稽核證據。</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>凡符合條件的套件一律拒絕，不論其供應商、來源、是否獲批，或是以直接或間接相依項目的形式引入。過往的批准及檢查記錄會保留作審核證據。</value>
@@ -130,7 +130,7 @@
     <value>為何要停用此封鎖規則？</value>
   </data>
   <data name="ant-design, antd, and @ant-design/* are different identities. Block each intended name or prefix explicitly." xml:space="preserve">
-    <value>ant-design、antd 及 @ant-design/* 係唔同嘅身份。請明確封鎖每個目標名稱或前綴。</value>
+    <value>ant-design、antd 及 @ant-design/* 是不同的識別項。請明確封鎖每個目標名稱或前綴。</value>
   </data>
   <data name="applications" xml:space="preserve">
     <value>應用程式</value>

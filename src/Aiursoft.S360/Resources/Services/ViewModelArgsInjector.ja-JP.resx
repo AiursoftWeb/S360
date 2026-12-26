@@ -70,7 +70,7 @@
     <value>バックグラウンドジョブ</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
-    <value>Bad Request</value>
+    <value>不正なリクエスト</value>
   </data>
   <data name="Blocklist" xml:space="preserve">
     <value>ブロックリスト</value>
@@ -94,7 +94,7 @@
     <value>ログインするにはクリック</value>
   </data>
   <data name="Company overview" xml:space="preserve">
-    <value>会社概要</value>
+    <value>全社概要</value>
   </data>
   <data name="Compliance" xml:space="preserve">
     <value>コンプライアンス</value>
@@ -190,7 +190,7 @@
     <value>自分のリクエスト</value>
   </data>
   <data name="Not Found" xml:space="preserve">
-    <value>Not Found</value>
+    <value>見つかりません</value>
   </data>
   <data name="Overview" xml:space="preserve">
     <value>概要</value>
@@ -301,4 +301,7 @@
     <value>脆弱性リスクの受容</value>
   </data>
 
+  <data name="My dependency requests" xml:space="preserve">
+    <value>自分の依存関係リクエスト</value>
+  </data>
 </root>

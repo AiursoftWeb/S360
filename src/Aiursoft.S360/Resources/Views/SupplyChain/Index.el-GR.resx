@@ -22,7 +22,7 @@
     <value>Το 10.0.* μπορεί να καλύψει μελλοντικές εκδόσεις. Προτιμήστε μια ακριβή έκδοση όταν θέλετε το εύρος να είναι περιορισμένο.</value>
   </data>
   <data name="A condition on package name, version, source, and expiry. Known vulnerabilities and blocks override approval." xml:space="preserve">
-    <value>Μια συνθήκη για το όνομα, τη версия, την πηγή και τη λήξη. Τα γνωστά ελλείμματα ασφαλείας και οι αποκλείσεις υπερισχύουν της έγκρισης.</value>
+    <value>Μια συνθήκη για το όνομα πακέτου, την έκδοση, την πηγή και τη λήξη. Οι γνωστές ευπάθειες και οι αποκλεισμοί υπερισχύουν της έγκρισης.</value>
   </data>
   <data name="A forbidden name or version. It takes precedence over every approval and trust rule, including for indirect dependencies." xml:space="preserve">
     <value>Απαγορευμένο όνομα ή έκδοση. Έχει προτεραιότητα έναντι κάθε κανόνα έγκρισης και εμπιστοσύνης, συμπεριλαμβανομένων των έμμεσων εξαρτήσεων.</value>
@@ -70,7 +70,7 @@
     <value>Τα εγκεκριμένα εύρη εκδόσεων εξακολουθούν να απαιτούν ανεξάρτητη επαλήθευση του αρχείου και ελέγχους ευπαθειών.</value>
   </data>
   <data name="Authorization" xml:space="preserve">
-    <value>Authorization</value>
+    <value>Εξουσιοδότηση</value>
   </data>
   <data name="Available dependencies" xml:space="preserve">
     <value>Διαθέσιμες εξαρτήσεις</value>
@@ -181,7 +181,7 @@
     <value>Πακέτο</value>
   </data>
   <data name="Package availability follows approved rules and current vulnerability checks." xml:space="preserve">
-    <value>Η διαθεσιμότητα πακέτων ακολουθεί τα ενέχοντα κανόνες και τους τρέχοντες ελέγχους ευρωστίας.</value>
+    <value>Η διαθεσιμότητα πακέτων ακολουθεί τους εγκεκριμένους κανόνες και τους τρέχοντες ελέγχους ευπαθειών.</value>
   </data>
   <data name="Package files are downloaded and checked by your registry. This decision covers package policy and known vulnerabilities." xml:space="preserve">
     <value>Τα αρχεία πακέτων κατεβαίνουν και ελέγχονται από το μητρώο σας. Αυτή η απόφαση καλύπτει την πολιτική πακέτων και τα γνωστά ευρήματα ασφαλείας.</value>
@@ -256,7 +256,7 @@
     <value>Όνομα προμηθευτή</value>
   </data>
   <data name="The approved internal registry URL is part of the rule. Do not use public upstream registries; internal registries mirror from upstream automatically." xml:space="preserve">
-    <value>Το одобрено URL εσωτερικού καταλόγου είναι μέρος του κανόνα. Μην χρησιμοποιείτε δημόσιους καταλόγους προέλευσης· οι εσωτερικοί κατάλογοι αναπαραγούν αυτόματα από την προέλευση.</value>
+    <value>Η εγκεκριμένη διεύθυνση URL του εσωτερικού μητρώου αποτελεί μέρος του κανόνα. Μην χρησιμοποιείτε δημόσια upstream μητρώα· τα εσωτερικά μητρώα συγχρονίζονται αυτόματα από το upstream.</value>
   </data>
   <data name="The approved registry URL is part of the rule. The same package from a different source is not covered." xml:space="preserve">
     <value>Η εγκεκριμένη διεύθυνση URL του μητρώου αποτελεί μέρος του κανόνα. Το ίδιο πακέτο από διαφορετική πηγή δεν καλύπτεται.</value>
@@ -268,7 +268,7 @@
     <value>Ο πιο πρόσφατος συγχρονισμός ευπαθειών απέτυχε. Τα καταγεγραμμένα τεχνουργήματα παραμένουν κρυφά μέχρι να ολοκληρωθεί επιτυχώς ένας έλεγχος.</value>
   </data>
   <data name="The latest vulnerability synchronization failed. The previous completed results remain usable until they expire." xml:space="preserve">
-    <value>Η τελευταία συγχρονισμός ευρωστειών απέτυχε. Τα προηγούμενα ολοκληρωμένα αποτελέσματα παραμένουν διαθέσιμα έως ότου ληξάνουν.</value>
+    <value>Ο πιο πρόσφατος συγχρονισμός ευπαθειών απέτυχε. Τα προηγούμενα ολοκληρωμένα αποτελέσματα παραμένουν αξιοποιήσιμα έως ότου λήξουν.</value>
   </data>
   <data name="The registry URL from which the archive was obtained. It is part of the authorization." xml:space="preserve">
     <value>Το URL του καταλόγου από το οποίο αποκτήθηκε το αρχείο. Αποτελεί μέρος της εξουσιοδότησης.</value>
@@ -292,7 +292,7 @@
     <value>Ο έλεγχος ευπαθειών δεν έχει ολοκληρωθεί ακόμη. Τα καταγεγραμμένα τεχνουργήματα δεν μπορούν να εμφανιστούν ως διαθέσιμα.</value>
   </data>
   <data name="Vulnerability auditing has not completed yet. Reported versions cannot be listed as available." xml:space="preserve">
-    <value>Ο έλεγχος ευρωστημάτων δεν έχει ολοκληρωθεί ακόμη. Οι αναφερόμενες εκδόσεις δεν μπορούν να παραταχθούν ως διαθέσιμες.</value>
+    <value>Ο έλεγχος ευπαθειών δεν έχει ολοκληρωθεί ακόμη. Οι αναφερόμενες εκδόσεις δεν μπορούν να εμφανιστούν ως διαθέσιμες.</value>
   </data>
   <data name="Vulnerability auditing is stale. Recorded artifacts are hidden until a new audit completes." xml:space="preserve">
     <value>Ο έλεγχος ευπαθειών δεν είναι ενημερωμένος. Τα καταγεγραμμένα τεχνουργήματα παραμένουν κρυφά μέχρι να ολοκληρωθεί ένας νέος έλεγχος.</value>

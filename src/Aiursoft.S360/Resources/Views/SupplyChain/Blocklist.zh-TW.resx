@@ -22,7 +22,7 @@
     <value>封鎖規則的優先級高於精確核准和萬用字元信任規則，適用於所有套件來源。</value>
   </data>
   <data name="A matching package is refused regardless of source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
-    <value>相符的套件無論來源、核准狀態，或是否作為直接或轉存依賴項目到達，均會被拒絕。歷史核准與檢查將保留作為稽核證據。</value>
+    <value>相符的套件無論來源、核准狀態，或是否作為直接或間接相依項目引入，均會被拒絕。歷史核准與檢查將保留作為稽核證據。</value>
   </data>
   <data name="A matching package is refused regardless of supplier, source, approval, or whether it arrived as a direct or transitive dependency. Historical approvals and checks remain as audit evidence." xml:space="preserve">
     <value>符合條件的套件一律會遭到拒絕，不受供應商、來源、核准狀態影響，也不論它是直接相依性還是傳遞相依性。過往的核准紀錄與檢查結果仍會保留作為稽核證據。</value>

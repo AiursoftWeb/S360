@@ -88,7 +88,7 @@
     <value>請將此金鑰放入 X-S360-Key 標頭，或透過 S360_CHECK_KEY 環境變數供 S360 CLI 使用。</value>
   </data>
   <data name="Set S360_SERVER and S360_CHECK_KEY in your shell before running s360 check." xml:space="preserve">
-    <value>喺執行 s360 check 之前，請喺你嘅 shell 中設定 S360_SERVER 同 S360_CHECK_KEY。</value>
+    <value>在執行 s360 check 之前，請先在您的 Shell 中設定 S360_SERVER 及 S360_CHECK_KEY。</value>
   </data>
   <data name="Shown Once" xml:space="preserve">
     <value>僅顯示一次</value>
@@ -103,7 +103,7 @@
     <value>總調用次數</value>
   </data>
   <data name="Your New API Key" xml:space="preserve">
-    <value>你嘅新 API 金鑰</value>
+    <value>您的新 API 金鑰</value>
   </data>
 
 </root>

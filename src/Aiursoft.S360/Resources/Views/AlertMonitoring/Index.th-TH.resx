@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Actions" xml:space="preserve">
-    <value>การดำเนินการ</value>
+    <value>การกระทำ</value>
   </data>
   <data name="AlertCenter monitoring" xml:space="preserve">
     <value>การตรวจสอบ AlertCenter</value>
@@ -28,7 +28,7 @@
     <value>คีย์ API ของแอปพลิเคชัน</value>
   </data>
   <data name="Automatically mitigate incidents when the complete baseline is confirmed compliant" xml:space="preserve">
-    <value>ลดความรุนแรงของเหตุการณ์โดยอัตโนมัติเมื่อฐานบรรทัดฐานทั้งหมดได้รับการยืนยันว่าปฏิบัติตามข้อกำหนดแล้ว</value>
+    <value>บรรเทาเหตุการณ์โดยอัตโนมัติเมื่อเบสไลน์ทั้งหมดได้รับการยืนยันว่าปฏิบัติตามข้อกำหนดแล้ว</value>
   </data>
   <data name="Baseline review stopped" xml:space="preserve">
     <value>การตรวจสอบฐานข้อมูลถูกหยุด</value>
@@ -142,7 +142,7 @@
     <value>ซิงโครไนซ์ตอนนี้</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>การตั้งค่านี้ถูกกำหนดทับโดยการตั้งค่าในระบบ</value>
+    <value>การตั้งค่านี้ถูกแทนที่โดยไฟล์กำหนดค่า</value>
   </data>
   <data name="Two incidents, independent recovery" xml:space="preserve">
     <value>สองเหตุการณ์ การกู้คืนแยกจากกัน</value>

@@ -22,13 +22,13 @@
     <value>Dodaj nove uloge</value>
   </data>
   <data name="Add New Users" xml:space="preserve">
-    <value>Dodavanje novih korisnika</value>
+    <value>Dodaj nove korisnike</value>
   </data>
   <data name="Allows assigning or removing roles for any user." xml:space="preserve">
     <value>Omogućuje dodjeljivanje ili uklanjanje uloga za bilo kojeg korisnika.</value>
   </data>
   <data name="Allows modification of role names and their assigned permissions." xml:space="preserve">
-    <value>Omogućuje izmjenu imena uloga i njihovih dodijeljenih dopuštenja.</value>
+    <value>Omogućuje izmjenu imena uloga i njihovih dodijeljenih dozvola.</value>
   </data>
   <data name="Allows modification of user details like email and roles, and can also reset user passwords." xml:space="preserve">
     <value>Omogućuje izmjenu korisničkih podataka poput e-pošte i uloga, te omogućuje i ponovno postavljanje korisničkih lozinki.</value>
@@ -43,13 +43,13 @@
     <value>Omogućuje pregled i izmjenu globalnih postavki aplikacije.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
-    <value>Omogućuje pregled informacija i postavki sustavne razine.</value>
+    <value>Omogućuje pregled informacija i postavki na razini sustava.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
     <value>Omogućuje pregled nadzorne ploče pozadinskih poslova i upravljanje poslovima.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Omogućuje pregled popisa svih dopuštenja i njihovih dodijeljenja ulogama i korisnicima.</value>
+    <value>Omogućuje pregled popisa svih dopuštenja i njihovih dodjela ulogama i korisnicima.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Omogućuje pregled popisa svih korisnika.</value>
@@ -88,7 +88,7 @@
     <value>Uredi informacije o ulozi</value>
   </data>
   <data name="Edit User Information" xml:space="preserve">
-    <value>Uredi korisničke podatke</value>
+    <value>Uređivanje korisničkih informacija</value>
   </data>
   <data name="Grants permission to create new roles." xml:space="preserve">
     <value>Daje dopuštenje za stvaranje novih uloga.</value>
@@ -97,7 +97,7 @@
     <value>Odobrava dopuštenje za stvaranje novih korisničkih računa.</value>
   </data>
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
-    <value>Odobrava dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide u dostupnosti, ali će se svi postavke i predmemori ponovno učitati.</value>
+    <value>Dodjeljuje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se sve postavke i predmemorija ponovno učitati.</value>
   </data>
   <data name="Machine identity may execute dependency checks from CI; browser login alone cannot use the check API." xml:space="preserve">
     <value>Mašinski identitet može izvršiti provjere ovisnosti iz CI-a; sama prijava putem preglednika ne može koristiti API za provjere.</value>
@@ -157,7 +157,7 @@
     <value>Podnošenje zahtjeva za ovisnostima</value>
   </data>
   <data name="View Background Jobs" xml:space="preserve">
-    <value>Prikaži pozadinske poslove</value>
+    <value>Pregled pozadinskih poslova</value>
   </data>
   <data name="View System Context" xml:space="preserve">
     <value>Pregled konteksta sustava</value>

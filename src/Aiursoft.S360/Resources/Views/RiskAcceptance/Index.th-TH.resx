@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="A dependency-request permission and an active advisory are required to submit an exception." xml:space="preserve">
-    <value>จำเป็นต้องมีสิทธิ์ในการขอขึ้นข้อยกเว้นและคำแนะนำที่ใช้งานอยู่ จึงจะส่งข้อยกเว้นได้</value>
+    <value>จำเป็นต้องมีสิทธิ์ส่งคำขอการพึ่งพาและประกาศเตือนช่องโหว่ที่ยังมีผลอยู่ จึงจะส่งข้อยกเว้นได้</value>
   </data>
   <data name="Accept risk server-wide" xml:space="preserve">
     <value>ยอมรับความเสี่ยงทั่วทั้งเซิร์ฟเวอร์</value>
@@ -31,7 +31,7 @@
     <value>การตัดสินใจทั้งหมด</value>
   </data>
   <data name="An approved exception applies to every current and future project using the selected package, source and version scope. It does not fix the vulnerability." xml:space="preserve">
-    <value>ข้อยกเว้นที่ได้รับการอนุมัติจะ适用于กับทุกโครงการปัจจุบันและโครงการในอนาคตที่ใช้ขอบเขตแพ็กเกจ แหล่งที่มา และเวอร์ชันที่เลือกไว้ ไม่สามารถแก้ไขช่องโหว่ได้</value>
+    <value>ข้อยกเว้นที่ได้รับการอนุมัติจะมีผลกับทุกโครงการปัจจุบันและโครงการในอนาคตที่ใช้ขอบเขตแพ็กเกจ แหล่งที่มา และเวอร์ชันที่เลือกไว้ แต่ไม่ได้แก้ไขช่องโหว่</value>
   </data>
   <data name="Assessment, evidence and justification" xml:space="preserve">
     <value>การประเมิน หลักฐาน และเหตุผล</value>

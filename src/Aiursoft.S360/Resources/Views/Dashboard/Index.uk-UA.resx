@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
-    <value>Підтримка «відстрілюй і забудь» для довготривалих завдань (наприклад, електронних листів або штучного інтелекту), із графічним інтерфейсом для управління чергою, паралельною обробкою та скасуванням.</value>
+    <value>Підтримка «запусти й забудь» (fire-and-forget) для тривалих завдань (наприклад, електронної пошти або ШІ) із графічним інтерфейсом для керування чергою, паралельною обробкою та скасуванням.</value>
   </data>
   <data name="A blank date means that no complete vulnerability sync has succeeded yet. Times are UTC." xml:space="preserve">
     <value>Порожня дата означає, що повну синхронізацію даних про вразливості ще не виконано. Час указано за UTC.</value>
@@ -31,7 +31,7 @@
     <value>Повне рішення для автентифікації користувачів та управління профілями, готове до використання з коробки.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Повний рішення для автентифікації користувачів та управління профілями.</value>
+    <value>Повне рішення для автентифікації користувачів та управління профілями.</value>
   </data>
   <data name="A decision you can explain" xml:space="preserve">
     <value>Рішення, яке можна пояснити</value>
@@ -109,7 +109,7 @@
     <value>Автоматичний переклад за допомогою штучного інтелекту на 28 мов для глобального охоплення.</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>Автоматична, заснована на штучному інтелекті переклад у 28 мовах.</value>
+    <value>Автоматичний переклад на 28 мов за допомогою штучного інтелекту.</value>
   </data>
   <data name="Awaiting review" xml:space="preserve">
     <value>Очікує на розгляд</value>
@@ -154,7 +154,7 @@
     <value>Документація</value>
   </data>
   <data name="Consistency Validation" xml:space="preserve">
-    <value>Перевірка сумісності</value>
+    <value>Перевірка узгодженості</value>
   </data>
   <data name="Current baseline reports only; review checks and projects that have not reported are not included. This is not a live production inventory." xml:space="preserve">
     <value>Тільки поточні базові звіти; перевірки та проекти, які не надіслали звіти, не включені. Це не інвентаризація продуктивної середовища в реальному часі.</value>
@@ -175,7 +175,7 @@
     <value>Підготовлено для розгортання в Docker</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Dockerized для легкого розгортання</value>
+    <value>Готово для легкого розгортання в Docker</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Динамічна навігаційна панель</value>
@@ -454,7 +454,7 @@
     <value>Постачальники, правила довіри та безумовні блокування</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Підтримує як змінні середовища, так і налаштування, зберігаються в базі даних, з автоматичним пріоритетом для змінних середовища для безперервного перекриття.</value>
+    <value>Підтримує як змінні середовища, так і налаштування, що зберігаються в базі даних, з автоматичним пріоритетом для змінних середовища для безшовного перевизначення.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Панель навігації автоматично адаптується відповідно до ролей та дозволів користувача.</value>

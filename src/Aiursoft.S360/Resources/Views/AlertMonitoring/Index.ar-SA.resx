@@ -34,7 +34,7 @@
     <value>تم إيقاف مراجعة الخط الأساسي</value>
   </data>
   <data name="Configured" xml:space="preserve">
-    <value>مُهيأة</value>
+    <value>مُعدّ</value>
   </data>
   <data name="Confirmed compliant" xml:space="preserve">
     <value>متوافق مؤكد</value>
@@ -97,7 +97,7 @@
     <value>لا تتوفر خطوط أساس إنتاج مؤهلة للشركة.</value>
   </data>
   <data name="Not configured" xml:space="preserve">
-    <value>غير مُعدّ</value>
+    <value>غير مُهيأ</value>
   </data>
   <data name="Not synchronized in this process yet" xml:space="preserve">
     <value>لم تتم المزامنة في هذه العملية بعد</value>
@@ -115,10 +115,10 @@
     <value>المستودع</value>
   </data>
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
-    <value>تُستأنع عند اكتمال خط الأساس التالي للفرع الافتراضي.</value>
+    <value>تُستأنف عند اكتمال خط الأساس التالي للفرع الافتراضي.</value>
   </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
-    <value>يقوم S360 بتقارير الثغرات الأمنية (CVE) المؤكدة أو مخالفات السياسة في أحدث خط أساس كامل لإنتاج الاعتماديات. يمكن لثغرة أمنية جديدة (CVE) أن تُطلق حادثًا دون إعادة بناء المشروع.</value>
+    <value>يُبلّغ S360 عن ثغرات CVE المؤكدة أو مخالفات السياسات في أحدث خط أساس كامل لتبعيات الإنتاج. يمكن لثغرة CVE جديدة أن تُطلق حادثًا دون إعادة بناء المشروع.</value>
   </data>
   <data name="Save recovery policy" xml:space="preserve">
     <value>حفظ سياسة الاسترداد</value>
@@ -142,7 +142,7 @@
     <value>مزامنة الآن</value>
   </data>
   <data name="This setting is overridden by configuration." xml:space="preserve">
-    <value>تم تجاوز هذا الإعداد بواسطة التهيئة.</value>
+    <value>تم تجاوز هذا الإعداد من خلال التهيئة.</value>
   </data>
   <data name="Two incidents, independent recovery" xml:space="preserve">
     <value>حادثتان، مع تعافٍ مستقل لكل منهما</value>

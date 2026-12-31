@@ -83,6 +83,7 @@ public class CheckController(TrustService trust, TemplateDbContext db,
         if (request.Context.Ecosystem is { Length: > 0 } ecosystem &&
             request.Dependencies.Any(dependency => dependency.Ecosystem != ecosystem))
             return BadRequest("Dependencies must belong to the declared ecosystem.");
+        var repository = PolicyProfileNames.NormalizeRepository(request.Context.Repository ?? request.Project);
         if (purpose == "review")
         {
             // Reviews query policy and vulnerability data without saving project inventory.
@@ -95,7 +96,7 @@ public class CheckController(TrustService trust, TemplateDbContext db,
             {
                 var graphError = DependencyReportGraph.Validate(request, [], request.Dependencies, request.BatchCount == 1);
                 if (graphError != null) return BadRequest(graphError);
-                var decisions = await CheckDependenciesAsync(request.Dependencies, persist: false);
+                var decisions = await CheckDependenciesAsync(request.Dependencies, persist: false, repository);
                 QueueAudit(decisions);
                 return Ok(new CheckResponse
                 {
@@ -170,7 +171,7 @@ public class CheckController(TrustService trust, TemplateDbContext db,
         {
             var sourceAllowed = request.Dependencies.Select(dependency =>
                 AllowedPackageSources.Contains(configuration, dependency.Ecosystem, dependency.Source)).ToArray();
-            var decisions = await CheckDependenciesAsync(request.Dependencies, persist: true);
+            var decisions = await CheckDependenciesAsync(request.Dependencies, persist: true, repository);
             var runTrusted = decisions.All(d => d.Trusted);
             string? runDenialReason = null;
             var requested = request.Dependencies.Where((_, index) => sourceAllowed[index]).ToList();
@@ -280,7 +281,7 @@ public class CheckController(TrustService trust, TemplateDbContext db,
                     }
                     else
                     {
-                        var denied = (await trust.AssessAsync(entireRun)).FirstOrDefault(d => !d.Trusted);
+                        var denied = (await trust.AssessAsync(entireRun, repository)).FirstOrDefault(d => !d.Trusted);
                         runTrusted = denied == null;
                         if (denied != null)
                             runDenialReason = $"Package {denied.Dependency.Ecosystem} " +
@@ -315,13 +316,16 @@ public class CheckController(TrustService trust, TemplateDbContext db,
         }
     }
 
-    private async Task<List<DependencyDecision>> CheckDependenciesAsync(List<Dependency> dependencies, bool persist)
+    private async Task<List<DependencyDecision>> CheckDependenciesAsync(
+        List<Dependency> dependencies,
+        bool persist,
+        string? repository)
     {
         var sourceAllowed = dependencies.Select(dependency =>
             AllowedPackageSources.Contains(configuration, dependency.Ecosystem, dependency.Source)).ToArray();
         var permitted = dependencies.Where((_, index) => sourceAllowed[index]).ToList();
         var assessed = permitted.Count == 0 ? [] : persist
-            ? await trust.CheckAsync(permitted) : await trust.ReviewAsync(permitted);
+            ? await trust.CheckAsync(permitted, repository) : await trust.ReviewAsync(permitted, repository);
         var index = 0;
         return dependencies.Select((dependency, position) => sourceAllowed[position]
             ? assessed[index++]

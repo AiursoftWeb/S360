@@ -16,15 +16,17 @@
                 <select name="ecosystem" class="form-select w-auto" aria-label="@Localizer["Ecosystem"]">
                     <option value="nuget" selected="@(Model.Ecosystem == "nuget")">NuGet</option>
                     <option value="npm" selected="@(Model.Ecosystem == "npm")">npm</option>
+                    <option value="pypi" selected="@(Model.Ecosystem == "pypi")">PyPI</option>
                 </select>
                 <button class="btn btn-outline-primary">@Localizer["Show"]</button>
                 <a asp-action="Index" asp-route-ecosystem="@Model.Ecosystem" class="btn btn-outline-secondary">@Localizer["Available dependencies"]</a>
+                <a asp-controller="LicenseGovernance" asp-action="Index" class="btn btn-outline-secondary">@Localizer["License governance"]</a>
             </form>
             <div class="card mb-4"><div class="card-header"><h2 class="h5 mb-0">@Localizer["Add absolute block"]</h2></div><div class="card-body">
                 <form asp-action="AddBlock" method="post" class="row g-2">
                     <input type="hidden" name="ecosystem" value="@Model.Ecosystem" />
                     <div class="col-md-4"><label class="form-label">@Localizer["Package name or trailing-* pattern"] <span class="s360-field-help" title="@Localizer["Exact names and prefixes are different. ant-design does not automatically cover antd or @ant-design/*."]" aria-label="@Localizer["Exact names and prefixes are different. ant-design does not automatically cover antd or @ant-design/*."]" tabindex="0">?</span></label><input name="packagePattern" required maxlength="214" class="form-control" placeholder="ant-design / @("@ant-design/*")" /></div>
-                    <div class="col-md-2"><label class="form-label">@Localizer["Version pattern"] <span class="s360-field-help" title="@Localizer["Use * to block every version, or an exact version or trailing-* prefix to narrow the block."]" aria-label="@Localizer["Use * to block every version, or an exact version or trailing-* prefix to narrow the block."]" tabindex="0">?</span></label><input name="version" required maxlength="128" value="*" class="form-control" /></div>
+                    <div class="col-md-2"><label class="form-label">@Localizer["Version pattern"] <span class="s360-field-help" title="@Localizer["Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. >=13.0.0 or >=4.20.0 <=4.20.1)."]" aria-label="@Localizer["Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. >=13.0.0 or >=4.20.0 <=4.20.1)."]" tabindex="0">?</span></label><input name="version" required maxlength="128" value="*" class="form-control" /></div>
                     <div class="col-md-6"><label class="form-label">@Localizer["Reason"]</label><input name="reason" required minlength="10" maxlength="2000" class="form-control" /></div>
                     <div class="col-12"><button class="btn btn-danger"><i data-lucide="shield-ban"></i> @Localizer["Block package"]</button></div>
                 </form>
@@ -35,9 +37,23 @@
             }
             @foreach (var rule in Model.Rules)
             {
-                <section class="card mb-3"><div class="card-header d-flex justify-content-between align-items-center">
+                <section class="card mb-3"><div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
                     <h2 class="h6 mb-0"><code>@rule.PackagePattern</code> <span class="text-muted">@@</span> <code>@rule.Version</code></h2>
-                    <span class="badge @((rule.Status == RuleStatus.Approved) ? "bg-danger" : "bg-secondary")">@((rule.Status == RuleStatus.Approved) ? Localizer["Active block"] : Localizer["Disabled"])</span>
+                    <div class="d-flex gap-1 align-items-center">
+                        @if (rule.RuleCategory != RuleCategory.Security)
+                        {
+                            <span class="badge bg-warning text-dark">@rule.RuleCategory</span>
+                        }
+                        @if (!string.Equals(rule.PolicyProfiles, PolicyProfileNames.All, StringComparison.OrdinalIgnoreCase))
+                        {
+                            <span class="badge bg-info text-dark">@rule.PolicyProfiles</span>
+                        }
+                        @if (rule.ManagedPolicyKey != null)
+                        {
+                            <span class="badge bg-light text-dark border">@Localizer["Managed policy"]</span>
+                        }
+                        <span class="badge @((rule.Status == RuleStatus.Approved) ? "bg-danger" : "bg-secondary")">@((rule.Status == RuleStatus.Approved) ? Localizer["Active block"] : Localizer["Disabled"])</span>
+                    </div>
                 </div><div class="card-body">
                     <p class="mb-2">@rule.Justification</p>
                     <p class="text-muted small">@Localizer["Created"] <span data-utc-time="@rule.RequestedAtUtc.ToHtmlDateTime()"></span> · @Localizer["By"] @rule.RequestedByUserId</p>

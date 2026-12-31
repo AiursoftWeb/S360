@@ -5,6 +5,7 @@ using Microsoft.EntityFrameworkCore;
 using System.Security.Claims;
 using Aiursoft.S360.Services;
 using Aiursoft.S360.Services.FileStorage;
+using Aiursoft.S360.Services.Licensing;
 using System.Diagnostics.CodeAnalysis;
 
 namespace Aiursoft.S360;
@@ -62,6 +63,9 @@ public static class ProgramExtends
         
         var settingsService = services.GetRequiredService<GlobalSettingsService>();
         await settingsService.SeedSettingsAsync();
+
+        var licensePolicySync = services.GetRequiredService<LicensePolicySyncService>();
+        await licensePolicySync.SyncBuiltInAsync();
 
         var shouldSeed = await ShouldSeedAsync(db);
         if (!shouldSeed)

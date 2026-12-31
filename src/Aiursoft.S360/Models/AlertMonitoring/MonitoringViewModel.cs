@@ -1,3 +1,4 @@
+using Aiursoft.S360.Entities;
 using Aiursoft.S360.Services.AlertMonitoring;
 using Aiursoft.UiStack.Layout;
 
@@ -13,5 +14,6 @@ public class MonitoringViewModel : UiStackLayoutViewModel
     public BaselineMonitorRun? LastRun { get; init; }
     public IReadOnlyList<BaselineRepository> Repositories { get; init; } = [];
     public IReadOnlyList<string> StoppedRepositories { get; init; } = [];
+    public IReadOnlyList<LicenseExemption> ExpiringLicenseExemptions { get; init; } = [];
     public string? AlertCenterUrl { get; init; }
 }

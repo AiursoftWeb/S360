@@ -189,4 +189,27 @@ public class SqliteMigrationTests
         Assert.AreEqual(0, (await db.Database.GetPendingMigrationsAsync()).Count());
     }
 
+    [TestMethod]
+    public async Task LicenseRedlineMigrationPreservesLegacyRulesWithDefaultAllProfileAndSecurityCategory()
+    {
+        await using var connection = new Microsoft.Data.Sqlite.SqliteConnection("Data Source=:memory:");
+        await connection.OpenAsync();
+        await using var db = new SqliteContext(new DbContextOptionsBuilder<SqliteContext>()
+            .UseSqlite(connection).Options);
+        await db.GetService<IMigrator>().MigrateAsync("20261129100810_AddApiKeyPrefixAndUsageTelemetry");
+        await db.Database.ExecuteSqlRawAsync("""
+            INSERT INTO Rules (Kind, Status, Ecosystem, PackagePattern, Version, Source, IncludePrerelease, Justification, RequestedByUserId, RequestedAtUtc)
+            VALUES (1, 1, 'nuget', 'Legacy.Blocked', '*', '', 0, 'Pre-migration block rule', 'admin', '2026-11-30 00:00:00');
+            """);
+        await db.Database.MigrateAsync();
+        var rule = await db.Rules.SingleAsync();
+        Assert.AreEqual("Legacy.Blocked", rule.PackagePattern);
+        Assert.AreEqual(RuleCategory.Security, rule.RuleCategory);
+        Assert.AreEqual(PolicyProfileNames.All, rule.PolicyProfiles);
+        Assert.IsNull(rule.ManagedPolicyKey);
+        Assert.AreEqual(0, await db.RepositoryPolicyProfiles.CountAsync());
+        Assert.AreEqual(0, await db.LicenseExemptions.CountAsync());
+        Assert.AreEqual(0, (await db.Database.GetPendingMigrationsAsync()).Count());
+    }
+
 }

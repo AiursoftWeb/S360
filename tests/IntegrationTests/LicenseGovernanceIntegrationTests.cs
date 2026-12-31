@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Net;
 using Aiursoft.S360.Entities;
 using Aiursoft.S360.SDK;
@@ -187,7 +188,7 @@ public class LicenseGovernanceIntegrationTests : TestBase
             ["electedLicense"] = "QuestPDF Community Grace",
             ["evidenceRef"] = "Board57#2239",
             ["reason"] = "Attempting invalid 120-day legacy grace window.",
-            ["expiresAtUtc"] = DateTime.UtcNow.AddDays(120).ToString("yyyy-MM-ddTHH:mm")
+            ["expiresAtUtc"] = DateTime.UtcNow.AddDays(120).ToString("yyyy-MM-ddTHH:mm", CultureInfo.InvariantCulture)
         }, tokenUrl: "/LicenseGovernance/Index"))
         {
             Assert.AreEqual(HttpStatusCode.BadRequest, tooLong.StatusCode);
@@ -205,7 +206,7 @@ public class LicenseGovernanceIntegrationTests : TestBase
             ["electedLicense"] = "QuestPDF Community Grace",
             ["evidenceRef"] = "Board57#2239",
             ["reason"] = "Short migration window while migrating RMS to SkiaSharp.",
-            ["expiresAtUtc"] = DateTime.UtcNow.AddDays(20).ToString("yyyy-MM-ddTHH:mm")
+            ["expiresAtUtc"] = DateTime.UtcNow.AddDays(20).ToString("yyyy-MM-ddTHH:mm", CultureInfo.InvariantCulture)
         }, tokenUrl: "/LicenseGovernance/Index"))
         {
             AssertRedirect(created, "/LicenseGovernance?filter=active");

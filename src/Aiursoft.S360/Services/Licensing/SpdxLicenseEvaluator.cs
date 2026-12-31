@@ -76,7 +76,7 @@ public sealed class SpdxLicenseEvaluator
             ? policyProfile
             : PolicyProfileNames.MitOrB2B;
 
-        if (!TryParseOr(tokens, ref cursor, effectiveProfile, out var result) || cursor != tokens.Count)
+        if (!TryParseOr(tokens, ref cursor, effectiveProfile, depth: 0, out var result) || cursor != tokens.Count)
         {
             return new SpdxEvaluationResult(SpdxVerdict.Warn, $"Malformed SPDX expression '{trimmed}'; manual review required.");
         }
@@ -84,16 +84,18 @@ public sealed class SpdxLicenseEvaluator
         return result;
     }
 
+    private const int MaxNestingDepth = 32;
+
     // OR has lower precedence than AND in SPDX 2.x/3.x specification.
-    private bool TryParseOr(List<string> tokens, ref int cursor, string profile, out SpdxEvaluationResult result)
+    private bool TryParseOr(List<string> tokens, ref int cursor, string profile, int depth, out SpdxEvaluationResult result)
     {
-        if (!TryParseAnd(tokens, ref cursor, profile, out result))
+        if (!TryParseAnd(tokens, ref cursor, profile, depth, out result))
             return false;
 
         while (cursor < tokens.Count && tokens[cursor].Equals("OR", StringComparison.OrdinalIgnoreCase))
         {
             cursor++;
-            if (!TryParseAnd(tokens, ref cursor, profile, out var right))
+            if (!TryParseAnd(tokens, ref cursor, profile, depth, out var right))
                 return false;
 
             // Disjunction: pick the branch with lowest legal risk.
@@ -104,15 +106,15 @@ public sealed class SpdxLicenseEvaluator
         return true;
     }
 
-    private bool TryParseAnd(List<string> tokens, ref int cursor, string profile, out SpdxEvaluationResult result)
+    private bool TryParseAnd(List<string> tokens, ref int cursor, string profile, int depth, out SpdxEvaluationResult result)
     {
-        if (!TryParseAtom(tokens, ref cursor, profile, out result))
+        if (!TryParseAtom(tokens, ref cursor, profile, depth, out result))
             return false;
 
         while (cursor < tokens.Count && tokens[cursor].Equals("AND", StringComparison.OrdinalIgnoreCase))
         {
             cursor++;
-            if (!TryParseAtom(tokens, ref cursor, profile, out var right))
+            if (!TryParseAtom(tokens, ref cursor, profile, depth, out var right))
                 return false;
 
             // Conjunction: pick the branch with highest legal risk.
@@ -123,16 +125,16 @@ public sealed class SpdxLicenseEvaluator
         return true;
     }
 
-    private bool TryParseAtom(List<string> tokens, ref int cursor, string profile, out SpdxEvaluationResult result)
+    private bool TryParseAtom(List<string> tokens, ref int cursor, string profile, int depth, out SpdxEvaluationResult result)
     {
         result = new SpdxEvaluationResult(SpdxVerdict.Warn, "Unexpected end of SPDX expression.");
-        if (cursor >= tokens.Count)
+        if (depth > MaxNestingDepth || cursor >= tokens.Count)
             return false;
 
         if (tokens[cursor] == "(")
         {
             cursor++;
-            if (!TryParseOr(tokens, ref cursor, profile, out result))
+            if (!TryParseOr(tokens, ref cursor, profile, depth + 1, out result))
                 return false;
             if (cursor >= tokens.Count || tokens[cursor] != ")")
                 return false;
@@ -178,9 +180,10 @@ public sealed class SpdxLicenseEvaluator
             return new SpdxEvaluationResult(SpdxVerdict.Block, $"Blocked redline license '{full}'.");
         }
 
-        // GPL-2.0* / GPL-3.0* are profile-dependent:
+        // GPL-1.0* / GPL-2.0* / GPL-3.0* are profile-dependent:
         // mit-or-b2b => BLOCK; os-gpl => ALLOW; internal-tool => WARN.
-        if (MatchesWildcard("GPL-2.0*", id) || MatchesWildcard("GPL-3.0*", id) ||
+        if (MatchesWildcard("GPL-1.0*", id) || MatchesWildcard("GPL-2.0*", id) || MatchesWildcard("GPL-3.0*", id) ||
+            id.Equals("GPL-1.0", StringComparison.OrdinalIgnoreCase) ||
             id.Equals("GPL-2.0", StringComparison.OrdinalIgnoreCase) ||
             id.Equals("GPL-3.0", StringComparison.OrdinalIgnoreCase))
         {

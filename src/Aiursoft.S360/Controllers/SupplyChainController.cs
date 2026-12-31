@@ -593,12 +593,12 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
         string version,
         string? reason,
         RuleCategory ruleCategory = RuleCategory.Security,
-        string policyProfiles = PolicyProfileNames.All)
+        string? policyProfiles = null)
     {
         var normalizedProfiles = string.IsNullOrWhiteSpace(policyProfiles)
             ? PolicyProfileNames.All
             : policyProfiles.Trim().ToLowerInvariant();
-        if (ecosystem is not ("nuget" or "npm" or "pypi") || !TrustPattern.IsValid(packagePattern) ||
+        if (!ModelState.IsValid || ecosystem is not ("nuget" or "npm" or "pypi") || !TrustPattern.IsValid(packagePattern) ||
             !VersionRangeMatcher.IsValidRangeOrPattern(version, ecosystem) ||
             !Enum.IsDefined(ruleCategory) ||
             !PolicyProfileNames.IsValidPolicyProfilesList(normalizedProfiles) ||
@@ -646,7 +646,8 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
         var normalizedProfiles = string.IsNullOrWhiteSpace(policyProfiles)
             ? block.PolicyProfiles
             : policyProfiles.Trim().ToLowerInvariant();
-        if (!TrustPattern.IsValid(packagePattern) || !VersionRangeMatcher.IsValidRangeOrPattern(version, block.Ecosystem) ||
+        if (!ModelState.IsValid || !TrustPattern.IsValid(packagePattern) || !VersionRangeMatcher.IsValidRangeOrPattern(version, block.Ecosystem) ||
+            (ruleCategory.HasValue && !Enum.IsDefined(ruleCategory.Value)) ||
             !PolicyProfileNames.IsValidPolicyProfilesList(normalizedProfiles) ||
             string.IsNullOrWhiteSpace(reason) || reason.Length > 2000 ||
             string.IsNullOrWhiteSpace(changeReason) || changeReason.Length > 1000) return BadRequest();
@@ -655,7 +656,8 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
         var nextCategory = ruleCategory ?? block.RuleCategory;
         var nextProfiles = PolicyProfileNames.NormalizePolicyProfiles(normalizedProfiles.Split(','));
         var description = $"Reason: {changeReason.Trim()}. Changed {block.PackagePattern} @ {block.Version} " +
-                          $"({block.Justification}) to {packagePattern} @ {version.Trim()} ({reason}).";
+                          $"[{block.RuleCategory}, {block.PolicyProfiles}] ({block.Justification}) to " +
+                          $"{packagePattern} @ {version.Trim()} [{nextCategory}, {nextProfiles}] ({reason}).";
         db.RuleChanges.Add(new RuleChange
         {
             RuleId = id,

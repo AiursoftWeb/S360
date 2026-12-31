@@ -51,13 +51,17 @@ public static class VersionRangeMatcher
     /// When <paramref name="excludeUpperBoundPrerelease"/> is true, a strict upper bound like "&lt;5.0.0"
     /// excludes prereleases of 5.0.0 (such as "5.0.0-alpha.1"), preventing major-version prereleases
     /// from slipping into a major-locked exemption.
+    /// When <paramref name="includeLowerBoundPrerelease"/> is true, an inclusive lower bound like "&gt;=8.0.0"
+    /// also matches prereleases of 8.0.0 (such as "8.0.0-rc.1"), preventing commercial/copyleft cutoff
+    /// prereleases from bypassing block rules.
     /// </summary>
     public static bool Matches(
         string pattern,
         string concreteVersion,
         string ecosystem,
         bool includePrerelease = true,
-        bool excludeUpperBoundPrerelease = false)
+        bool excludeUpperBoundPrerelease = false,
+        bool includeLowerBoundPrerelease = false)
     {
         if (string.IsNullOrWhiteSpace(pattern) || string.IsNullOrWhiteSpace(concreteVersion))
             return false;
@@ -80,7 +84,9 @@ public static class VersionRangeMatcher
             {
                 ComparatorOp.Equal => cmp == 0,
                 ComparatorOp.GreaterThan => cmp > 0,
-                ComparatorOp.GreaterOrEqual => cmp >= 0,
+                ComparatorOp.GreaterOrEqual => cmp >= 0 || (includeLowerBoundPrerelease &&
+                    clause.Version.Prerelease == null && candidate.Prerelease != null &&
+                    SameNumericParts(candidate.Parts, clause.Version.Parts)),
                 ComparatorOp.LessThan => cmp < 0 && !(excludeUpperBoundPrerelease &&
                     clause.Version.Prerelease == null && candidate.Prerelease != null &&
                     SameNumericParts(candidate.Parts, clause.Version.Parts)),
@@ -129,7 +135,7 @@ public static class VersionRangeMatcher
             return false;
 
         if (!approvalVersion.EndsWith(".*", StringComparison.Ordinal) && approvalVersion != "*")
-            return Matches(trimmedBlock, approvalVersion, ecosystem, includePrerelease: true);
+            return Matches(trimmedBlock, approvalVersion, ecosystem, includePrerelease: true, includeLowerBoundPrerelease: true);
 
         // Compute the approval interval [approvalLower, approvalUpper)
         var approvalLower = new OsvRangeMatcher.ParsedPackageVersion(

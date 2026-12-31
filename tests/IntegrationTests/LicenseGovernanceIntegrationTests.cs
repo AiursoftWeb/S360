@@ -208,4 +208,79 @@ public class LicenseGovernanceIntegrationTests : TestBase
         StringAssert.Contains(pypiBlocklist, "PyMuPDF");
         StringAssert.Contains(pypiBlocklist, "ultralytics");
     }
+
+    [TestMethod]
+    public async Task EditBlockRejectsInvalidRuleCategoryAndAuditsCategoryAndProfileChanges()
+    {
+        await LoginAsAdmin();
+        int blockId;
+        var pkgName = "SecBlock" + Guid.NewGuid().ToString("N")[..8];
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var block = new PackageRule
+            {
+                Kind = RuleKind.Block,
+                Status = RuleStatus.Approved,
+                RuleCategory = RuleCategory.Security,
+                PolicyProfiles = PolicyProfileNames.All,
+                Ecosystem = "nuget",
+                PackagePattern = pkgName,
+                Version = "*",
+                Justification = "Initial security incident block"
+            };
+            db.Rules.Add(block);
+            await db.SaveChangesAsync();
+            blockId = block.Id;
+        }
+
+        // Invalid enum value must return 400 and leave Security category intact
+        using (var invalid = await PostForm("/SupplyChain/EditBlock", new Dictionary<string, string>
+        {
+            ["id"] = blockId.ToString(),
+            ["packagePattern"] = pkgName,
+            ["version"] = "*",
+            ["reason"] = "Attempted category downgrade",
+            ["changeReason"] = "Invalid enum attack test",
+            ["ruleCategory"] = "99"
+        }, tokenUrl: "/SupplyChain/Blocklist?ecosystem=nuget"))
+        {
+            Assert.AreEqual(HttpStatusCode.BadRequest, invalid.StatusCode);
+        }
+
+        using (var verifyAfterInvalid = Server!.Services.CreateScope())
+        {
+            var db = verifyAfterInvalid.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var untouched = await db.Rules.SingleAsync(r => r.Id == blockId);
+            Assert.AreEqual(RuleCategory.Security, untouched.RuleCategory);
+            Assert.AreEqual(PolicyProfileNames.All, untouched.PolicyProfiles);
+        }
+
+        // Valid category and profile update succeeds and records both in RuleChange audit trail
+        using (var valid = await PostForm("/SupplyChain/EditBlock", new Dictionary<string, string>
+        {
+            ["id"] = blockId.ToString(),
+            ["packagePattern"] = pkgName,
+            ["version"] = ">=2.0.0",
+            ["reason"] = "Reclassified as copyleft restriction",
+            ["changeReason"] = "Legal review reclassified block category",
+            ["ruleCategory"] = nameof(RuleCategory.LicenseCopyleft),
+            ["policyProfiles"] = PolicyProfileNames.MitOrB2B
+        }, tokenUrl: "/SupplyChain/Blocklist?ecosystem=nuget"))
+        {
+            Assert.AreEqual(HttpStatusCode.Redirect, valid.StatusCode);
+        }
+
+        using (var verifyAfterValid = Server!.Services.CreateScope())
+        {
+            var db = verifyAfterValid.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var updated = await db.Rules.SingleAsync(r => r.Id == blockId);
+            Assert.AreEqual(RuleCategory.LicenseCopyleft, updated.RuleCategory);
+            Assert.AreEqual(PolicyProfileNames.MitOrB2B, updated.PolicyProfiles);
+
+            var change = await db.RuleChanges.SingleAsync(c => c.RuleId == blockId);
+            StringAssert.Contains(change.Reason, "[Security, all]");
+            StringAssert.Contains(change.Reason, "[LicenseCopyleft, mit-or-b2b]");
+        }
+    }
 }

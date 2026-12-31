@@ -179,6 +179,21 @@ public class LicenseRedlinePolicyTests
     [DataRow("nuget", "Telerik.UI.for.Blazor", "6.0.0", PolicyProfileNames.MitOrB2B, true)]
     [DataRow("nuget", "GemBox.Document", "35.0.0", PolicyProfileNames.MitOrB2B, true)]
     [DataRow("nuget", "Spire.PDF", "10.1.0", PolicyProfileNames.MitOrB2B, true)]
+    // Lower-bound prereleases at the commercial/AGPL/SponsorLink cutoff MUST be blocked
+    [DataRow("nuget", "QuestPDF", "2023.4.0-alpha.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "SixLabors.ImageSharp", "3.0.0-rc.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "SixLabors.Fonts", "2.0.0-beta.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "SixLabors.ImageSharp.Drawing", "2.0.0-beta.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "FluentAssertions", "8.0.0-rc.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "MediatR", "13.0.0-preview.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "AutoMapper", "15.0.0-rc.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "MassTransit", "9.0.0-develop.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "EPPlus", "5.0.0-beta", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "NPOI", "2.8.0-rc.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "PDFsharp", "6.5.0-preview-1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("nuget", "Moq", "4.20.0-rc1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("npm", "tinymce", "7.0.0-rc.1", PolicyProfileNames.MitOrB2B, true)]
+    [DataRow("npm", "handsontable", "7.0.0-beta.1", PolicyProfileNames.MitOrB2B, true)]
     // npm rules
     [DataRow("npm", "ag-grid-enterprise", "37.0.0", PolicyProfileNames.MitOrB2B, true)]
     [DataRow("npm", "ag-grid-community", "37.0.0", PolicyProfileNames.MitOrB2B, false)]
@@ -301,7 +316,12 @@ public class LicenseRedlinePolicyTests
             policyProfile: PolicyProfileNames.MitOrB2B, exemptions: [activeExemption], repository: "aiursoft/kahla");
         Assert.IsFalse(blockedInKahla.Trusted);
 
-        // Prerelease of next major (2025.0.0-alpha.1) must NOT slip under "<2025.0.0"
+        // Prereleases at BOTH ends of an exemption range (>=2024.10.0 <2025.0.0) must NOT slip in (strict-in, strict-out)
+        var lowerPrerelease = new Dependency { Ecosystem = "nuget", Name = "QuestPDF", Version = "2024.10.0-alpha.1", Source = NuGetSource };
+        var blockedLowerPre = TrustService.Evaluate(lowerPrerelease, [approval], blocks, now,
+            policyProfile: PolicyProfileNames.MitOrB2B, exemptions: [activeExemption], repository: "aiursoft/rms");
+        Assert.IsFalse(blockedLowerPre.Trusted);
+
         var nextMajorPrerelease = new Dependency { Ecosystem = "nuget", Name = "QuestPDF", Version = "2025.0.0-alpha.1", Source = NuGetSource };
         var blockedMajorPre = TrustService.Evaluate(nextMajorPrerelease, [approval], blocks, now,
             policyProfile: PolicyProfileNames.MitOrB2B, exemptions: [activeExemption], repository: "aiursoft/rms");
@@ -404,6 +424,8 @@ public class LicenseRedlinePolicyTests
     [DataRow("EPL-2.0 OR GPL-3.0", PolicyProfileNames.MitOrB2B, SpdxVerdict.Warn)]
     [DataRow("MIT AND AGPL-3.0-only", PolicyProfileNames.MitOrB2B, SpdxVerdict.Block)]
     [DataRow("MIT AND Apache-2.0", PolicyProfileNames.MitOrB2B, SpdxVerdict.Allow)]
+    [DataRow("GPL-1.0-only", PolicyProfileNames.MitOrB2B, SpdxVerdict.Block)]
+    [DataRow("GPL-1.0-or-later", PolicyProfileNames.OsGpl, SpdxVerdict.Allow)]
     [DataRow("GPL-2.0-only WITH Universal-FOSS-exception-1.0", PolicyProfileNames.MitOrB2B, SpdxVerdict.Block)]
     [DataRow("GPL-2.0-only WITH Universal-FOSS-exception-1.0", PolicyProfileNames.OsGpl, SpdxVerdict.Allow)]
     [DataRow("GPL-2.0-only WITH Universal-FOSS-exception-1.0", PolicyProfileNames.InternalTool, SpdxVerdict.Warn)]
@@ -420,6 +442,15 @@ public class LicenseRedlinePolicyTests
         var evaluator = SpdxLicenseEvaluator.CreateFromBuiltInPolicy();
         var result = evaluator.Evaluate(expression, profile);
         Assert.AreEqual(expected, result.Verdict, $"Expression '{expression}' under '{profile}': {result.Reason}");
+    }
+
+    [TestMethod]
+    public void SpdxEvaluatorRejectsExcessiveParenthesisNestingAsWarn()
+    {
+        var evaluator = SpdxLicenseEvaluator.CreateFromBuiltInPolicy();
+        var deep = new string('(', 64) + "MIT" + new string(')', 64);
+        var result = evaluator.Evaluate(deep);
+        Assert.AreEqual(SpdxVerdict.Warn, result.Verdict);
     }
 
     [TestMethod]

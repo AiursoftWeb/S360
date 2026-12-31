@@ -64,7 +64,8 @@ public static partial class BlockRulePolicy
             concreteVersion,
             ecosystem,
             includePrerelease: true,
-            excludeUpperBoundPrerelease: false);
+            excludeUpperBoundPrerelease: false,
+            includeLowerBoundPrerelease: true);
 
     public static PackageRule? Match(
         IEnumerable<PackageRule> rules,

@@ -101,6 +101,9 @@ public class LicenseGovernanceController(
             return BadRequest("Provide a valid repository path (e.g. aiursoft/anduinos-2), policy profile, and reason (10-1000 characters).");
         }
 
+        if (!ModelState.IsValid)
+            return BadRequest("Invalid request parameters.");
+
         var userId = users.GetUserId(User);
         if (userId == null) return Unauthorized();
 
@@ -158,6 +161,9 @@ public class LicenseGovernanceController(
         string? reason,
         DateTime expiresAtUtc)
     {
+        if (!ModelState.IsValid)
+            return BadRequest("Invalid request parameters.");
+
         var userId = users.GetUserId(User);
         if (userId == null) return Unauthorized();
 
@@ -206,6 +212,9 @@ public class LicenseGovernanceController(
     {
         if (string.IsNullOrWhiteSpace(reason) || reason.Trim().Length > 2000)
             return BadRequest("A revocation reason (1-2000 characters) is required.");
+
+        if (!ModelState.IsValid)
+            return BadRequest("Invalid request parameters.");
 
         var userId = users.GetUserId(User);
         if (userId == null) return Unauthorized();

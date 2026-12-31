@@ -11,6 +11,52 @@ public class LicenseGovernanceIntegrationTests : TestBase
 {
     private readonly string _secret = Guid.NewGuid().ToString("N");
     private readonly string _source = "https://nupkg.license.example/" + Guid.NewGuid().ToString("N") + "/index.json";
+    private bool _touchedAuditState;
+    private bool _createdAuditRow;
+    private DateTime? _prevAttemptAtUtc;
+    private DateTime? _prevSuccessfulAttemptAtUtc;
+    private DateTime? _prevSuccessAtUtc;
+    private int? _createdBlockId;
+
+    [TestCleanup]
+    public override async Task CleanServer()
+    {
+        if (Server != null)
+        {
+            GetService<IConfiguration>()["SupplyChain:NuGetSources:8"] = null;
+            using var scope = Server.Services.CreateScope();
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            var keyHash = ApiKeyPermissions.Hash(_secret);
+            db.ApiKeys.RemoveRange(await db.ApiKeys.Where(k => k.SecretHash == keyHash).ToListAsync());
+            db.Rules.RemoveRange(await db.Rules.Where(r => r.Source == _source).ToListAsync());
+            if (_createdBlockId.HasValue)
+            {
+                var blockId = _createdBlockId.Value;
+                db.RuleChanges.RemoveRange(await db.RuleChanges.Where(c => c.RuleId == blockId).ToListAsync());
+                db.Rules.RemoveRange(await db.Rules.Where(r => r.Id == blockId).ToListAsync());
+            }
+            db.LicenseExemptions.RemoveRange(await db.LicenseExemptions.Where(e => e.ExemptionCode == "EX-INT-001").ToListAsync());
+            if (_touchedAuditState)
+            {
+                var audit = await db.VulnerabilitySyncStates.FirstOrDefaultAsync();
+                if (audit != null)
+                {
+                    if (_createdAuditRow)
+                    {
+                        db.VulnerabilitySyncStates.Remove(audit);
+                    }
+                    else
+                    {
+                        audit.LastAttemptAtUtc = _prevAttemptAtUtc;
+                        audit.LastSuccessfulAttemptAtUtc = _prevSuccessfulAttemptAtUtc;
+                        audit.LastSuccessAtUtc = _prevSuccessAtUtc;
+                    }
+                }
+            }
+            await db.SaveChangesAsync();
+        }
+        await base.CleanServer();
+    }
 
     private async Task AuthorizeAndSeedApprovalsAsync(params string[] packageNames)
     {
@@ -46,9 +92,17 @@ public class LicenseGovernanceIntegrationTests : TestBase
         var audit = await db.VulnerabilitySyncStates.FirstOrDefaultAsync();
         if (audit == null)
         {
+            _createdAuditRow = true;
             audit = new VulnerabilitySyncState();
             db.VulnerabilitySyncStates.Add(audit);
         }
+        else if (!_touchedAuditState)
+        {
+            _prevAttemptAtUtc = audit.LastAttemptAtUtc;
+            _prevSuccessfulAttemptAtUtc = audit.LastSuccessfulAttemptAtUtc;
+            _prevSuccessAtUtc = audit.LastSuccessAtUtc;
+        }
+        _touchedAuditState = true;
         audit.LastAttemptAtUtc = now.AddMinutes(-2);
         audit.LastSuccessfulAttemptAtUtc = now.AddMinutes(-2);
         audit.LastSuccessAtUtc = now;
@@ -232,6 +286,7 @@ public class LicenseGovernanceIntegrationTests : TestBase
             db.Rules.Add(block);
             await db.SaveChangesAsync();
             blockId = block.Id;
+            _createdBlockId = blockId;
         }
 
         // Invalid enum value must return 400 and leave Security category intact

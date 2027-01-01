@@ -10,6 +10,7 @@ using Aiursoft.S360.InMemory;
 using Aiursoft.S360.MySql;
 using Aiursoft.S360.Services.Authentication;
 using Aiursoft.S360.Services.BackgroundJobs;
+using Aiursoft.S360.Services.Licensing;
 using Aiursoft.S360.Sqlite;
 using Aiursoft.UiStack.Layout;
 using Aiursoft.UiStack.Navigation;
@@ -73,6 +74,9 @@ public class Startup : IWebStartup
         services.AddTransient<OsvRequestHandler>();
         services.AddHttpClient<OsvClient>(client => client.Timeout = TimeSpan.FromMinutes(2))
             .AddHttpMessageHandler<OsvRequestHandler>();
+        services.AddHttpClient(RegistryLicenseMetadataFetcher.ClientName, client => client.Timeout = TimeSpan.FromSeconds(15))
+            .ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler { AllowAutoRedirect = false });
+        services.AddSingleton<ILicenseMetadataFetcher, RegistryLicenseMetadataFetcher>();
         services.AddScoped<PackageResolutionService>();
         services.AddAssemblyDependencies(typeof(Startup).Assembly);
         services.AddSingleton<NavigationState<Startup>>();
@@ -87,6 +91,7 @@ public class Startup : IWebStartup
         var buildCheckRetentionJob = services.RegisterBackgroundJob<BuildCheckRetentionJob>();
         var baselineIncidentSyncJob = services.RegisterBackgroundJob<BaselineIncidentSyncJob>();
         var vulnerabilityAuditJob = services.RegisterBackgroundJob<VulnerabilityAuditJob>();
+        var licenseAuditJob = services.RegisterBackgroundJob<LicenseAuditJob>();
         var dependencyResolutionJob = services.RegisterBackgroundJob<DependencyResolutionJob>();
 
         // Scheduled tasks (attach a schedule to any registered background job)
@@ -102,6 +107,10 @@ public class Startup : IWebStartup
             registration: vulnerabilityAuditJob,
             period: TimeSpan.FromHours(6),
             startDelay: TimeSpan.FromMinutes(2));
+        services.RegisterScheduledTask(
+            registration: licenseAuditJob,
+            period: TimeSpan.FromHours(6),
+            startDelay: TimeSpan.FromMinutes(3));
         services.RegisterScheduledTask(
             registration: dependencyResolutionJob,
             period: TimeSpan.FromMinutes(1),

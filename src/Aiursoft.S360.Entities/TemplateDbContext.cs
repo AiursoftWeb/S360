@@ -51,6 +51,7 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
         builder.Entity<LicenseExemption>().HasIndex(e => e.ExpiresAtUtc);
         builder.Entity<RuleChange>().HasIndex(r => new { r.RuleId, r.ReviewedAtUtc });
         builder.Entity<PackageVersion>().HasIndex(a => new { a.Ecosystem, a.Name, a.Version });
+        builder.Entity<PackageVersion>().HasIndex(a => a.LicenseCheckedAtUtc);
         builder.Entity<DependencyApplication>().HasIndex(a => new { a.RequestedByUserId, a.CreatedAtUtc });
         builder.Entity<ApplicationPackage>().HasIndex(p => new { p.ApplicationId, p.PackageVersionId }).IsUnique();
         builder.Entity<BuildCheck>().HasIndex(c => new { c.Project, c.CreatedAtUtc });

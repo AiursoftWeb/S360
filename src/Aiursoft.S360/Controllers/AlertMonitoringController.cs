@@ -7,6 +7,7 @@ using Aiursoft.S360.Models.AlertMonitoring;
 using Aiursoft.S360.Services;
 using Aiursoft.S360.Services.AlertMonitoring;
 using Aiursoft.S360.Services.BackgroundJobs;
+using Aiursoft.S360.Services.Licensing;
 using Aiursoft.UiStack.Navigation;
 using Aiursoft.WebTools.Attributes;
 using Microsoft.AspNetCore.Authorization;
@@ -19,7 +20,8 @@ namespace Aiursoft.S360.Controllers;
 [Authorize(Policy = AppPermissionNames.CanManageAlertCenterIntegration)]
 [LimitPerMin]
 public sealed class AlertMonitoringController(TemplateDbContext db, GlobalSettingsService settings, AlertCenterSettingsProvider settingsProvider,
-    BaselineMonitoringService monitoring, BaselineMonitorState state, BackgroundJobRegistry jobs, ServiceTaskQueue queue,
+    BaselineMonitoringService monitoring, BaselineMonitorState state, LicenseGovernanceOverviewService licenseOverview,
+    BackgroundJobRegistry jobs, ServiceTaskQueue queue,
     IStringLocalizer<AlertMonitoringController> localizer) : Controller
 {
     [RenderInNavBar(NavGroupName = "Account & Admin", NavGroupOrder = 9999, CascadedLinksGroupName = "Administration",
@@ -40,6 +42,7 @@ public sealed class AlertMonitoringController(TemplateDbContext db, GlobalSettin
             .Where(e => e.Status == LicenseExemptionStatus.Active && e.ExpiresAtUtc > now && e.ExpiresAtUtc <= warningCutoff)
             .OrderBy(e => e.ExpiresAtUtc)
             .ToListAsync();
+        var licenseAudit = await licenseOverview.BuildAsync();
         return this.StackView(new MonitoringViewModel
         {
             Enabled = configuration.Enabled, ApiKeyConfigured = !string.IsNullOrWhiteSpace(configuration.ApiKey),
@@ -47,6 +50,7 @@ public sealed class AlertMonitoringController(TemplateDbContext db, GlobalSettin
             LastRun = state.LastRun, Repositories = preview.Repositories,
             StoppedRepositories = preview.StoppedRepositories.Order(StringComparer.Ordinal).ToList(),
             ExpiringLicenseExemptions = expiringExemptions,
+            LicenseAuditOverview = licenseAudit,
             AlertCenterUrl = alertCenterUrl
         });
     }

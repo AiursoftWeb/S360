@@ -517,6 +517,21 @@ namespace Aiursoft.S360.MySql.Migrations
                     b.Property<DateTime?>("LastCheckedAtUtc")
                         .HasColumnType("datetime(6)");
 
+                    b.Property<DateTime?>("LicenseCheckedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("LicenseExpression")
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("LicenseType")
+                        .HasMaxLength(32)
+                        .HasColumnType("varchar(32)");
+
+                    b.Property<string>("LicenseUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasMaxLength(214)
@@ -533,6 +548,8 @@ namespace Aiursoft.S360.MySql.Migrations
                         .HasColumnType("varchar(128)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("LicenseCheckedAtUtc");
 
                     b.HasIndex("Ecosystem", "Name", "Version");
 

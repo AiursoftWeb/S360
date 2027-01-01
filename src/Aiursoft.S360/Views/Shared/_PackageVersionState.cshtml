@@ -1,3 +1,4 @@
+@using Aiursoft.S360.Services.Licensing
 @using Aiursoft.WebTools
 @model Aiursoft.S360.Models.SupplyChainViewModels.PackageVersionState
 <div class="s360-version-facts" data-version-state="@Model.Dependency.Version">
@@ -13,6 +14,18 @@
             <span>@accepted.Advisory.SourceId · @accepted.Rule.Justification</span>
             <span>@Localizer["Expires at"]: <span data-utc-time="@accepted.Rule.ExpiresAtUtc?.ToHtmlDateTime()"></span></span>
         </div>
+    }
+    @if (Model.License is { Verdict: LicenseComplianceVerdict.Blocked } blockedLicense)
+    {
+        <span class="s360-state s360-state-protected" data-state="license-blocked"><i data-lucide="scale" aria-hidden="true"></i>@(blockedLicense.Flip != null ? Localizer["License flip blocked"] : Localizer["License policy blocked"]): @blockedLicense.DisplayLabel</span>
+    }
+    else if (Model.License is { Verdict: LicenseComplianceVerdict.ReviewRequired } warningLicense)
+    {
+        <span class="s360-state s360-state-warning" data-state="license-review"><i data-lucide="scale" aria-hidden="true"></i>@Localizer["License review required (P1)"]: @warningLicense.DisplayLabel</span>
+    }
+    else if (Model.License is { Verdict: LicenseComplianceVerdict.Allowed } allowedLicense)
+    {
+        <span class="s360-state s360-state-neutral" data-state="license-allowed"><i data-lucide="scale" aria-hidden="true"></i>@Localizer["License"]: @allowedLicense.DisplayLabel@(allowedLicense.AppliedExemption != null ? $" ({allowedLicense.AppliedExemption.ExemptionCode})" : string.Empty)</span>
     }
     @if (!Model.Authorized)
     {

@@ -212,4 +212,35 @@ public class SqliteMigrationTests
         Assert.AreEqual(0, (await db.Database.GetPendingMigrationsAsync()).Count());
     }
 
+    [TestMethod]
+    public async Task PackageVersionLicenseMetadataMigrationPreservesExistingArtifactsWithNullMetadata()
+    {
+        await using var connection = new Microsoft.Data.Sqlite.SqliteConnection("Data Source=:memory:");
+        await connection.OpenAsync();
+        await using var db = new SqliteContext(new DbContextOptionsBuilder<SqliteContext>()
+            .UseSqlite(connection).Options);
+        await db.GetService<IMigrator>().MigrateAsync("20261231181900_AddLicenseRedlineGovernance");
+        await db.Database.ExecuteSqlRawAsync("""
+            INSERT INTO PackageVersions (Ecosystem, Name, Version, Source, FirstSeenAtUtc)
+            VALUES ('nuget', 'Newtonsoft.Json', '13.0.4', 'https://nupkg.aiursoft.com/v3/index.json', '2026-12-31 00:00:00');
+            """);
+        await db.Database.MigrateAsync();
+        var artifact = await db.PackageVersions.SingleAsync();
+        Assert.AreEqual("Newtonsoft.Json", artifact.Name);
+        Assert.IsNull(artifact.LicenseType);
+        Assert.IsNull(artifact.LicenseExpression);
+        Assert.IsNull(artifact.LicenseUrl);
+        Assert.IsNull(artifact.LicenseCheckedAtUtc);
+        artifact.LicenseType = PackageLicenseTypes.Expression;
+        artifact.LicenseExpression = "MIT";
+        artifact.LicenseUrl = "https://licenses.nuget.org/MIT";
+        artifact.LicenseCheckedAtUtc = new DateTime(2027, 1, 1, 0, 0, 0, DateTimeKind.Utc);
+        await db.SaveChangesAsync();
+        db.ChangeTracker.Clear();
+        var reloaded = await db.PackageVersions.SingleAsync();
+        Assert.AreEqual(PackageLicenseTypes.Expression, reloaded.LicenseType);
+        Assert.AreEqual("MIT", reloaded.LicenseExpression);
+        Assert.AreEqual(0, (await db.Database.GetPendingMigrationsAsync()).Count());
+    }
+
 }

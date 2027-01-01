@@ -300,6 +300,7 @@ public class CheckController(TrustService trust, TemplateDbContext db,
                 await baselineReview.ClearResumedStopAsync(resume);
             }
             QueueAudit(decisions, check.Dependencies.Any(d => d.PackageVersion is { LastCheckedAtUtc: null }));
+            QueueLicenseAudit(check.Dependencies.Any(d => d.PackageVersion is { LicenseCheckedAtUtc: null }));
             return Ok(new CheckResponse
             {
                 SolutionGraphVersion = request.SolutionGraph == null ? 0 : 1,
@@ -344,6 +345,18 @@ public class CheckController(TrustService trust, TemplateDbContext db,
             !admission.TryQueueAudit()) return;
         cache.Set("s360-osv-audit-queued", true, TimeSpan.FromMinutes(5));
         jobs.TriggerNow<VulnerabilityAuditJob>();
+    }
+
+    private void QueueLicenseAudit(bool observedUnchecked)
+    {
+        if (!observedUnchecked ||
+            cache.TryGetValue("s360-license-audit-queued", out _) ||
+            taskQueue.HasPendingOrProcessingTasks(nameof(LicenseAuditJob)))
+        {
+            return;
+        }
+        cache.Set("s360-license-audit-queued", true, TimeSpan.FromMinutes(5));
+        jobs.TriggerNow<LicenseAuditJob>();
     }
 
     private static string ArtifactKey(string ecosystem, string name, string version,

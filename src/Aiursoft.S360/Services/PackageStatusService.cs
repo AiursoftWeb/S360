@@ -46,6 +46,7 @@ public class PackageStatusService(TrustService trust, IConfiguration configurati
                     result.Exemptions,
                     result.Repository,
                     now),
+                License = index < result.Licenses.Count ? result.Licenses[index] : null,
                 EvaluatedAtUtc = now,
                 VulnerabilityDataAtUtc = audit?.LastSuccessAtUtc
             };

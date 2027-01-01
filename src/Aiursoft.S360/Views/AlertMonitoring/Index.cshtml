@@ -30,6 +30,25 @@
             </div>
         </div>
     }
+    @if (Model.LicenseAuditOverview.BlockedFindings.Count > 0 || Model.LicenseAuditOverview.ReviewRequiredFindings.Count > 0)
+    {
+        <div class="col-12">
+            <div class="alert @(Model.LicenseAuditOverview.BlockedFindings.Count > 0 ? "alert-danger" : "alert-warning") mb-0" role="alert">
+                <div class="alert-message">
+                    <strong>@Localizer["License compliance audit alerts"]:</strong>
+                    @if (Model.LicenseAuditOverview.BlockedFindings.Count > 0)
+                    {
+                        <span>@Model.LicenseAuditOverview.BlockedFindings.Count @Localizer["P0 blocked SPDX / license-flip package(s)"] (@string.Join(", ", Model.LicenseAuditOverview.BlockedFindings.Take(5).Select(f => $"{f.PackageName}@{f.Version}"))).</span>
+                    }
+                    @if (Model.LicenseAuditOverview.ReviewRequiredFindings.Count > 0)
+                    {
+                        <span>@Model.LicenseAuditOverview.ReviewRequiredFindings.Count @Localizer["P1 unverified file/URL or weak-copyleft package(s) awaiting review"] (@string.Join(", ", Model.LicenseAuditOverview.ReviewRequiredFindings.Take(5).Select(f => $"{f.PackageName}@{f.Version}"))).</span>
+                    }
+                    <a asp-controller="LicenseGovernance" asp-action="Index" asp-fragment="license-audit-alerts" class="alert-link ms-1">@Localizer["Inspect license audit queue"]</a>
+                </div>
+            </div>
+        </div>
+    }
     <div class="col-xl-8">
         <div class="card mb-4">
             <div class="card-body">

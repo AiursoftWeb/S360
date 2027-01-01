@@ -52,8 +52,101 @@
                             <form asp-action="SyncBuiltInPolicy" method="post" class="d-inline">
                                 <button class="btn btn-outline-secondary btn-sm">@Localizer["Sync built-in policy"]</button>
                             </form>
+                            <form asp-action="TriggerLicenseAudit" method="post" class="d-inline">
+                                <button class="btn btn-outline-primary btn-sm">@Localizer["Run license audit now"]</button>
+                            </form>
                         }
                     </div>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="license-audit-alerts">
+                <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <h2 class="h5 mb-0">@Localizer["SPDX audit & license flip alerts"]</h2>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <span class="badge bg-secondary">@Model.AuditOverview.AuditedPackageVersionCount @Localizer["audited"]</span>
+                        <span class="badge bg-light text-dark border">@Model.AuditOverview.UncheckedPackageVersionCount @Localizer["pending audit"]</span>
+                        @if (Model.AuditOverview.BlockedFindings.Count > 0)
+                        {
+                            <span class="badge bg-danger">@Model.AuditOverview.BlockedFindings.Count P0 @Localizer["blocked / flip"]</span>
+                        }
+                        @if (Model.AuditOverview.ReviewRequiredFindings.Count > 0)
+                        {
+                            <span class="badge bg-warning text-dark">@Model.AuditOverview.ReviewRequiredFindings.Count P1 @Localizer["review required"]</span>
+                        }
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["LicenseAuditJob periodically inspects NuGet .nuspec and npm package metadata from permitted internal feeds. Non-SPDX file/URL licenses trigger P1 review; redline SPDX licenses and cross-major license flips are blocked as P0 unless covered by a structured exemption."]</p>
+
+                    @if (Model.AuditOverview.BlockedFindings.Count > 0)
+                    {
+                        <h3 class="h6 text-danger mt-2">@Localizer["P0 blocked SPDX & license flip findings"] (@Model.AuditOverview.BlockedFindings.Count)</h3>
+                        <div class="table-responsive mb-3">
+                            <table class="table table-sm align-middle">
+                                <thead>
+                                    <tr>
+                                        <th>@Localizer["Package"]</th>
+                                        <th>@Localizer["License"]</th>
+                                        <th>@Localizer["Finding"]</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var item in Model.AuditOverview.BlockedFindings.Take(50))
+                                    {
+                                        <tr>
+                                            <td>
+                                                <code>@item.Ecosystem:@item.PackageName</code> <code>@item.Version</code>
+                                                @if (item.Flip != null)
+                                                {
+                                                    <span class="badge bg-danger ms-1">@(item.Flip.IsCrossMajor ? Localizer["Cross-major flip"] : Localizer["License flip"])</span>
+                                                }
+                                            </td>
+                                            <td><code>@item.DisplayLabel</code></td>
+                                            <td class="small">@item.Reason</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+
+                    @if (Model.AuditOverview.ReviewRequiredFindings.Count > 0)
+                    {
+                        <h3 class="h6 text-warning-emphasis mt-2">@Localizer["P1 unverified file / weak-copyleft review queue"] (@Model.AuditOverview.ReviewRequiredFindings.Count)</h3>
+                        <div class="table-responsive mb-0">
+                            <table class="table table-sm align-middle">
+                                <thead>
+                                    <tr>
+                                        <th>@Localizer["Package"]</th>
+                                        <th>@Localizer["Declared metadata"]</th>
+                                        <th>@Localizer["Reason"]</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var item in Model.AuditOverview.ReviewRequiredFindings.Take(50))
+                                    {
+                                        <tr>
+                                            <td><code>@item.Ecosystem:@item.PackageName</code> <code>@item.Version</code></td>
+                                            <td>
+                                                <code>@item.DisplayLabel</code>
+                                                @if (Uri.TryCreate(item.LicenseUrl, UriKind.Absolute, out var safeUri) && safeUri.Scheme is "http" or "https")
+                                                {
+                                                    <a href="@safeUri.AbsoluteUri" target="_blank" rel="noopener noreferrer" class="small ms-1">@Localizer["Link"]</a>
+                                                }
+                                            </td>
+                                            <td class="small">@item.Reason</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+
+                    @if (Model.AuditOverview.BlockedFindings.Count == 0 && Model.AuditOverview.ReviewRequiredFindings.Count == 0)
+                    {
+                        <div class="alert alert-success mb-0"><div class="alert-message">@Localizer["No unexempted P0 license blocks, license flips, or P1 file-license review alerts among audited package versions."]</div></div>
+                    }
                 </div>
             </div>
 

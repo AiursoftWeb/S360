@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>การซิงค์ครั้งล่าสุด</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>คำเตือนการหมดอายุของข้อยกเว้นใบอนุญาต</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>การตรวจสอบ MR ข้อมูลช่องโหว่ที่ล้าสมัย การสแกนที่ล้มเหลว และรายงานที่ไม่สมบูรณ์ จะไม่ล้างเหตุการณ์ด้านความปลอดภัยโดยอัตโนมัติ การแก้ไขขั้นสุดท้ายยังคงต้องดำเนินการโดยมือ</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>จะดำเนินการต่อเมื่อการตรวจสอบฐานข้อมูลสาขาเริ่มต้นเสร็จสมบูรณ์ครั้งถัดไป</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>ตรวจสอบข้อยกเว้น</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 รายงานช่องโหว่ CVE ที่ยืนยันแล้วหรือการละเมิดนโยบายในฐานข้อมูลพื้นฐานของการพึ่งพาสำหรับระบบจริงที่สมบูรณ์ล่าสุด CVE ใหม่อาจทำให้เกิดเหตุการณ์ได้โดยไม่ต้องสร้างโครงการใหม่</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>ใช่</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>ข้อยกเว้นที่ใช้งานอยู่จะหมดอายุภายใน 30 วัน</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (เริ่มต้น) → sev3 (หลัง 24 ชม.) → sev2 (หลัง 3 วัน)</value>

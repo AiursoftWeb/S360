@@ -90,6 +90,12 @@
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Die nachfolgenden Angaben zur Auswirkung sind Stichproben kürzlich erfasster Objekte und keine vollständigen Zählungen. Schränken Sie eine Regel ein oder überprüfen Sie sie, bevor Sie sich auf diese Angaben verlassen.</value>
   </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Lizenzverwaltung</value>
+  </data>
+  <data name="Managed policy" xml:space="preserve">
+    <value>Verwaltete Richtlinie</value>
+  </data>
   <data name="No block rules have been recorded for this ecosystem." xml:space="preserve">
     <value>Für dieses Ökosystem wurden keine Sperrregeln erfasst.</value>
   </data>
@@ -116,6 +122,9 @@
   </data>
   <data name="Use * to block every version, or an exact version or trailing-* prefix to narrow the block." xml:space="preserve">
     <value>Verwenden Sie *, um alle Versionen zu sperren, oder grenzen Sie die Sperre mit einer exakten Version oder einem Präfix mit abschließendem * ein.</value>
+  </data>
+  <data name="Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. &gt;=13.0.0 or &gt;=4.20.0 &lt;=4.20.1)." xml:space="preserve">
+    <value>Verwenden Sie *, eine exakte Version, ein 3.*-Präfix oder einen SemVer-Bereich (z. B. &gt;=13.0.0 oder &gt;=4.20.0 &lt;=4.20.1).</value>
   </data>
   <data name="Version pattern" xml:space="preserve">
     <value>Versionsmuster</value>

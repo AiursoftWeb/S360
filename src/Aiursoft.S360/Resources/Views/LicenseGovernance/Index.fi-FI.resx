@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Toiminto</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktiivinen</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>Lisää jäsennelty lisenssipoikkeus</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Kaikki</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>Hyväksynyt</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>Sisäänrakennettu lisenssin rajaviivapolitiikka</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>Luo poikkeus</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>Oletus: tiukka</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Ekosysteemi</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>Valittu lisenssi</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>Arviointiprioriteetti</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>Jokainen poikkeus vaatii nimenomaisen UTC-vanhentumispäivämäärän. Perintömigraation siirtymäpoikkeukset ovat enintään 90 päivää, ja varoitus annetaan 30 päivää ennen vanhenemista.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>Jokainen listaamaton repositorio arvioidaan profiililla mit-or-b2b. Vain eksplisiittisesti GPL-työasemarepositoriot käyttävät profiilia os-gpl.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>Todistusaineisto</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>Todistusviite</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>Tarkka, voimassa oleva lisenssiehto &gt; Paketti + SemVer-punaviivaesto &gt; SPDX- / tiedostolisenssitarkistukset. Tietoturvaturvatapahtumien estot ja voimassa olevat CVE:t ohitetaan koskaan.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>Tarkka pakettinimi</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>Poikkeuksen koodi</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>Poikkeuksen suodatin</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>Poikkeuksen uudistamisen varoitus</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>Poikkeuksen tyyppi</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Vanhentunut</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>Vanhentunut / Peruutettu</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Vanhenee</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>Vanhenee (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>Vanhentuvat &lt;=30 pv</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>Vanhenee pian</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>Miten lisenssien hallinta toimii</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>Perustelu</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Lisensojen hallinta</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>Hallitse repositorioiden vaatimustenmukaisuusprofiileja ja ajallisesti rajattuja lisenssipoikkeuksia yhdessä sisäänrakennetun redline-käytännön kanssa.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>Pakollinen vanhentuminen</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>Älä koskaan poista varastonlaajuista noudattamistarkastusta; rajaa jokainen poikkeus yhteen pakiin ja versioalueeseen.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>Ei eksplisiittisiä varastopolitiikan yliajoja määritetty.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>Tämä suodatin ei vastaa yhtään lisenssipoikkeusta.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>Yhteydetön sisäinen</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>Vain varastot, joilla on eksplisiittiset ohitukset, näkyvät alla. Jokaiselle listaamattomalle varastolle on oletuksena mit-or-b2b.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>Käytännön profiili</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profiili</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Syy</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>Syytä poistaa tämä poikkeus</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Varasto</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>Varastonkäytäntöprofiilit</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>Palauta oletusarvo</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Kumoa</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Kumottu</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>Tallenna varaston profiili</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>Tiukka oletusprofiili</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>Rakennekaavio lisenssipoikkeukset</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>Synkronoi sisäänrakennettu käytäntö</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>Listattomat varastot noudattavat tiukasti oletusasetusta mit-or-b2b. Yksikkötestiprojekteja ei koskaan vapauteta kaupallisten lisenssiehtojen soveltamisesta.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Päivitetty</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>Versio­onväli</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>Näytä estolista</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>aktiivinen lisenssipoikkeus(-poikkeukset) vanhenee 30 päivän kuluessa</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>aktiivisia hallittuja lisenssien estääviä sääntöjä</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>sallilistalla olevia sallivia SPDX-tunnisteita</value>
+  </data>
+
+</root>

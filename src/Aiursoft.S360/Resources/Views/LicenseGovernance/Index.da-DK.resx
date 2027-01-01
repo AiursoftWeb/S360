@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Handling</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktive</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>Tilføj struktureret licensundtagelse</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>Godkendt af</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>Indbygget licensredlinepolitik</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>Opret undtagelse</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>Standard, streng</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Økosystem</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>Valgt licens</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>Vurderingsprioritet</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>Hver undtagelse kræver en eksplicit UTC-udløbsdato. Undtagelser for overgangsgraceperioder er begrænset til 90 dage og giver advarsel 30 dage før udløb.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>Alle ikke-listede repositorier evalueres under mit-or-b2b. Kun eksplicitte GPL-desktoprepositorier bruger os-gpl.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>Dokumentation</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>Bevisreference</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>Præcis licensfritagelse for ikke-udløbne licenser &gt; Pakke + SemVer-redline-blok &gt; SPDX-/fillicenskontroller. Blokeringer ved sikkerhedshændelser og aktive CVE&apos;er omgås aldrig.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>Præcis pakkenavn</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>Fritagelseskode</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>Fritagelsesfilter</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>Advarsel om fornyelse af undtagelse</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>Undtagelsestype</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Udløbet</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>Udløbet / Ophævet</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Udløber</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>Udløber (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>Udløber &lt;=30d</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>Udløber snart</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>Sådan fungerer licensstyring</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>Begrundelse</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Licensstyring</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>Administrér repositorys overensstemmelsesprofiler og tidsbegrænsede licensundtagelser i samspil med den indbyggede rødlinjepolitik.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>Obligatorisk udløb</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>Deaktivér aldrig repository-dækkende compliance-scanning; afgræns hver undtagelse til én pakke og ét versionsinterval.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>Ingen eksplicitte politik-tilsidesættelser for repository er konfigureret.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>Ingen licensundtagelser matcher dette filter.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>Offline intern</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>Kun repositorier med eksplicitte overrides vises nedenfor. Hver ikke opført repositorier har standardværdien mit-or-b2b.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>Politikprofil</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Årsag</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>Begrundelse for at tilbagekalde denne fritagelse</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Repository</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>Repositorypolicyprofiler</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>Nulstil til standard</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Tilbagekald</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Ophævet</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>Gem repositorieprofil</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>Strikt standardprofil</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>Strukturerede licensundtagelser</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>Synkroniser indbygget politik</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>Repo, der ikke er opført, bruger strengt som standard mit-or-b2b. Enhedstestprojekter er aldrig undtaget fra reglerne for kommercielle licenser.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Opdateret</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>Versionsinterval</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>Vis blokliste</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>aktive licensfritagelser udløber inden for 30 dage</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>aktive administrerede licensblokeringsregler</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>allowlistede permissive SPDX-identer</value>
+  </data>
+
+</root>

@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>Ultima sincronizare</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>Avertisment privind expirarea scutărilor de licență</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>Revizii MR, date vechi despre vulnerabilități, scanări eșuate și rapoarte parțiale nu elimină niciodată automat incidentele de securitate. Rezolvarea finală rămâne manuală.</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>Se reia la următoarea linie de bază completă a ramului implicit.</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>Revizuirea excepțiilor</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 raportează CVE-uri confirmate sau încălcări ale politicilor în cea mai recentă versiune de bază completă a dependențelor din producție. Un CVE nou poate declanșa un incident fără a reconstrui proiectul.</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Da</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>scutire(i) activă(e) expiră în 30 de zile</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (inițial) → sev3 (după 24h) → sev2 (după 3 zile)</value>

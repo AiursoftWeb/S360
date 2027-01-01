@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>अंतिम समन्वयन</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>लाइसेंस छूट समाप्ति चेतावनी</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>MR समीक्षाएँ, पुराना भेद्यता डेटा, विफल स्कैन और आंशिक रिपोर्ट सुरक्षा घटनाओं को कभी भी अपने-आप बंद नहीं करते। अंतिम समाधान मैन्युअल रूप से ही किया जाता है।</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>अगली पूर्ण डिफ़ॉल्ट-ब्रांच बेसलाइन पर फिर से शुरू होगा।</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>मुक्तियों की समीक्षा करें</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 नवीनतम पूर्ण उत्पादन निर्भरता आधाररेखा में पुष्ट CVE या नीति उल्लंघनों की रिपोर्ट करता है। कोई नया CVE प्रोजेक्ट को दोबारा बनाए बिना भी एक घटना शुरू कर सकता है।</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>हाँ</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>सक्रिय छूट(ए) 30 दिनों के भीतर समाप्त हो जाती हैं</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (प्रारंभिक) → sev3 (24 घंटे बाद) → sev2 (3 दिनों बाद)</value>

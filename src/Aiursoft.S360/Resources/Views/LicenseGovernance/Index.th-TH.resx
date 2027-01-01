@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>ใช้งานอยู่</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>เพิ่มข้อยกเว้นสิทธิ์การใช้งานแบบมีโครงสร้าง</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>ทั้งหมด</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>อนุมัติโดย</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>นโยบายเส้นแดงด้านสิทธิ์การใช้งานในตัว</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>สร้างข้อยกเว้น</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>ค่าเริ่มต้นแบบเข้มงวด</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>ระบบนิเวศ</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>ใบอนุญาตที่เลือก</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>ลำดับความสำคัญในการประเมิน</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>การยกเว้นทุกรายการต้องระบุวันหมดอายุตามเวลา UTC อย่างชัดเจน โดยการยกเว้นแบบผ่อนปรนช่วงย้ายระบบแบบเดิมจำกัดสูงสุดที่ 90 วัน และจะแจ้งเตือนล่วงหน้า 30 วันก่อนหมดอายุ</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>ทุกที่เก็บ (repository) ที่ไม่ได้ระบุชื่อจะถูกประเมินภายใต้ mit-or-b2b โดยมีเพียงที่เก็บสำหรับเดสก์ท็อปที่ระบุ GPL อย่างชัดเจนเท่านั้นที่ใช้ os-gpl</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>หลักฐาน</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>ข้อมูลอ้างอิงหลักฐาน</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>ข้อยกเว้นใบอนุญาตที่ตรงกันเป๊ะและยังไม่หมดอายุ &gt; การบล็อกระดับแพ็กเกจ + SemVer redline &gt; การตรวจสอบ SPDX / ใบอนุญาตระดับไฟล์ การบล็อกจากเหตุการณ์ด้านความปลอดภัยและ CVE ที่ยังใช้งานอยู่จะไม่ถูกข้ามผ่านเด็ดขาด</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>ชื่อแพ็กเกจที่ระบุเจาะจง</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>รหัสการยกเว้น</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>ตัวกรองข้อยกเว้น</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>คำเตือนการต่ออายุข้อยกเว้น</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>ประเภทข้อยกเว้น</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>หมดอายุ / ถูกเพิกถอน</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>หมดอายุ</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>หมดอายุ ณ (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>ใกล้หมดอายุ &lt;=30 วัน</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>ใกล้หมดอายุ</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>การกำกับดูแลใบอนุญาตทำงานอย่างไร</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>เหตุผลประกอบ</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>การกำกับดูแลสิทธิ์การใช้งาน</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>จัดการโปรไฟล์การปฏิบัติตามข้อกำหนดของที่เก็บโค้ดและข้อยกเว้นสิทธิ์การใช้งานแบบมีกำหนดเวลา ควบคู่ไปกับนโยบาย redline ในตัว</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>การกำหนดวันหมดอายุแบบบังคับ</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>ห้ามปิดใช้งานการสแกนการปฏิบัติตามข้อกำหนดระดับทั้ง repository เด็ดขาด; ให้จำกัดขอบเขตของข้อยกเว้นทุกรายการไว้เพียงแพ็กเกจเดียวและช่วงเวอร์ชันที่ระบุเท่านั้น</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>ยังไม่มีการกำหนดค่าการแก้ไขนโยบายที่เก็บโค้ดแบบระบุชัดเจน</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>ไม่มีข้อยกเว้นสิทธิ์การใช้งานใดที่ตรงกับตัวกรองนี้</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>ภายในแบบออฟไลน์</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>มีเพียงที่เก็บ (repository) ที่มีการกำหนดค่าแทนที่ (override) อย่างชัดเจนเท่านั้นที่จะปรากฏด้านล่างนี้ ทุกที่เก็บที่ไม่ได้ระบุไว้จะใช้ค่าเริ่มต้นเป็น mit-or-b2b</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>โปรไฟล์นโยบาย</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>โปรไฟล์</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>เหตุผล</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>เหตุผลในการเพิกถอนข้อยกเว้นนี้</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>ที่เก็บ</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>โปรไฟล์นโยบายของที่เก็บ (Repository)</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>รีเซ็ตเป็นค่าเริ่มต้น</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>เพิกถอน</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>ถูกเพิกถอน</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>บันทึกโปรไฟล์ที่เก็บโค้ด</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>โปรไฟล์ค่าเริ่มต้นแบบเข้มงวด</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>ข้อยกเว้นสัญญาอนุญาตแบบมีโครงสร้าง</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>ซิงค์นโยบายในตัว</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>ที่เก็บ (repository) ที่ไม่ได้ระบุไว้จะใช้ค่าเริ่มต้นเป็น mit-or-b2b อย่างเคร่งครัด โปรเจกต์ unit test จะไม่ได้รับการยกเว้นจากกฎสิทธิ์การใช้งานเชิงพาณิชย์เด็ดขาด</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>อัปเดตเมื่อ</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>ช่วงเวอร์ชัน</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>ดูรายการบล็อก</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>ข้อยกเว้นใบอนุญาตที่ใช้งานอยู่จะหมดอายุภายใน 30 วัน</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>กฎการบล็อกไลเซนส์ที่กำลังบังคับใช้อยู่</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>ตัวระบุ SPDX แบบเปิดเสรีที่อยู่ในรายการที่อนุญาต</value>
+  </data>
+
+</root>

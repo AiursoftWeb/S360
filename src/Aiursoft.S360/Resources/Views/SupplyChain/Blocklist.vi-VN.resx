@@ -90,6 +90,12 @@
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Các số liệu về mức độ ảnh hưởng bên dưới chỉ là mẫu được lấy từ những đối tượng đã ghi nhận gần đây, không phải số liệu đầy đủ. Hãy thu hẹp phạm vi hoặc xem xét lại quy tắc trước khi dựa vào các số liệu này.</value>
   </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Quản trị giấy phép</value>
+  </data>
+  <data name="Managed policy" xml:space="preserve">
+    <value>Chính sách được quản lý</value>
+  </data>
   <data name="No block rules have been recorded for this ecosystem." xml:space="preserve">
     <value>Chưa có quy tắc chặn nào được ghi nhận cho hệ sinh thái này.</value>
   </data>
@@ -116,6 +122,9 @@
   </data>
   <data name="Use * to block every version, or an exact version or trailing-* prefix to narrow the block." xml:space="preserve">
     <value>Dùng * để chặn mọi phiên bản, hoặc dùng phiên bản chính xác hay tiền tố kết thúc bằng * để giới hạn phạm vi chặn.</value>
+  </data>
+  <data name="Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. &gt;=13.0.0 or &gt;=4.20.0 &lt;=4.20.1)." xml:space="preserve">
+    <value>Sử dụng *, một phiên bản chính xác, tiền tố 3.*, hoặc một phạm vi SemVer (ví dụ: &gt;=13.0.0 hoặc &gt;=4.20.0 &lt;=4.20.1).</value>
   </data>
   <data name="Version pattern" xml:space="preserve">
     <value>Mẫu phiên bản</value>

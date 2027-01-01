@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>上次同步</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>许可豁免到期警告</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>MR 审查、过时的漏洞数据、失败的扫描和不完整的报告都不会自动清除安全事件。最终解决仍需手动完成。</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>收到下一份完整的默认分支基线后自动恢复审核。</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>查看豁免项</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 报告最新完整生产依赖基线中已确认的 CVE 或策略违规。新的 CVE 可能会在不重新构建项目的情况下触发事件。</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>是</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>个有效豁免将在 30 天内到期</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4（初始）→ sev3（24 小时后）→ sev2（3 天后）</value>

@@ -90,6 +90,12 @@
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>以下の影響数は、最近記録された対象のサンプルであり、網羅的な件数ではありません。これらの数値を判断材料として利用する前に、ルールの対象を絞るか、内容を確認してください。</value>
   </data>
+  <data name="License governance" xml:space="preserve">
+    <value>ライセンスガバナンス</value>
+  </data>
+  <data name="Managed policy" xml:space="preserve">
+    <value>管理ポリシー</value>
+  </data>
   <data name="No block rules have been recorded for this ecosystem." xml:space="preserve">
     <value>このエコシステムにはブロックルールが記録されていません。</value>
   </data>
@@ -116,6 +122,9 @@
   </data>
   <data name="Use * to block every version, or an exact version or trailing-* prefix to narrow the block." xml:space="preserve">
     <value>* を指定するとすべてのバージョンがブロックされます。ブロック対象を絞り込むには、特定のバージョンまたは末尾に * を付けたプレフィックスを指定してください。</value>
+  </data>
+  <data name="Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. &gt;=13.0.0 or &gt;=4.20.0 &lt;=4.20.1)." xml:space="preserve">
+    <value>`*`、正確なバージョン、`3.*` のようなプレフィックス、または SemVer 範囲（例: `&gt;=13.0.0` や `&gt;=4.20.0 &lt;=4.20.1`）を指定してください。</value>
   </data>
   <data name="Version pattern" xml:space="preserve">
     <value>バージョンパターン</value>

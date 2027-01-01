@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>Ostatnia synchronizacja</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>Ostrzeżenie o wygasaniu zwolnień licencyjnych</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>Recenzje MR, przestarzałe dane o podatnościach, nieudane skanowania i częściowe raporty nigdy nie automatycznie usuwają incydentów bezpieczeństwa. Ostateczne rozwiązanie pozostaje ręczne.</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>Wznawia przy następnym pełnym baseline&apos;u gałęzi domyślnej.</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>Przeglądaj zwolnienia</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 raportuje potwierdzone CVE lub naruszenia polityki w najnowszej, kompletnej bazie zależności produkcyjnych. Nowe CVE może wywołać incydent bez ponownego budowania projektu.</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Tak</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>aktywne wyłączenie/wyłączenia wygasają w ciągu 30 dni</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (początkowo) → sev3 (po 24 h) → sev2 (po 3 dniach)</value>

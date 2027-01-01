@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Actie</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>Gestructureerde licentie-exemptie toevoegen</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>Goedgekeurd door</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>Ingebouwde licentie-vereistestrategie</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>Vrijstelling maken</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>Standaard streng</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Ecosysteem</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>Gekozen licentie</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>Evaluatieprioriteit</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>Elke vrijstelling vereist een expliciete UTC-vervaldatum. Vrijstellingen voor overgangsperioden bij legacy-migraties zijn beperkt tot 90 dagen en geven 30 dagen voor verloop een waarschuwing.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>Elke niet vermelde repository wordt geëvalueerd onder mit-or-b2b. Alleen expliciete GPL-desktop-repositories gebruiken os-gpl.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>Bewijs</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>Referentie bewijs</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>Exacte niet-verlopen licentievrijstelling &gt; Pakket + SemVer redline-blok &gt; SPDX-/bestandslicentiecontroles. Beveiligingsincidentblokkades en actieve CVE&apos;s worden nooit omzeild.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>Exacte pakketnaam</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>Vrijstellingscode</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>Vrijstellingsfilter</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>Waarschuwing voor verlenging van vrijstelling</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>Vrijstellingstype</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Verlopen</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>Verlopen / Ingetrokken</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Verloopt</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>Verloopt om (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>Verloopt &lt;=30d</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>Binnenkort verlopen</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>Hoe licentiegovernance werkt</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>Rechtvaardiging</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Licentiebeheer</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>Beheer repository-conformiteitsprofielen en tijdbegrensde licentie-exempties naast het ingebouwde redline-beleid.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>Verplichte vervaldatum</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>Schakel de compliance-scanning op repository-niveau nooit uit; beperk elke uitzondering tot één pakket en versiebereik.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>Geen expliciete repositorybeleidsoverriden geconfigureerd.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>Geen licentie-excepties komen overeen met deze filter.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>Offline intern</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>Alleen repositories met expliciete overschrijvingen worden hieronder weergegeven. Elke niet-vermelde repository valt standaard onder mit-or-b2b.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>Beleidsprofiel</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profiel</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Reden</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>Reden voor intrekking van deze uitzondering</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Repository</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>Repository-beleidsprofielen</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>Reset naar standaard</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Intrekken</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Ingetrokken</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>Opslaan van repositoryprofiel</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>Strict profiel als standaard</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>Gestructureerde licentie-excepties</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>Ingebouwde beleid synchroniseren</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>Repositories die niet expliciet zijn vermeld, vallen standaard strikt onder mit-or-b2b. Unit-testprojecten vallen nooit buiten de commerciële licentieregels.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Bijgewerkt</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>Versiebereik</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>Blocklijst weergeven</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>actieve licentievrijstelling(en) verlopen binnen 30 dagen</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>actieve beheerde licentieblokkeringsregels</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>toegestane permissieve SPDX-identifiers</value>
+  </data>
+
+</root>

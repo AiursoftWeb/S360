@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Ενέργεια</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Ενεργές</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>Προσθήκη δομημένης απαλλαγής άδειας</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Όλα</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>Ενέκρινε</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>Ενσωματωμένη πολιτική redline αδειών χρήσης</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>Δημιουργία απαλλαγής</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>Προεπιλογή αυστηρή</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Οικοσύστημα</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>Επιλεγμένη άδεια</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>Προτεραιότητα αξιολόγησης</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>Κάθε εξαίρεση απαιτεί ρηχή ημερομηνία λήξης UTC. Οι εξαίρεσεις χάρης για μετανάστευση κληρονομικών συστημάτων έχουν οροφή 90 ημερών και προειδοποιούν 30 ημέρες πριν από τη λήξη.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>Κάθε μη καταγεγραμμένο αποθετήριο αξιολογείται με το mit-or-b2b. Μόνο τα ρητά καθορισμένα αποθετήρια επιφάνειας χρήσης GPL χρησιμοποιούν το os-gpl.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>Απόδειξη</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>Αναφορά απόδειξης</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>Ακριβής μη ληγμένη απαλλαγή άδειας &gt; Βλοκάζοντας πακέτο + όριο SemVer &gt; Έλεγχοι SPDX / άδειας αρχείου. Οι αποκλεισμοί περιστατικών ασφαλείας και οι ενεργές CVE δεν παρακάμπτουν ποτέ.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>Ακριβές όνομα πακέτου</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>Κωδικός απαλλαγής</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>Φίλτρο εξαιρέσεων</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>Προειδοποίηση ανανέωσης απαλλαγής</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>Τύπος απαλλαγής</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Ληγμένο</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>Ληγμένο / Αναιρεμένο</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Λήγει</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>Λήγει στις (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>Λήξη &lt;=30μ</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>Λήγει σύντομα</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>Πώς λειτουργεί η διακυβέρνηση αδειών</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>Δικαιολόγηση</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Διακυβέρνηση αδειών χρήσης</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>Διαχειριστείτε προφίλ συμμόρφωσης αποθετηρίων και εκπτώσεις άδειας με χρονικά όρια μαζί με τη ενσωματωμένη πολιτική κόκκινης γραμμής.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>Υποχρεωτική λήξη</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>Ποτέ μην απενεργοποιείτε τη σάρωση συμμόρφωσης σε επίπεδο αποθετηρίου· περιορίστε κάθε εξαίρεση σε ένα πακέτο και ένα εύρος εκδόσεων.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>Δεν έχουν οριστεί ρητές εκτροπές πολιτικής αποθετηρίου.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>Κανένα εξαιρετικό άδειας δεν ταιριάζει με αυτό το φίλτρο.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>Εσωτερικό offline</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>Μόνο αποθετήρια με ρητές αναδρομές εμφανίζονται παρακάτω. Κάθε μη καταγεγραμμένο αποθετήριο οριστικοποιείται ως mit-or-b2b.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>Προφίλ πολιτικής</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Προφίλ</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Αιτιολογία</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>Λόγος ανάκλησης αυτής της εξαίρεσης</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Αποθετήριο</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>Προφίλ πολιτικής αποθετηρίων</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>Επαναφορά στα αρχικά</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Ανακάλυψη</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Ανακλήθηκε</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>Αποθήκευση προφίλ αποθετηρίου</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>Αυστηρό προεπιλεγμένο προφίλ</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>Δομημένες απαλλαγές άδειας</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>Συγχρονισμός ενσωματωμένης πολιτικής</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>Τα μη καταγεγραμμένα αποθετήρια ορίζονται αυστηρά με προεπιλογή στο mit-or-b2b. Τα έργα μονάδων δοκιμών δεν απαλλάσσονται ποτέ από τους κανόνες εμπορικών αδειών.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Ενημερώθηκε</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>Εύρος εκδόσεων</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>Προβολή λίστας αποκλεισμού</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>ενεργές απαλλαγές άδειας (ενός ή περισσότερων) λήγουν εντός 30 ημερών</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>ενεργές διαχειριζόμενες κανόνες αποκλεισμού άδειας</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>επιτρεπόμενα ταυτόσημα SPDX στη λίστα αδειών</value>
+  </data>
+
+</root>

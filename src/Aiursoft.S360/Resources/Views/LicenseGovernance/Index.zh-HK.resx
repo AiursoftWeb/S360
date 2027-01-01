@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>動作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>生效中</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>新增結構化許可豁免</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>批准人：</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>內建許可證紅線政策</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>建立豁免</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>預設嚴格</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>生態系統</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>已選擇的授權</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>評估優先次序</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>每項豁免均須訂明明確的 UTC 到期日。舊有遷移寬限豁免的期限上限為 90 日，並會於到期前 30 日發出警告。</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>所有未列入清單的儲存庫均以 mit-or-b2b 評估。只有明確指定為 GPL 的桌面儲存庫才使用 os-gpl。</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>證據</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>證據參考</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>確切且未過期的授權豁免 &gt; 套件 + SemVer 紅線封鎖 &gt; SPDX / 檔案授權檢查。安全事故封鎖及仍然生效的 CVE 一律不可繞過。</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>確切套件名稱</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>豁免代碼</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>豁免篩選</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>豁免續期警告</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>豁免類型</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>已過期</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>已過期 / 已撤銷</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>到期日</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>到期時間 (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>30日內到期</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>即將到期</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>授權管治的運作方式</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>理由</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>授權管理</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>管理儲存庫合規設定檔及有時限的許可證豁免，並配合內建紅線政策。</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>強制到期</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>切勿停用整個儲存庫的合規掃描；每項豁免均須限定於單一套件及版本範圍。</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>尚未設定任何明確的儲存庫政策覆寫。</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>沒有符合此篩選條件的許可證豁免。</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>離線內部</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>只有已明確設定覆寫的儲存庫才會顯示於下方。所有未列出的儲存庫均預設為 mit-or-b2b。</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>政策設定檔</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>設定檔</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>原因</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>撤銷此豁免的原因</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>儲存庫</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>儲存庫政策設定檔</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>重設為預設值</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>撤銷</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>已撤銷</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>儲存儲存庫設定檔</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>嚴格預設設定檔</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>結構化許可豁免</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>同步內置政策</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>未列出的儲存庫一律嚴格預設採用 mit-or-b2b。單元測試專案絕不獲豁免於商業授權規則。</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>已更新</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>版本範圍</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>查看封鎖清單</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>個有效許可豁免將於 30 日內到期</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>生效中的受管理許可證封鎖規則</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>已列入允許名單的寬鬆型 SPDX 識別碼</value>
+  </data>
+
+</root>

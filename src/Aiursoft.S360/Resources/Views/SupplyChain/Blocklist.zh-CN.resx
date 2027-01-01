@@ -90,6 +90,12 @@
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>以下影响数据仅为近期记录对象的样本，并非完整统计。请先缩小规则范围或检查规则，再依据这些数据作出判断。</value>
   </data>
+  <data name="License governance" xml:space="preserve">
+    <value>许可证治理</value>
+  </data>
+  <data name="Managed policy" xml:space="preserve">
+    <value>托管策略</value>
+  </data>
   <data name="No block rules have been recorded for this ecosystem." xml:space="preserve">
     <value>此生态系统尚未记录任何拦截规则。</value>
   </data>
@@ -116,6 +122,9 @@
   </data>
   <data name="Use * to block every version, or an exact version or trailing-* prefix to narrow the block." xml:space="preserve">
     <value>使用 * 屏蔽所有版本，或使用精确版本号或以 * 结尾的前缀来缩小屏蔽范围。</value>
+  </data>
+  <data name="Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. &gt;=13.0.0 or &gt;=4.20.0 &lt;=4.20.1)." xml:space="preserve">
+    <value>请使用 *、确切的版本号、3.* 前缀或 SemVer 范围（例如 &gt;=13.0.0 或 &gt;=4.20.0 &lt;=4.20.1）。</value>
   </data>
   <data name="Version pattern" xml:space="preserve">
     <value>版本模式</value>

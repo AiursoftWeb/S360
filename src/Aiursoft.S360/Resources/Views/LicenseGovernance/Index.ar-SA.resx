@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>الإجراء</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشطة</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>إضافة إعفاء ترخيص منظم</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>اعتمده</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>سياسة الخطوط الحمراء المدمجة للتراخيص</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>إنشاء إعفاء</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>الافتراضي الصارم</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>النظام البيئي</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>الرخصة المختارة</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>أولوية التقييم</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>يتطلب كل إعفاء تاريخ انتهاء صريح بتوقيت UTC. يتم تحديد إعفاءات فترة السماح لهجرة الأنظمة القديمة بحد أقصى 90 يومًا، وتصدر تحذيرات قبل 30 يومًا من الانتهاء.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>تُقيَّم جميع المستودعات غير المدرجة وفق mit-or-b2b. ولا تستخدم المستودعات المكتبية الصريحة من نوع GPL سوى os-gpl.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>الدليل</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>مرجع الدليل</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>استثناء الترخيص غير المنتهي المطابق تمامًا &gt; حظر الإعادة إلى الحمر (redline) للحزمة + SemVer &gt; فحوصات SPDX / ترخيص الملف. لا يتم تجاوز حوادث حظر الأمان وثغرات CVE النشطة أبدًا.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>اسم الحزمة الدقيق</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>رمز الإعفاء</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>مرشّح الاستثناءات</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>تحذير تجديد الإعفاء</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>نوع الإعفاء</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>منتهية الصلاحية</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>منتهية الصلاحية / ملغاة</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>ينتهي</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>ينتهي في (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>تنتهي خلال ≤30 يومًا</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>ينتهي قريبًا</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>كيف يعمل حوكمة الترخيص</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>المبرر</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>حوكمة التراخيص</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>إدارة ملفات الامتثال المستودعات والاستثناءات المرخّصة المحددة بحدود زمنية إلى جانب سياسة الخط الأحمر المدمجة.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>انتهاء الصلاحية الإلزامي</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>لا تُعطّل فحص الامتثال على مستوى المستودع أبدًا؛ وحدّ كل استثناء بحزمة واحدة ونطاق إصدارات محدد.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>لم يتم تكوين أي استثناءات صريحة لسياسة المستودع.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>لا تتطابق أي إعفاءات تراخيص مع هذا المرشح.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>داخلي دون اتصال</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>تظهر المستودعات التي لديها استثناءات صريحة فقط أدناه. كل مستودع غير مدرج افتراضيًا إلى mit-or-b2b.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>ملف تعريف السياسة</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>الملف التعريفي</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>السبب</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>سبب إلغاء هذا الإعفاء</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>المستودع</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>ملفات تعريف سياسات المستودعات</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>إعادة تعيين إلى الافتراضي</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>ملغاة</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>حفظ ملف تعريف المستودع</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>الملف الشخصي الافتراضي الصارم</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>استثناءات التراخيص المهيكلة</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>مزامنة السياسة المدمجة</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>تتبع المستودعات غير المدرجة بشكل صارم إلى mit-or-b2b افتراضيًا. لا تُستثنى مشاريع اختبارات الوحدة أبدًا من قواعد الترخيص التجاري.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>تم التحديث</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>نطاق الإصدار</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>عرض قائمة الحظر</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>إعفاءات تراخيص نشطة تنتهي خلال 30 يومًا</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>قواعد حظر التراخيص النشطة المُدارة</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>معرفات SPDX التيسيرية المدرجة في القائمة المسموح بها</value>
+  </data>
+
+</root>

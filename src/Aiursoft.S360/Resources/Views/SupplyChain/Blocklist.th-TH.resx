@@ -90,6 +90,12 @@
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>ตัวเลขผลกระทบด้านล่างเป็นเพียงตัวอย่างจากรายการที่บันทึกไว้เมื่อไม่นานมานี้ ไม่ใช่จำนวนทั้งหมด โปรดจำกัดขอบเขตหรือทบทวนกฎก่อนนำตัวเลขเหล่านี้ไปใช้ประกอบการตัดสินใจ</value>
   </data>
+  <data name="License governance" xml:space="preserve">
+    <value>การกำกับดูแลไลเซนส์</value>
+  </data>
+  <data name="Managed policy" xml:space="preserve">
+    <value>นโยบายที่บริหารจัดการ</value>
+  </data>
   <data name="No block rules have been recorded for this ecosystem." xml:space="preserve">
     <value>ยังไม่มีการบันทึกกฎการบล็อกสำหรับระบบนิเวศนี้</value>
   </data>
@@ -116,6 +122,9 @@
   </data>
   <data name="Use * to block every version, or an exact version or trailing-* prefix to narrow the block." xml:space="preserve">
     <value>ใช้ * เพื่อบล็อกทุกเวอร์ชัน หรือระบุเวอร์ชันที่แน่นอนหรือคำนำหน้าที่ลงท้ายด้วย * เพื่อจำกัดขอบเขตการบล็อกให้แคบลง</value>
+  </data>
+  <data name="Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. &gt;=13.0.0 or &gt;=4.20.0 &lt;=4.20.1)." xml:space="preserve">
+    <value>ใช้ *, เวอร์ชันที่ระบุเจาะจง, คำนำหน้าแบบ 3.* หรือช่วง SemVer (เช่น &gt;=13.0.0 หรือ &gt;=4.20.0 &lt;=4.20.1)</value>
   </data>
   <data name="Version pattern" xml:space="preserve">
     <value>รูปแบบเวอร์ชัน</value>

@@ -90,6 +90,12 @@
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>Τα παρακάτω στοιχεία επίδρασης είναι ενδεικτικά, βασίζονται σε αντικείμενα που καταγράφηκαν πρόσφατα και δεν αποτελούν πλήρη καταμέτρηση. Περιορίστε ή ελέγξτε έναν κανόνα προτού βασιστείτε σε αυτά τα στοιχεία.</value>
   </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Διακυβέρνηση αδειών</value>
+  </data>
+  <data name="Managed policy" xml:space="preserve">
+    <value>Διαχειριζόμενη πολιτική</value>
+  </data>
   <data name="No block rules have been recorded for this ecosystem." xml:space="preserve">
     <value>Δεν έχουν καταγραφεί κανόνες αποκλεισμού για αυτό το οικοσύστημα.</value>
   </data>
@@ -116,6 +122,9 @@
   </data>
   <data name="Use * to block every version, or an exact version or trailing-* prefix to narrow the block." xml:space="preserve">
     <value>Χρησιμοποιήστε το * για να αποκλείσετε όλες τις εκδόσεις ή μια συγκεκριμένη έκδοση ή ένα πρόθεμα που τελειώνει σε * για να περιορίσετε τον αποκλεισμό.</value>
+  </data>
+  <data name="Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. &gt;=13.0.0 or &gt;=4.20.0 &lt;=4.20.1)." xml:space="preserve">
+    <value>Χρησιμοποιήστε *, μια ακριβή έκδοση, ένα πρόθεμα 3.* ή ένα εύρος SemVer (π.χ. &gt;=13.0.0 ή &gt;=4.20.0 &lt;=4.20.1).</value>
   </data>
   <data name="Version pattern" xml:space="preserve">
     <value>Μοτίβο έκδοσης</value>

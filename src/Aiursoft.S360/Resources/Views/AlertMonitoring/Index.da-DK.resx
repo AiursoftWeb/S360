@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>Seneste synkronisering</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>Advarsel om udløb af licensundtagelse</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>MR-gennemgange, forældede sårbarhedsdata, fejlede scanningskørsler og delvise rapporter rydder aldrig automatisk sikkerhedsincidents. Den endelige afslutning forbliver manuel.</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>Genoptages ved næste fulde baseline på standardgrenen.</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>Gennemgå undtagelser</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 rapporterer bekræftede CVE&apos;er eller overtrædelser af politikker i det seneste komplette produktionsgrundlag for afhængigheder. En ny CVE kan udløse en hændelse, uden at projektet skal bygges igen.</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Ja</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>aktive fritagelser udløber inden for 30 dage</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (initial) → sev3 (efter 24 timer) → sev2 (efter 3 dage)</value>

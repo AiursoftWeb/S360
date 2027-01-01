@@ -90,6 +90,12 @@
   <data name="Impact figures below are samples from recent recorded objects, not exhaustive counts. Narrow or review a rule before relying on these figures." xml:space="preserve">
     <value>الأرقام الواردة أدناه عن الأثر هي عينات من عناصر سُجّلت مؤخرًا، وليست إحصاءات شاملة. ضيّق نطاق القاعدة أو راجعها قبل الاعتماد على هذه الأرقام.</value>
   </data>
+  <data name="License governance" xml:space="preserve">
+    <value>حوكمة الرخص</value>
+  </data>
+  <data name="Managed policy" xml:space="preserve">
+    <value>سياسة مُدارة</value>
+  </data>
   <data name="No block rules have been recorded for this ecosystem." xml:space="preserve">
     <value>لم يتم تسجيل أي قواعد حظر لهذا النظام البيئي.</value>
   </data>
@@ -116,6 +122,9 @@
   </data>
   <data name="Use * to block every version, or an exact version or trailing-* prefix to narrow the block." xml:space="preserve">
     <value>استخدم * لحظر جميع الإصدارات، أو حدّد إصدارًا بعينه أو بادئة تنتهي بـ * لتضييق نطاق الحظر.</value>
+  </data>
+  <data name="Use *, an exact version, a 3.* prefix, or a SemVer range (e.g. &gt;=13.0.0 or &gt;=4.20.0 &lt;=4.20.1)." xml:space="preserve">
+    <value>استخدم *، أو إصدارًا محددًا، أو بادئة مثل 3.*، أو نطاق SemVer (مثل &gt;=13.0.0 أو &gt;=4.20.0 &lt;=4.20.1).</value>
   </data>
   <data name="Version pattern" xml:space="preserve">
     <value>نمط الإصدار</value>

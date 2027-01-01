@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>마지막 동기화</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>라이선스 면제 만료 경고</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>MR 검토, 오래된 취약점 데이터, 실패한 스캔 및 일부만 완료된 보고서로는 보안 인시던트가 자동으로 해제되지 않습니다. 최종 해결은 수동으로 처리해야 합니다.</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>다음 완전한 기본 브랜치 베이스라인에서 재개됩니다.</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>면제 항목 검토</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360은 최신 완전한 프로덕션 의존성 베이스라인에서 확인된 CVE 또는 정책 위반을 보고합니다. 새로운 CVE는 프로젝트를 다시 빌드하지 않아도 인시던트를 트리거할 수 있습니다.</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>예</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>활성 면제 항목이 30일 이내에 만료됩니다</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4(초기) → sev3(24시간 후) → sev2(3일 후)</value>

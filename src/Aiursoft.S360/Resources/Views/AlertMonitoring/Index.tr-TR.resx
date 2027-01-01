@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>Son senkronizasyon</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>Lisans muafiyeti süresi dolma uyarısı</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>MR incelemeleri, eski zafiyet verileri, başarısız taramalar ve eksik raporlar güvenlik olaylarını asla otomatik olarak ortadan kaldırmaz. Nihai çözüm manuel olarak kalır.</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>Bir sonraki eksiksiz varsayılan dal baz çizgisinde yeniden başlar.</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>Muafiyetleri gözden geçir</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360, en son tamamlanmış üretim bağımlılık taban çizgisinde doğrulanmış CVE&apos;leri veya politika ihlallerini raporlar. Yeni bir CVE, projenin yeniden derlenmesi olmadan bir olayı tetikleyebilir.</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Evet</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>aktif muafiyet(ler)in süresi 30 gün içinde doluyor</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (başlangıç) → sev3 (24 saat sonra) → sev2 (3 gün sonra)</value>

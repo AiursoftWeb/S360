@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>Sinkronisasi terakhir</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>Peringatan kedaluwarsa pengecualian lisensi</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>Tinjauan MR, data kerentanan yang kedaluwarsa, pemindaian yang gagal, dan laporan parsial tidak pernah menghapus insiden keamanan secara otomatis. Penyelesaian akhir tetap dilakukan secara manual.</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>Dilanjutkan pada baseline cabang default lengkap berikutnya.</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>Tinjau pengecualian</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 melaporkan CVE yang dikonfirmasi atau pelanggaran kebijakan dalam baseline dependensi produksi lengkap terbaru. CVE baru dapat memicu insiden tanpa membangun ulang proyek.</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Ya</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>penghapusan aktif berakhir dalam 30 hari</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (awal) → sev3 (setelah 24 jam) → sev2 (setelah 3 hari)</value>

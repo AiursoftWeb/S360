@@ -81,6 +81,9 @@
   <data name="Last synchronization" xml:space="preserve">
     <value>Lần đồng bộ hóa gần nhất</value>
   </data>
+  <data name="License exemption expiry warning" xml:space="preserve">
+    <value>Cảnh báo sắp hết hạn miễn trừ giấy phép</value>
+  </data>
   <data name="MR reviews, stale vulnerability data, failed scans and partial reports never automatically clear security incidents. Final resolution remains manual." xml:space="preserve">
     <value>Các bản xem xét MR, dữ liệu lỗ hổng lỗi thời, các lần quét thất bại và báo cáo một phần không bao giờ tự động xóa các sự cố bảo mật. Việc giải quyết cuối cùng vẫn phải thực hiện thủ công.</value>
   </data>
@@ -117,6 +120,9 @@
   <data name="Resumes on the next complete default-branch baseline." xml:space="preserve">
     <value>Tiếp tục ở lần chạy baseline hoàn chỉnh tiếp theo của nhánh mặc định.</value>
   </data>
+  <data name="Review exemptions" xml:space="preserve">
+    <value>Xem xét các khoản miễn trừ</value>
+  </data>
   <data name="S360 reports confirmed CVEs or policy violations in the latest complete production dependency baseline. A new CVE can trigger an incident without rebuilding the project." xml:space="preserve">
     <value>S360 báo cáo các CVE đã được xác nhận hoặc vi phạm chính sách trong đường cơ sở phụ thuộc sản xuất hoàn chỉnh mới nhất. Một CVE mới có thể kích hoạt sự cố mà không cần xây dựng lại dự án.</value>
   </data>
@@ -152,6 +158,9 @@
   </data>
   <data name="Yes" xml:space="preserve">
     <value>Có</value>
+  </data>
+  <data name="active exemption(s) expire within 30 days" xml:space="preserve">
+    <value>miễn trừ đang hiệu lực sẽ hết hạn trong vòng 30 ngày</value>
   </data>
   <data name="sev4 (initial) → sev3 (after 24h) → sev2 (after 3 days)" xml:space="preserve">
     <value>sev4 (ban đầu) → sev3 (sau 24 giờ) → sev2 (sau 3 ngày)</value>

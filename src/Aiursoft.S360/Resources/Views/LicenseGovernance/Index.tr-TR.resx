@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>İşlem</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>Yapılandırılmış lisans muafiyeti ekle</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>Onaylayan</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>Yerleşik lisans kırmızı çizgi politikası</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>Muafiyet oluştur</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>Varsayılan katı</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Ekosistem</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>Seçilen lisans</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>Değerlendirme önceliği</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>Her muafiyet için açık bir UTC bitiş tarihi gerekir. Eski geçiş süresi muafiyetleri en fazla 90 gündür ve bitişten 30 gün önce uyarı verir.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>Listelenmeyen her depo mit-or-b2b altında değerlendirilir. Yalnızca açık GPL masaüstü depoları os-gpl kullanır.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>Kanıt</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>Kanıt referansı</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>Süresi dolmamış tam lisans muafiyeti &gt; Paket + SemVer kırmızı çizgi engeli &gt; SPDX / dosya lisansı denetimleri. Güvenlik olayı engelleri ve etkin CVE'ler asla atlanmaz.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>Tam paket adı</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>Muafiyet kodu</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>Muafiyet filtresi</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>Muafiyet yenileme uyarısı</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>Muafiyet türü</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Süresi Doldu</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>Süresi doldu / İptal edildi</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Son Kullanma Tarihi</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>Son kullanma tarihi (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>&lt;=30g içinde doluyor</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>Yakında sona erecek</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>Lisans yönetişimi nasıl çalışır</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>Gerekçe</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Lisans yönetişimi</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>Yerleşik kırmızı çizgi politikasıyla birlikte depo uyumluluk profillerini ve süreli lisans muafiyetlerini yönetin.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>Zorunlu bitiş süresi</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>Depo genelindeki uyumluluk taramasını asla devre dışı bırakmayın; her istisnayı tek bir paket ve sürüm aralığıyla sınırlayın.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>Yapılandırılmış açık depo politikası geçersiz kılması yok.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>Bu filtreyle eşleşen lisans muafiyeti yok.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>Çevrimdışı dahili</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>Aşağıda yalnızca açık geçersiz kılmaya sahip depolar görünür. Listelenmeyen her depo varsayılan olarak mit-or-b2b kullanır.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>Politika profili</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Gerekçe</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>Bu muafiyeti iptal etme nedeni</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Depo</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>Depo politika profilleri</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>Varsayılan değere sıfırla</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>İptal et</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>İptal Edildi</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>Depo profilini kaydet</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>Katı varsayılan profil</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>Yapılandırılmış lisans muafiyetleri</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>Yerleşik politikayı eşitle</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>Listelenmeyen depolar kesinlikle mit-or-b2b varsayılanını kullanır. Birim testi projeleri ticari lisans kurallarından asla muaf tutulmaz.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Güncellendi</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>Sürüm aralığı</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>Engelleme listesini görüntüle</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>etkin lisans muafiyetinin süresi 30 gün içinde doluyor</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>etkin yönetilen lisans engelleme kuralı</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>izin verilen hoşgörülü SPDX tanımlayıcısı</value>
+  </data>
+</root>

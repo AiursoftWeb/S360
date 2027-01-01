@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>Thêm miễn trừ giấy phép có cấu trúc</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>Phê duyệt bởi</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>Chính sách ranh giới đỏ giấy phép tích hợp</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>Tạo miễn trừ</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>Mặc định nghiêm ngặt</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>Hệ sinh thái</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>Giấy phép được chọn</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>Thứ tự ưu tiên đánh giá</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>Mỗi miễn trừ phải có ngày hết hạn UTC rõ ràng. Miễn trừ gia hạn chuyển đổi hệ thống cũ tối đa 90 ngày và cảnh báo trước 30 ngày.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>Mọi kho lưu trữ không được liệt kê đều đánh giá theo mit-or-b2b. Chỉ các kho máy tính để bàn GPL được chỉ định rõ mới dùng os-gpl.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>Bằng chứng</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>Tham chiếu bằng chứng</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>Miễn trừ giấy phép chính xác còn hạn &gt; Chặn ranh giới đỏ gói + SemVer &gt; Kiểm tra SPDX / giấy phép tệp. Các chặn sự cố bảo mật và CVE đang hoạt động không bao giờ bị bỏ qua.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>Tên gói chính xác</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>Mã miễn trừ</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>Bộ lọc miễn trừ</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>Cảnh báo gia hạn miễn trừ</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>Loại miễn trừ</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Đã hết hạn</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>Hết hạn / Đã thu hồi</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>Hết hạn</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>Hết hạn vào (UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>Sắp hết hạn &lt;=30 ngày</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>Sắp hết hạn</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>Cách thức hoạt động của quản trị giấy phép</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>Lý do</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>Quản trị giấy phép</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>Quản lý hồ sơ tuân thủ kho lưu trữ và các miễn trừ giấy phép có thời hạn song song với chính sách ranh giới đỏ tích hợp.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>Hết hạn bắt buộc</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>Không bao giờ tắt quét tuân thủ trên toàn kho lưu trữ; giới hạn mỗi ngoại lệ trong một gói và một khoảng phiên bản.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>Chưa cấu hình ghi đè chính sách kho lưu trữ rõ ràng nào.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>Không có miễn trừ giấy phép nào khớp với bộ lọc này.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>Nội bộ ngoại tuyến</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>Chỉ các kho lưu trữ có ghi đè rõ ràng mới xuất hiện bên dưới. Mọi kho không được liệt kê mặc định dùng mit-or-b2b.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>Hồ sơ chính sách</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Lý do</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>Lý do thu hồi miễn trừ này</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>Kho lưu trữ</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>Hồ sơ chính sách kho lưu trữ</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>Đặt lại về mặc định</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>Thu hồi</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>Đã thu hồi</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>Lưu hồ sơ kho lưu trữ</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>Hồ sơ mặc định nghiêm ngặt</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>Miễn trừ giấy phép có cấu trúc</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>Đồng bộ chính sách tích hợp</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>Các kho lưu trữ không được liệt kê mặc định nghiêm ngặt theo mit-or-b2b. Các dự án kiểm thử đơn vị không bao giờ được miễn trừ khỏi quy tắc giấy phép thương mại.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>Đã cập nhật</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>Khoảng phiên bản</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>Xem danh sách chặn</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>miễn trừ giấy phép đang hoạt động sẽ hết hạn trong vòng 30 ngày</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>quy tắc chặn giấy phép được quản lý đang hoạt động</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>mã định danh SPDX thoáng được cho phép</value>
+  </data>
+</root>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>작업</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>활성</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>구조화된 라이선스 예외 추가</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>승인자</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>기본 제공 라이선스 레드라인 정책</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>예외 생성</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>기본 엄격</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>에코시스템</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>선택된 라이선스</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>평가 우선순위</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>모든 예외에는 명시적인 UTC 만료일이 필요합니다. 레거시 마이그레이션 유예 예외는 최대 90일로 제한되며 만료 30일 전에 경고합니다.</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>목록에 없는 모든 저장소는 mit-or-b2b로 평가됩니다. 명시적 GPL 데스크톱 저장소만 os-gpl을 사용합니다.</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>증거</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>증빙 참조</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>만료되지 않은 정확한 라이선스 예외 &gt; 패키지 + SemVer 레드라인 차단 &gt; SPDX / 파일 라이선스 검사. 보안 사고 차단 및 활성 CVE는 절대 우회되지 않습니다.</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>정확한 패키지 이름</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>예외 코드</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>예외 필터</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>예외 갱신 경고</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>예외 유형</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>만료됨</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>만료됨 / 취소됨</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>만료</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>만료 시각(UTC)</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>30일 이내 만료</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>곧 만료</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>라이선스 거버넌스 작동 방식</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>사유</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>라이선스 거버넌스</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>기본 제공 레드라인 정책과 함께 저장소 규정 준수 프로필 및 기간 제한 라이선스 예외를 관리합니다.</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>필수 만료일</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>저장소 전체 규정 준수 검사를 비활성화하지 마세요. 모든 예외는 단일 패키지와 버전 범위로 제한해야 합니다.</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>구성된 명시적 저장소 정책 재정의가 없습니다.</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>이 필터와 일치하는 라이선스 예외가 없습니다.</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>오프라인 내부용</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>명시적 재정의가 있는 저장소만 아래에 표시됩니다. 목록에 없는 모든 저장소는 기본적으로 mit-or-b2b를 따릅니다.</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>정책 프로필</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>프로필</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>사유</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>이 예외를 취소하는 사유</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>저장소</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>저장소 정책 프로필</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>기본값으로 재설정</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>취소됨</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>저장소 프로필 저장</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>엄격한 기본 프로필</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>구조화된 라이선스 예외</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>기본 정책 동기화</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>목록에 없는 저장소는 엄격하게 mit-or-b2b를 기본값으로 사용합니다. 단위 테스트 프로젝트도 상용 라이선스 규칙에서 예외가 아닙니다.</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>업데이트됨</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>버전 범위</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>차단 목록 보기</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>개의 활성 라이선스 예외가 30일 이내에 만료됩니다</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>개의 활성 관리형 라이선스 차단 규칙</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>개의 허용된 허용적 SPDX 식별자</value>
+  </data>
+</root>

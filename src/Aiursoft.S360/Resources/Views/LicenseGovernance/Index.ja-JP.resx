@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="Action" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Add structured license exemption" xml:space="preserve">
+    <value>構造化ライセンス免除を追加</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Approved by" xml:space="preserve">
+    <value>承認者</value>
+  </data>
+  <data name="Built-in license redline policy" xml:space="preserve">
+    <value>組み込みライセンスレッドラインポリシー</value>
+  </data>
+  <data name="Create exemption" xml:space="preserve">
+    <value>免除を作成</value>
+  </data>
+  <data name="Default strict" xml:space="preserve">
+    <value>既定の厳格</value>
+  </data>
+  <data name="Ecosystem" xml:space="preserve">
+    <value>エコシステム</value>
+  </data>
+  <data name="Elected license" xml:space="preserve">
+    <value>選択ライセンス</value>
+  </data>
+  <data name="Evaluation priority" xml:space="preserve">
+    <value>評価優先度</value>
+  </data>
+  <data name="Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry." xml:space="preserve">
+    <value>すべての免除には明示的な UTC 有効期限が必要です。レガシー移行猶予免除は最大 90 日で、期限の 30 日前に警告されます。</value>
+  </data>
+  <data name="Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl." xml:space="preserve">
+    <value>未登録のリポジトリはすべて mit-or-b2b で評価されます。明示的な GPL デスクトップリポジトリのみ os-gpl を使用します。</value>
+  </data>
+  <data name="Evidence" xml:space="preserve">
+    <value>証拠</value>
+  </data>
+  <data name="Evidence reference" xml:space="preserve">
+    <value>証跡参照</value>
+  </data>
+  <data name="Exact non-expired license exemption &gt; Package + SemVer redline block &gt; SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed." xml:space="preserve">
+    <value>有効期限内の完全一致ライセンス免除 &gt; パッケージ + SemVer レッドラインブロック &gt; SPDX / ファイルライセンス検査。セキュリティインシデントのブロックおよび有効な CVE は決して回避されません。</value>
+  </data>
+  <data name="Exact package name" xml:space="preserve">
+    <value>正確なパッケージ名</value>
+  </data>
+  <data name="Exemption code" xml:space="preserve">
+    <value>免除コード</value>
+  </data>
+  <data name="Exemption filter" xml:space="preserve">
+    <value>免除フィルター</value>
+  </data>
+  <data name="Exemption renewal warning" xml:space="preserve">
+    <value>免除更新の警告</value>
+  </data>
+  <data name="Exemption type" xml:space="preserve">
+    <value>免除タイプ</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>期限切れ</value>
+  </data>
+  <data name="Expired / Revoked" xml:space="preserve">
+    <value>期限切れ / 取消済み</value>
+  </data>
+  <data name="Expires" xml:space="preserve">
+    <value>有効期限</value>
+  </data>
+  <data name="Expires at (UTC)" xml:space="preserve">
+    <value>有効期限（UTC）</value>
+  </data>
+  <data name="Expiring &lt;=30d" xml:space="preserve">
+    <value>30日以内に期限切れ</value>
+  </data>
+  <data name="Expiring soon" xml:space="preserve">
+    <value>まもなく期限切れ</value>
+  </data>
+  <data name="How license governance works" xml:space="preserve">
+    <value>ライセンスガバナンスの仕組み</value>
+  </data>
+  <data name="Justification" xml:space="preserve">
+    <value>理由</value>
+  </data>
+  <data name="License governance" xml:space="preserve">
+    <value>ライセンスガバナンス</value>
+  </data>
+  <data name="Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy." xml:space="preserve">
+    <value>組み込みのレッドラインポリシーとあわせて、リポジトリのコンプライアンスプロファイルと期限付きライセンス免除を管理します。</value>
+  </data>
+  <data name="Mandatory expiration" xml:space="preserve">
+    <value>有効期限の必須化</value>
+  </data>
+  <data name="Never disable repository-wide compliance scanning; scope every exception to one package and version range." xml:space="preserve">
+    <value>リポジトリ全体のコンプライアンススキャンを無効にしないでください。すべての例外は単一のパッケージとバージョン範囲に限定してください。</value>
+  </data>
+  <data name="No explicit repository policy overrides configured." xml:space="preserve">
+    <value>明示的なリポジトリポリシーの上書きは設定されていません。</value>
+  </data>
+  <data name="No license exemptions match this filter." xml:space="preserve">
+    <value>このフィルターに一致するライセンス免除はありません。</value>
+  </data>
+  <data name="Offline internal" xml:space="preserve">
+    <value>オフライン社内用</value>
+  </data>
+  <data name="Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b." xml:space="preserve">
+    <value>明示的な上書きが設定されたリポジトリのみ下に表示されます。未登録のリポジトリはすべて既定で mit-or-b2b になります。</value>
+  </data>
+  <data name="Policy profile" xml:space="preserve">
+    <value>ポリシープロファイル</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>プロフィール</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>理由</value>
+  </data>
+  <data name="Reason to revoke this exemption" xml:space="preserve">
+    <value>この免除を取り消す理由</value>
+  </data>
+  <data name="Repository" xml:space="preserve">
+    <value>リポジトリ</value>
+  </data>
+  <data name="Repository policy profiles" xml:space="preserve">
+    <value>リポジトリポリシープロファイル</value>
+  </data>
+  <data name="Reset to default" xml:space="preserve">
+    <value>デフォルトに戻す</value>
+  </data>
+  <data name="Revoke" xml:space="preserve">
+    <value>無効化</value>
+  </data>
+  <data name="Revoked" xml:space="preserve">
+    <value>取り消し済み</value>
+  </data>
+  <data name="Save repository profile" xml:space="preserve">
+    <value>リポジトリプロファイルを保存</value>
+  </data>
+  <data name="Strict default profile" xml:space="preserve">
+    <value>厳格な既定プロファイル</value>
+  </data>
+  <data name="Structured license exemptions" xml:space="preserve">
+    <value>構造化ライセンス免除</value>
+  </data>
+  <data name="Sync built-in policy" xml:space="preserve">
+    <value>組み込みポリシーを同期</value>
+  </data>
+  <data name="Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules." xml:space="preserve">
+    <value>未登録のリポジトリは厳格に mit-or-b2b が既定となります。単体テストプロジェクトも商用ライセンス規則の例外にはなりません。</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>更新日時</value>
+  </data>
+  <data name="Version range" xml:space="preserve">
+    <value>バージョン範囲</value>
+  </data>
+  <data name="View blocklist" xml:space="preserve">
+    <value>ブロックリストを表示</value>
+  </data>
+  <data name="active license exemption(s) expire within 30 days" xml:space="preserve">
+    <value>件の有効なライセンス免除が 30 日以内に期限切れになります</value>
+  </data>
+  <data name="active managed license block rules" xml:space="preserve">
+    <value>件の有効な管理対象ライセンスブロック規則</value>
+  </data>
+  <data name="allowlisted permissive SPDX identifiers" xml:space="preserve">
+    <value>件の許可済みパーミッシブ SPDX 識別子</value>
+  </data>
+</root>

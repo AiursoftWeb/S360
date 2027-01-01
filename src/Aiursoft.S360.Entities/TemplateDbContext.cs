@@ -22,6 +22,8 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
     public DbSet<VulnerabilityRevision> VulnerabilityRevisions => Set<VulnerabilityRevision>();
     public DbSet<VulnerabilityMatch> VulnerabilityMatches => Set<VulnerabilityMatch>();
     public DbSet<VulnerabilitySyncState> VulnerabilitySyncStates => Set<VulnerabilitySyncState>();
+    public DbSet<RepositoryPolicyProfile> RepositoryPolicyProfiles => Set<RepositoryPolicyProfile>();
+    public DbSet<LicenseExemption> LicenseExemptions => Set<LicenseExemption>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -38,7 +40,15 @@ public abstract class TemplateDbContext(DbContextOptions options) : IdentityDbCo
             .HasForeignKey(r => r.VulnerabilityId).OnDelete(DeleteBehavior.Restrict);
         builder.Entity<PackageRule>().HasIndex(r => new { r.Kind, r.Ecosystem, r.Status });
         builder.Entity<PackageRule>().HasIndex(r => r.ExpiresAtUtc);
+        builder.Entity<PackageRule>().Property(r => r.PolicyProfiles).HasDefaultValue(PolicyProfileNames.All);
         builder.Entity<PackageRule>().HasIndex(r => new { r.ParentRuleId, r.VulnerabilityId }).IsUnique();
+        builder.Entity<PackageRule>().HasIndex(r => r.ManagedPolicyKey).IsUnique();
+        builder.Entity<RepositoryPolicyProfile>().HasIndex(p => p.Repository).IsUnique();
+        builder.Entity<RepositoryPolicyProfile>().HasIndex(p => p.ManagedPolicyKey).IsUnique();
+        builder.Entity<LicenseExemption>().HasIndex(e => e.ExemptionCode).IsUnique();
+        builder.Entity<LicenseExemption>().HasIndex(e => e.ManagedPolicyKey).IsUnique();
+        builder.Entity<LicenseExemption>().HasIndex(e => new { e.Ecosystem, e.PackageName, e.Status });
+        builder.Entity<LicenseExemption>().HasIndex(e => e.ExpiresAtUtc);
         builder.Entity<RuleChange>().HasIndex(r => new { r.RuleId, r.ReviewedAtUtc });
         builder.Entity<PackageVersion>().HasIndex(a => new { a.Ecosystem, a.Name, a.Version });
         builder.Entity<DependencyApplication>().HasIndex(a => new { a.RequestedByUserId, a.CreatedAtUtc });

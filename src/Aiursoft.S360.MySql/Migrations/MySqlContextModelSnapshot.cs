@@ -17,7 +17,7 @@ namespace Aiursoft.S360.MySql.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.15")
+                .HasAnnotation("ProductVersion", "10.0.16")
                 .HasAnnotation("Relational:MaxIdentifierLength", 64);
 
             MySqlModelBuilderExtensions.AutoIncrementColumns(modelBuilder);
@@ -303,6 +303,101 @@ namespace Aiursoft.S360.MySql.Migrations
                     b.ToTable("GlobalSettings");
                 });
 
+            modelBuilder.Entity("Aiursoft.S360.Entities.LicenseExemption", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("ApprovedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("ApprovedBy")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.Property<string>("Ecosystem")
+                        .IsRequired()
+                        .HasMaxLength(10)
+                        .HasColumnType("varchar(10)");
+
+                    b.Property<string>("ElectedLicense")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("varchar(256)");
+
+                    b.Property<string>("EvidenceRef")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("varchar(500)");
+
+                    b.Property<string>("ExemptionCode")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("varchar(64)");
+
+                    b.Property<int>("ExemptionType")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("ExpiresAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("ManagedPolicyKey")
+                        .HasMaxLength(160)
+                        .HasColumnType("varchar(160)");
+
+                    b.Property<string>("PackageName")
+                        .IsRequired()
+                        .HasMaxLength(214)
+                        .HasColumnType("varchar(214)");
+
+                    b.Property<string>("Reason")
+                        .IsRequired()
+                        .HasMaxLength(2000)
+                        .HasColumnType("varchar(2000)");
+
+                    b.Property<string>("Repository")
+                        .IsRequired()
+                        .HasMaxLength(240)
+                        .HasColumnType("varchar(240)");
+
+                    b.Property<string>("RevokeReason")
+                        .HasMaxLength(2000)
+                        .HasColumnType("varchar(2000)");
+
+                    b.Property<DateTime?>("RevokedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("RevokedByUserId")
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.Property<int>("Status")
+                        .HasColumnType("int");
+
+                    b.Property<string>("VersionRange")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ExemptionCode")
+                        .IsUnique();
+
+                    b.HasIndex("ExpiresAtUtc");
+
+                    b.HasIndex("ManagedPolicyKey")
+                        .IsUnique();
+
+                    b.HasIndex("Ecosystem", "PackageName", "Status");
+
+                    b.ToTable("LicenseExemptions");
+                });
+
             modelBuilder.Entity("Aiursoft.S360.Entities.PackageRule", b =>
                 {
                     b.Property<int>("Id")
@@ -336,6 +431,10 @@ namespace Aiursoft.S360.MySql.Migrations
                     b.Property<int?>("LegacySourceRuleId")
                         .HasColumnType("int");
 
+                    b.Property<string>("ManagedPolicyKey")
+                        .HasMaxLength(160)
+                        .HasColumnType("varchar(160)");
+
                     b.Property<string>("PackagePattern")
                         .IsRequired()
                         .HasMaxLength(214)
@@ -344,6 +443,13 @@ namespace Aiursoft.S360.MySql.Migrations
                     b.Property<int?>("ParentRuleId")
                         .HasColumnType("int");
 
+                    b.Property<string>("PolicyProfiles")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasMaxLength(128)
+                        .HasColumnType("varchar(128)")
+                        .HasDefaultValue("all");
+
                     b.Property<DateTime>("RequestedAtUtc")
                         .HasColumnType("datetime(6)");
 
@@ -351,6 +457,9 @@ namespace Aiursoft.S360.MySql.Migrations
                         .IsRequired()
                         .HasMaxLength(450)
                         .HasColumnType("varchar(450)");
+
+                    b.Property<int>("RuleCategory")
+                        .HasColumnType("int");
 
                     b.Property<string>("Source")
                         .IsRequired()
@@ -375,6 +484,9 @@ namespace Aiursoft.S360.MySql.Migrations
                     b.HasIndex("ExpiresAtUtc");
 
                     b.HasIndex("LegacySourceRuleId");
+
+                    b.HasIndex("ManagedPolicyKey")
+                        .IsUnique();
 
                     b.HasIndex("VulnerabilityId");
 
@@ -425,6 +537,52 @@ namespace Aiursoft.S360.MySql.Migrations
                     b.HasIndex("Ecosystem", "Name", "Version");
 
                     b.ToTable("PackageVersions");
+                });
+
+            modelBuilder.Entity("Aiursoft.S360.Entities.RepositoryPolicyProfile", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("ManagedPolicyKey")
+                        .HasMaxLength(160)
+                        .HasColumnType("varchar(160)");
+
+                    b.Property<string>("Profile")
+                        .IsRequired()
+                        .HasMaxLength(32)
+                        .HasColumnType("varchar(32)");
+
+                    b.Property<string>("Reason")
+                        .IsRequired()
+                        .HasMaxLength(1000)
+                        .HasColumnType("varchar(1000)");
+
+                    b.Property<string>("Repository")
+                        .IsRequired()
+                        .HasMaxLength(240)
+                        .HasColumnType("varchar(240)");
+
+                    b.Property<DateTime>("UpdatedAtUtc")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("UpdatedByUserId")
+                        .IsRequired()
+                        .HasMaxLength(450)
+                        .HasColumnType("varchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ManagedPolicyKey")
+                        .IsUnique();
+
+                    b.HasIndex("Repository")
+                        .IsUnique();
+
+                    b.ToTable("RepositoryPolicyProfiles");
                 });
 
             modelBuilder.Entity("Aiursoft.S360.Entities.RuleChange", b =>

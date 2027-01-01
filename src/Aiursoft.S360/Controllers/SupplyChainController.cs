@@ -3,6 +3,7 @@ using Aiursoft.S360.Entities;
 using Aiursoft.S360.Models.SupplyChainViewModels;
 using Aiursoft.S360.SDK;
 using Aiursoft.S360.Services;
+using Aiursoft.S360.Services.Licensing;
 using Aiursoft.S360.Services.Resolution;
 using Aiursoft.S360.Services.Vulnerability;
 using Aiursoft.UiStack.Navigation;
@@ -230,8 +231,7 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
             var selectedName = lookupName;
             var selectedVersion = lookupVersion!;
             var selectedSource = lookupSource!;
-            var block = blocks.FirstOrDefault(b => TrustPattern.Matches(b.PackagePattern, selectedName, ecosystem) &&
-                TrustPattern.VersionMatches(b.Version, selectedVersion, ecosystem, true));
+            var block = BlockRulePolicy.Match(blocks, ecosystem, selectedName, selectedVersion);
             if (block != null)
             {
                 model.LookupStatus = "Blocked";
@@ -292,7 +292,7 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
         LinkText = "Blocklist", LinkOrder = 2)]
     public async Task<IActionResult> Blocklist(string ecosystem = "nuget", int page = 1)
     {
-        if (ecosystem is not ("nuget" or "npm") || page is < 1 or > 10000) return BadRequest();
+        if (ecosystem is not ("nuget" or "npm" or "pypi") || page is < 1 or > 10000) return BadRequest();
         var query = db.Rules.Where(r => r.Kind == RuleKind.Block).AsNoTracking().Where(b => b.Ecosystem == ecosystem);
         var total = await query.CountAsync();
         page = Math.Min(page, Math.Max(1, (total + 49) / 50));
@@ -322,16 +322,16 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
         foreach (var rule in model.Rules.Where(r => r.Status == RuleStatus.Approved))
         {
             var affected = artifacts.Take(5000).Where(a =>
-                TrustPattern.Matches(rule.PackagePattern, a.Name, ecosystem) &&
-                TrustPattern.VersionMatches(rule.Version, a.Version, ecosystem, true)).ToList();
+                BlockRulePolicy.MatchesPackage(rule.PackagePattern, a.Name, ecosystem) &&
+                BlockRulePolicy.MatchesVersion(rule.Version, a.Version, ecosystem)).ToList();
             var affectedIds = affected.Select(a => a.Id).ToHashSet();
             model.Impacts[rule.Id] = new BlockRuleImpact(
                 affected.Count,
                 applicationPackages.Take(5000).Where(p => affectedIds.Contains(p.PackageVersionId))
                     .Select(p => p.ApplicationId).Distinct().Count(),
                 checkDependencies.Take(5000).Where(d =>
-                    TrustPattern.Matches(rule.PackagePattern, d.Name, ecosystem) &&
-                    TrustPattern.VersionMatches(rule.Version, d.Version, ecosystem, true))
+                    BlockRulePolicy.MatchesPackage(rule.PackagePattern, d.Name, ecosystem) &&
+                    BlockRulePolicy.MatchesVersion(rule.Version, d.Version, ecosystem))
                     .Select(d => d.RunId).Distinct().Count(),
                 affected.Select(a => $"{a.Name}@{a.Version}").Distinct().Take(5).ToList());
         }
@@ -587,10 +587,22 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
 
     [Authorize(Policy = AppPermissionNames.CanManageBlocklist)]
     [HttpPost, ValidateAntiForgeryToken]
-    public async Task<IActionResult> AddBlock(string ecosystem, string packagePattern, string version, string? reason)
+    public async Task<IActionResult> AddBlock(
+        string ecosystem,
+        string packagePattern,
+        string version,
+        string? reason,
+        RuleCategory ruleCategory = RuleCategory.Security,
+        string? policyProfiles = null)
     {
-        if (ecosystem is not ("nuget" or "npm") || !TrustPattern.IsValid(packagePattern) ||
-            !TrustPattern.IsValidVersionPattern(version) || reason?.Length is not (>= 10 and <= 2000)) return BadRequest();
+        var normalizedProfiles = string.IsNullOrWhiteSpace(policyProfiles)
+            ? PolicyProfileNames.All
+            : policyProfiles.Trim().ToLowerInvariant();
+        if (!ModelState.IsValid || ecosystem is not ("nuget" or "npm" or "pypi") || !TrustPattern.IsValid(packagePattern) ||
+            !VersionRangeMatcher.IsValidRangeOrPattern(version, ecosystem) ||
+            !Enum.IsDefined(ruleCategory) ||
+            !PolicyProfileNames.IsValidPolicyProfilesList(normalizedProfiles) ||
+            reason?.Length is not (>= 10 and <= 2000)) return BadRequest();
         var user = users.GetUserId(User);
         if (user == null) return Unauthorized();
         var block = new PackageRule
@@ -599,9 +611,11 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
             Status = RuleStatus.Approved,
             Ecosystem = ecosystem,
             PackagePattern = packagePattern,
-            Version = version,
+            Version = version.Trim(),
             Justification = reason,
-            RequestedByUserId = user
+            RequestedByUserId = user,
+            RuleCategory = ruleCategory,
+            PolicyProfiles = PolicyProfileNames.NormalizePolicyProfiles(normalizedProfiles.Split(','))
         };
         db.RuleChanges.Add(new RuleChange
         {
@@ -617,19 +631,33 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
 
     [Authorize(Policy = AppPermissionNames.CanManageBlocklist)]
     [HttpPost, ValidateAntiForgeryToken]
-    public async Task<IActionResult> EditBlock(int id, string packagePattern, string version,
-        string reason, string changeReason)
+    public async Task<IActionResult> EditBlock(
+        int id,
+        string packagePattern,
+        string version,
+        string reason,
+        string changeReason,
+        RuleCategory? ruleCategory = null,
+        string? policyProfiles = null)
     {
-        if (!TrustPattern.IsValid(packagePattern) || !TrustPattern.IsValidVersionPattern(version) ||
-            string.IsNullOrWhiteSpace(reason) || reason.Length > 2000 ||
-            string.IsNullOrWhiteSpace(changeReason) || changeReason.Length > 1000) return BadRequest();
         var block = await db.Rules.Where(r => r.Kind == RuleKind.Block).SingleOrDefaultAsync(r => r.Id == id);
         if (block == null) return NotFound();
         if (block.Status != RuleStatus.Approved) return BadRequest("Disabled block rules cannot be edited.");
+        var normalizedProfiles = string.IsNullOrWhiteSpace(policyProfiles)
+            ? block.PolicyProfiles
+            : policyProfiles.Trim().ToLowerInvariant();
+        if (!ModelState.IsValid || !TrustPattern.IsValid(packagePattern) || !VersionRangeMatcher.IsValidRangeOrPattern(version, block.Ecosystem) ||
+            (ruleCategory.HasValue && !Enum.IsDefined(ruleCategory.Value)) ||
+            !PolicyProfileNames.IsValidPolicyProfilesList(normalizedProfiles) ||
+            string.IsNullOrWhiteSpace(reason) || reason.Length > 2000 ||
+            string.IsNullOrWhiteSpace(changeReason) || changeReason.Length > 1000) return BadRequest();
         var user = users.GetUserId(User);
         if (user == null) return Unauthorized();
+        var nextCategory = ruleCategory ?? block.RuleCategory;
+        var nextProfiles = PolicyProfileNames.NormalizePolicyProfiles(normalizedProfiles.Split(','));
         var description = $"Reason: {changeReason.Trim()}. Changed {block.PackagePattern} @ {block.Version} " +
-                          $"({block.Justification}) to {packagePattern} @ {version} ({reason}).";
+                          $"[{block.RuleCategory}, {block.PolicyProfiles}] ({block.Justification}) to " +
+                          $"{packagePattern} @ {version.Trim()} [{nextCategory}, {nextProfiles}] ({reason}).";
         db.RuleChanges.Add(new RuleChange
         {
             RuleId = id,
@@ -637,8 +665,10 @@ public class SupplyChainController(TemplateDbContext db, UserManager<User> users
             Reason = description
         });
         block.PackagePattern = packagePattern;
-        block.Version = version;
+        block.Version = version.Trim();
         block.Justification = reason;
+        block.RuleCategory = nextCategory;
+        block.PolicyProfiles = nextProfiles;
         await db.SaveChangesAsync();
         return RedirectToAction(nameof(Blocklist), new { block.Ecosystem });
     }

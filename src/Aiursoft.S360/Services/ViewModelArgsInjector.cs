@@ -94,6 +94,7 @@ public class ViewModelArgsInjector(
         _ = localizer["Available dependencies"];
         _ = localizer["Available dependency details"];
         _ = localizer["Blocklist"];
+        _ = localizer["License governance"];
         _ = localizer["Build check records"];
         _ = localizer["Build checks"];
         _ = localizer["Compliance"];

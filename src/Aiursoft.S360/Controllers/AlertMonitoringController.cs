@@ -2,6 +2,7 @@ using Aiursoft.Canon.BackgroundJobs;
 using Aiursoft.Canon.TaskQueue;
 using Aiursoft.S360.Authorization;
 using Aiursoft.S360.Configuration;
+using Aiursoft.S360.Entities;
 using Aiursoft.S360.Models.AlertMonitoring;
 using Aiursoft.S360.Services;
 using Aiursoft.S360.Services.AlertMonitoring;
@@ -10,13 +11,14 @@ using Aiursoft.UiStack.Navigation;
 using Aiursoft.WebTools.Attributes;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.S360.Controllers;
 
 [Authorize(Policy = AppPermissionNames.CanManageAlertCenterIntegration)]
 [LimitPerMin]
-public sealed class AlertMonitoringController(GlobalSettingsService settings, AlertCenterSettingsProvider settingsProvider,
+public sealed class AlertMonitoringController(TemplateDbContext db, GlobalSettingsService settings, AlertCenterSettingsProvider settingsProvider,
     BaselineMonitoringService monitoring, BaselineMonitorState state, BackgroundJobRegistry jobs, ServiceTaskQueue queue,
     IStringLocalizer<AlertMonitoringController> localizer) : Controller
 {
@@ -32,12 +34,20 @@ public sealed class AlertMonitoringController(GlobalSettingsService settings, Al
             string.IsNullOrEmpty(endpoint.Query) && string.IsNullOrEmpty(endpoint.Fragment))
             alertCenterUrl = endpoint.AbsoluteUri.TrimEnd('/');
         var preview = await monitoring.PreviewAsync();
+        var now = DateTime.UtcNow;
+        var warningCutoff = now.AddDays(LicenseExemption.ExpiryWarningDays);
+        var expiringExemptions = await db.LicenseExemptions.AsNoTracking()
+            .Where(e => e.Status == LicenseExemptionStatus.Active && e.ExpiresAtUtc > now && e.ExpiresAtUtc <= warningCutoff)
+            .OrderBy(e => e.ExpiresAtUtc)
+            .ToListAsync();
         return this.StackView(new MonitoringViewModel
         {
             Enabled = configuration.Enabled, ApiKeyConfigured = !string.IsNullOrWhiteSpace(configuration.ApiKey),
             AutoMitigate = configuration.AutoMitigate, RecoveryReadOnly = settings.IsOverriddenByConfig(SettingsMap.AlertCenterAutoMitigate),
             LastRun = state.LastRun, Repositories = preview.Repositories,
-            StoppedRepositories = preview.StoppedRepositories.Order(StringComparer.Ordinal).ToList(), AlertCenterUrl = alertCenterUrl
+            StoppedRepositories = preview.StoppedRepositories.Order(StringComparer.Ordinal).ToList(),
+            ExpiringLicenseExemptions = expiringExemptions,
+            AlertCenterUrl = alertCenterUrl
         });
     }
 

@@ -120,28 +120,67 @@ public class CatalogInventoryService(TemplateDbContext db, PackageStatusService 
         var byCheck = dependencies.ToLookup(d => d.BuildCheckId);
         var observations = selected.SelectMany(s => s.Checks.SelectMany(c => byCheck[c.Id]
             .Where(d => d.Ecosystem == s.Ecosystem).Select(d => (Check: c, Dependency: d)))).ToList();
-        var groupsByArtifact = observations.GroupBy(o => ArtifactKey(o.Dependency)).ToList();
-        var requested = groupsByArtifact.Select(g => g.First().Dependency).Select(d => new Dependency
+        var nowUtc = DateTime.UtcNow;
+        var customRepos = (await db.RepositoryPolicyProfiles.AsNoTracking()
+                .Where(p => p.Profile != PolicyProfileNames.MitOrB2B)
+                .Select(p => p.Repository)
+                .ToListAsync())
+            .Concat(await db.LicenseExemptions.AsNoTracking()
+                .Where(e => e.Status == LicenseExemptionStatus.Active && e.ExpiresAtUtc > nowUtc && e.Repository != "*")
+                .Select(e => e.Repository)
+                .ToListAsync())
+            .Select(PolicyProfileNames.NormalizeRepository)
+            .Where(r => !string.IsNullOrEmpty(r))
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+        string BucketRepositoryFor(string? projectName)
         {
-            Ecosystem = d.Ecosystem,
-            Name = d.Name,
-            Version = d.Version,
-            Source = d.Source
-        }).ToList();
-        var states = await packageStatus.DescribeAsync(requested);
+            var repo = PolicyProfileNames.NormalizeRepository(projectName);
+            return customRepos.Contains(repo) ? repo : string.Empty;
+        }
+
+        var groupsByBucketAndArtifact = observations
+            .GroupBy(o => (BucketRepo: BucketRepositoryFor(o.Check.Project), Key: ArtifactKey(o.Dependency)))
+            .ToList();
+
+        var stateLookup = new Dictionary<(string BucketRepo, string Key), PackageVersionState>();
+        foreach (var repoBucket in groupsByBucketAndArtifact.GroupBy(g => g.Key.BucketRepo))
+        {
+            var bucketList = repoBucket.ToList();
+            var bucketDeps = bucketList.Select(g => g.First().Dependency).Select(d => new Dependency
+            {
+                Ecosystem = d.Ecosystem,
+                Name = d.Name,
+                Version = d.Version,
+                Source = d.Source
+            }).ToList();
+            var repoArg = string.IsNullOrEmpty(repoBucket.Key) ? null : repoBucket.Key;
+            var bucketStates = await packageStatus.DescribeAsync(bucketDeps, repoArg);
+            for (var j = 0; j < bucketList.Count; j++)
+                stateLookup[bucketList[j].Key] = bucketStates[j];
+        }
+
         var requests = new List<ApplicationPackage>();
         foreach (var ids in dependencies.Where(d => d.PackageVersionId != null).Select(d => d.PackageVersionId!.Value).Distinct().Chunk(500))
         {
             requests.AddRange(await db.ApplicationPackages.AsNoTracking().Include(p => p.Application)
                 .Where(p => ids.Contains(p.PackageVersionId) && p.Application.Status == ApplicationStatus.Approved).ToListAsync());
         }
+
         var versions = new List<InventoryVersion>();
-        for (var i = 0; i < requested.Count; i++)
+        foreach (var group in groupsByBucketAndArtifact)
         {
-            var dependency = requested[i];
-            var observed = groupsByArtifact[i].ToList();
+            var firstDep = group.First().Dependency;
+            var dependency = new Dependency
+            {
+                Ecosystem = firstDep.Ecosystem,
+                Name = firstDep.Name,
+                Version = firstDep.Version,
+                Source = firstDep.Source
+            };
+            var observed = group.ToList();
             var artifactIds = observed.Select(o => o.Dependency.PackageVersionId).ToHashSet();
-            var state = states[i];
+            var state = stateLookup[group.Key];
             var advisories = state.Advisories.SelectMany(AdvisoryNames).Distinct().Order().ToList();
             var status = !state.Authorized || state.BlockingAdvisories.Count > 0
                 ? InventoryStatus.NonCompliant
@@ -175,7 +214,9 @@ public class CatalogInventoryService(TemplateDbContext db, PackageStatusService 
                 foreach (var payload in await db.BuildChecks.AsNoTracking().Where(c => ids.Contains(c.Id))
                              .Select(c => new { c.Id, c.GraphJson }).ToListAsync())
                     payloads.Add(payload.Id, payload.GraphJson);
-            var graphStates = versions.ToDictionary(v => DependencyIntroductionPaths.Identity(v.Dependency));
+            var graphStates = opened.Versions
+                .GroupBy(v => DependencyIntroductionPaths.Identity(v.Dependency))
+                .ToDictionary(g => g.Key, g => g.First());
             foreach (var selection in selectedRuns)
             {
                 if (selection.Checks.Any(c => payloads[c.Id] == null)) continue;

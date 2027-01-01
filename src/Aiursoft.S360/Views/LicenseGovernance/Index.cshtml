@@ -1,0 +1,277 @@
+@using System.Globalization
+@using Aiursoft.S360.Entities
+@using Aiursoft.S360.Models.Shared
+@using Aiursoft.WebTools
+@model Aiursoft.S360.Models.SupplyChainViewModels.LicenseGovernanceViewModel
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section styles { <link rel="stylesheet" href="~/styles/s360.css" /> }
+@{
+    var now = DateTime.UtcNow;
+}
+
+<div class="s360-workspace">
+    <div class="s360-workspace-head">
+        <h1>@Localizer["License governance"]</h1>
+        <p class="text-muted">@Localizer["Manage repository compliance profiles and time-bounded license exemptions alongside the built-in redline policy."]</p>
+    </div>
+    <div class="s360-workspace-layout">
+        <main class="s360-workspace-main">
+            @if (!string.IsNullOrWhiteSpace(Model.StatusMessage))
+            {
+                <div class="alert alert-success" role="status"><div class="alert-message">@Model.StatusMessage</div></div>
+            }
+            @if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+            {
+                <div class="alert alert-danger" role="alert"><div class="alert-message">@Model.ErrorMessage</div></div>
+            }
+            @if (Model.ExpiringSoon.Count > 0)
+            {
+                <div class="alert alert-warning" role="alert">
+                    <div class="alert-message">
+                        <strong>@Localizer["Exemption renewal warning"]:</strong>
+                        @Model.ExpiringSoon.Count @Localizer["active license exemption(s) expire within 30 days"]:
+                        @string.Join(", ", Model.ExpiringSoon.Select(e => $"{e.ExemptionCode} ({e.PackageName}, expires {e.ExpiresAtUtc:yyyy-MM-dd})")).
+                    </div>
+                </div>
+            }
+
+            <div class="card mb-4">
+                <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <h2 class="h5 mb-0">@Localizer["Built-in license redline policy"]</h2>
+                    <span class="badge bg-primary">v@Model.SpecVersion (@Model.VerifiedAt)</span>
+                </div>
+                <div class="card-body d-flex justify-content-between align-items-center flex-wrap gap-3">
+                    <div>
+                        <p class="mb-1"><strong>@Model.ManagedBlockRuleCount</strong> @Localizer["active managed license block rules"] · <strong>@Model.AllowedSpdxCount</strong> @Localizer["allowlisted permissive SPDX identifiers"]</p>
+                        <p class="text-muted small mb-0">@Localizer["Unlisted repositories strictly default to mit-or-b2b. Unit test projects are never exempted from commercial license rules."]</p>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <a asp-controller="SupplyChain" asp-action="Blocklist" asp-route-ecosystem="nuget" class="btn btn-outline-primary btn-sm">@Localizer["View blocklist"]</a>
+                        @if (Model.CanManage)
+                        {
+                            <form asp-action="SyncBuiltInPolicy" method="post" class="d-inline">
+                                <button class="btn btn-outline-secondary btn-sm">@Localizer["Sync built-in policy"]</button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-header"><h2 class="h5 mb-0">@Localizer["Repository policy profiles"]</h2></div>
+                <div class="card-body">
+                    <p class="small text-muted">@Localizer["Only repositories with explicit overrides appear below. Every unlisted repository defaults to mit-or-b2b."]</p>
+                    @if (Model.Profiles.Count == 0)
+                    {
+                        <div class="alert alert-info mb-3"><div class="alert-message">@Localizer["No explicit repository policy overrides configured."]</div></div>
+                    }
+                    else
+                    {
+                        <div class="table-responsive mb-3">
+                            <table class="table table-sm align-middle">
+                                <thead>
+                                    <tr>
+                                        <th>@Localizer["Repository"]</th>
+                                        <th>@Localizer["Profile"]</th>
+                                        <th>@Localizer["Reason"]</th>
+                                        <th>@Localizer["Updated"]</th>
+                                        @if (Model.CanManage) { <th>@Localizer["Action"]</th> }
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var item in Model.Profiles)
+                                    {
+                                        <tr>
+                                            <td><code>@item.Repository</code></td>
+                                            <td><span class="badge @(item.Profile == PolicyProfileNames.OsGpl ? "bg-info text-dark" : item.Profile == PolicyProfileNames.InternalTool ? "bg-warning text-dark" : "bg-dark")">@item.Profile</span></td>
+                                            <td class="small">@item.Reason</td>
+                                            <td class="small text-muted"><span data-utc-time="@item.UpdatedAtUtc.ToHtmlDateTime()"></span></td>
+                                            @if (Model.CanManage)
+                                            {
+                                                <td>
+                                                    <form asp-action="DeleteProfile" method="post" class="d-inline">
+                                                        <input type="hidden" name="id" value="@item.Id" />
+                                                        <button class="btn btn-outline-danger btn-sm">@Localizer["Reset to default"]</button>
+                                                    </form>
+                                                </td>
+                                            }
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+
+                    @if (Model.CanManage)
+                    {
+                        <form asp-action="UpsertProfile" method="post" class="row g-2 border-top pt-3">
+                            <div class="col-md-4">
+                                <label class="form-label small" for="profile-repo">@Localizer["Repository"]</label>
+                                <input id="profile-repo" name="repository" required maxlength="240" class="form-control form-control-sm" placeholder="aiursoft/anduinos-2" />
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label small" for="profile-tier">@Localizer["Policy profile"]</label>
+                                <select id="profile-tier" name="profile" class="form-select form-select-sm">
+                                    <option value="@PolicyProfileNames.MitOrB2B">mit-or-b2b (@Localizer["Default strict"])</option>
+                                    <option value="@PolicyProfileNames.OsGpl">os-gpl (GPLv3 OS)</option>
+                                    <option value="@PolicyProfileNames.InternalTool">internal-tool (@Localizer["Offline internal"])</option>
+                                </select>
+                            </div>
+                            <div class="col-md-5">
+                                <label class="form-label small" for="profile-reason">@Localizer["Justification"]</label>
+                                <input id="profile-reason" name="reason" required minlength="10" maxlength="1000" class="form-control form-control-sm" />
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-primary btn-sm">@Localizer["Save repository profile"]</button>
+                            </div>
+                        </form>
+                    }
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <h2 class="h5 mb-0">@Localizer["Structured license exemptions"]</h2>
+                    <nav class="nav nav-pills nav-sm" aria-label="@Localizer["Exemption filter"]">
+                        <a class="nav-link py-1 px-2 @(Model.Filter == "active" ? "active" : "")" asp-route-filter="active">@Localizer["Active"] (@Model.ActiveExemptionCount)</a>
+                        <a class="nav-link py-1 px-2 @(Model.Filter == "expiring" ? "active" : "")" asp-route-filter="expiring">@Localizer["Expiring <=30d"] (@Model.ExpiringSoonCount)</a>
+                        <a class="nav-link py-1 px-2 @(Model.Filter == "inactive" ? "active" : "")" asp-route-filter="inactive">@Localizer["Expired / Revoked"] (@Model.InactiveExemptionCount)</a>
+                        <a class="nav-link py-1 px-2 @(Model.Filter == "all" ? "active" : "")" asp-route-filter="all">@Localizer["All"] (@Model.TotalExemptionCount)</a>
+                    </nav>
+                </div>
+                <div class="card-body">
+                    @if (Model.Exemptions.Count == 0)
+                    {
+                        <div class="alert alert-info mb-3"><div class="alert-message">@Localizer["No license exemptions match this filter."]</div></div>
+                    }
+                    else
+                    {
+                        @foreach (var ex in Model.Exemptions)
+                        {
+                            var isExpired = ex.Status == LicenseExemptionStatus.Active && ex.ExpiresAtUtc <= now;
+                            var isExpiring = ex.IsExpiringSoon(now);
+                            <article class="border rounded p-3 mb-3" data-exemption-code="@ex.ExemptionCode">
+                                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+                                    <div>
+                                        <strong>@ex.ExemptionCode</strong> · <code>@ex.Repository</code> · <code>@ex.Ecosystem:@ex.PackageName</code> <code>@ex.VersionRange</code>
+                                    </div>
+                                    <div class="d-flex gap-1">
+                                        <span class="badge bg-light text-dark border">@ex.ExemptionType</span>
+                                        @if (ex.Status == LicenseExemptionStatus.Revoked)
+                                        {
+                                            <span class="badge bg-secondary">@Localizer["Revoked"]</span>
+                                        }
+                                        else if (isExpired)
+                                        {
+                                            <span class="badge bg-danger">@Localizer["Expired"]</span>
+                                        }
+                                        else if (isExpiring)
+                                        {
+                                            <span class="badge bg-warning text-dark">@Localizer["Expiring soon"]</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-success">@Localizer["Active"]</span>
+                                        }
+                                    </div>
+                                </div>
+                                <p class="small mb-1 mt-2"><strong>@Localizer["Elected license"]:</strong> @ex.ElectedLicense · <strong>@Localizer["Evidence"]:</strong> @ex.EvidenceRef</p>
+                                <p class="small mb-1">@ex.Reason</p>
+                                <p class="small text-muted mb-0">
+                                    @Localizer["Approved by"] @ex.ApprovedBy ·
+                                    @Localizer["Expires"] <span data-utc-time="@ex.ExpiresAtUtc.ToHtmlDateTime()"></span>
+                                    @if (ex.Status == LicenseExemptionStatus.Revoked && !string.IsNullOrWhiteSpace(ex.RevokeReason))
+                                    {
+                                        <span> · @Localizer["Revoked"]: @ex.RevokeReason</span>
+                                    }
+                                </p>
+                                @if (Model.CanManage && ex.Status == LicenseExemptionStatus.Active)
+                                {
+                                    <form asp-action="RevokeExemption" method="post" class="row g-2 mt-2">
+                                        <input type="hidden" name="id" value="@ex.Id" />
+                                        <div class="col-md-9">
+                                            <input name="reason" required maxlength="2000" class="form-control form-control-sm" placeholder="@Localizer["Reason to revoke this exemption"]" />
+                                        </div>
+                                        <div class="col-md-3">
+                                            <button class="btn btn-outline-danger btn-sm w-100">@Localizer["Revoke"]</button>
+                                        </div>
+                                    </form>
+                                }
+                            </article>
+                        }
+                    }
+
+                    @if (Model.CanManage)
+                    {
+                        <details class="border-top pt-3">
+                            <summary class="fw-semibold">@Localizer["Add structured license exemption"]</summary>
+                            <form asp-action="AddExemption" method="post" class="row g-2 mt-2">
+                                <div class="col-md-3">
+                                    <label class="form-label small" for="ex-code">@Localizer["Exemption code"]</label>
+                                    <input id="ex-code" name="exemptionCode" required maxlength="64" class="form-control form-control-sm" placeholder="EX-2026-010" />
+                                </div>
+                                <div class="col-md-3">
+                                    <label class="form-label small" for="ex-repo">@Localizer["Repository"]</label>
+                                    <input id="ex-repo" name="repository" required maxlength="240" class="form-control form-control-sm" placeholder="aiursoft/rms" />
+                                </div>
+                                <div class="col-md-2">
+                                    <label class="form-label small" for="ex-eco">@Localizer["Ecosystem"]</label>
+                                    <select id="ex-eco" name="ecosystem" class="form-select form-select-sm">
+                                        <option value="nuget">NuGet</option>
+                                        <option value="npm">npm</option>
+                                        <option value="pypi">PyPI</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label small" for="ex-pkg">@Localizer["Exact package name"]</label>
+                                    <input id="ex-pkg" name="packageName" required maxlength="214" class="form-control form-control-sm" placeholder="QuestPDF" />
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label small" for="ex-range">@Localizer["Version range"]</label>
+                                    <input id="ex-range" name="versionRange" required maxlength="128" class="form-control form-control-sm" placeholder=">=2024.10.1 <2025.0.0" />
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label small" for="ex-type">@Localizer["Exemption type"]</label>
+                                    <select id="ex-type" name="exemptionType" class="form-select form-select-sm">
+                                        <option value="@LicenseExemptionType.PaidCommercialLicense">paid_commercial_license</option>
+                                        <option value="@LicenseExemptionType.DualLicenseElection">dual_license_election</option>
+                                        <option value="@LicenseExemptionType.PermissiveFileVerified">permissive_file_verified</option>
+                                        <option value="@LicenseExemptionType.LegacyMigrationGrace">legacy_migration_grace (&lt;= 90d)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label small" for="ex-expires">@Localizer["Expires at (UTC)"]</label>
+                                    <input id="ex-expires" name="expiresAtUtc" type="datetime-local" required class="form-control form-control-sm" value="@now.AddDays(60).ToString("yyyy-MM-ddTHH:mm", CultureInfo.InvariantCulture)" />
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small" for="ex-license">@Localizer["Elected license"]</label>
+                                    <input id="ex-license" name="electedLicense" required maxlength="256" class="form-control form-control-sm" placeholder="Commercial / MIT / Apache-2.0" />
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small" for="ex-evidence">@Localizer["Evidence reference"]</label>
+                                    <input id="ex-evidence" name="evidenceRef" required maxlength="500" class="form-control form-control-sm" placeholder="Board57#3025 / Invoice #..." />
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label small" for="ex-reason">@Localizer["Justification"]</label>
+                                    <textarea id="ex-reason" name="reason" required minlength="10" maxlength="2000" rows="2" class="form-control form-control-sm"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary btn-sm">@Localizer["Create exemption"]</button>
+                                </div>
+                            </form>
+                        </details>
+                    }
+                </div>
+            </div>
+        </main>
+        @await Html.PartialAsync("_ConceptGuide", new ConceptGuideViewModel(
+            Localizer["How license governance works"].Value,
+            "scale",
+            [
+                new ConceptTerm(Localizer["Evaluation priority"].Value, Localizer["Exact non-expired license exemption > Package + SemVer redline block > SPDX / file-license checks. Security incident blocks and active CVEs are never bypassed."].Value),
+                new ConceptTerm(Localizer["Strict default profile"].Value, Localizer["Every unlisted repository evaluates under mit-or-b2b. Only explicit GPL desktop repositories use os-gpl."].Value),
+                new ConceptTerm(Localizer["Mandatory expiration"].Value, Localizer["Every exemption requires an explicit UTC expiration date. Legacy migration grace exemptions are capped at 90 days and warn 30 days before expiry."].Value)
+            ],
+            Localizer["Never disable repository-wide compliance scanning; scope every exception to one package and version range."].Value))
+    </div>
+</div>

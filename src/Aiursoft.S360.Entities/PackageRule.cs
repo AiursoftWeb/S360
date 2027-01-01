@@ -6,6 +6,14 @@ namespace Aiursoft.S360.Entities;
 
 public enum RuleStatus { Pending, Approved, Rejected, Revoked }
 public enum RuleKind { Approval, Block, VulnerabilityExclusion, RiskAcceptance }
+public enum RuleCategory
+{
+    Security = 0,
+    LicenseCommercialCap = 1,
+    LicenseCopyleft = 2,
+    LicenseFileUnverified = 3,
+    LicenseSupplyChain = 4
+}
 
 public class PackageRule
 {
@@ -35,6 +43,11 @@ public class PackageRule
     [MaxLength(450)] public string RequestedByUserId { get; set; } = string.Empty;
     public DateTime RequestedAtUtc { get; init; } = DateTime.UtcNow;
     public DateTime? ExpiresAtUtc { get; set; }
+    public RuleCategory RuleCategory { get; set; } = RuleCategory.Security;
+    /// <summary>Comma-separated lowercase policy profile names ("all", "mit-or-b2b", "os-gpl", "internal-tool").</summary>
+    [MaxLength(128)] public string PolicyProfiles { get; set; } = PolicyProfileNames.All;
+    /// <summary>Deterministic sync key for built-in declarative policy rules; null for manually created rules.</summary>
+    [MaxLength(160)] public string? ManagedPolicyKey { get; set; }
     [InverseProperty(nameof(RuleChange.Rule))]
     public IEnumerable<RuleChange> Reviews { get; init; } = new List<RuleChange>();
     [NotMapped] public bool IsLegacyTemplate => PackagePattern.Contains('*');

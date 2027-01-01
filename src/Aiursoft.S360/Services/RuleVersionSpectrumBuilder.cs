@@ -2,6 +2,7 @@ using System.Text.Json;
 using Aiursoft.S360.Entities;
 using Aiursoft.S360.Models.SupplyChainViewModels;
 using Aiursoft.S360.SDK;
+using Aiursoft.S360.Services.Licensing;
 using Aiursoft.S360.Services.Vulnerability;
 
 namespace Aiursoft.S360.Services;
@@ -53,7 +54,7 @@ public static class RuleVersionSpectrumBuilder
 
         var matchingBlocks = blocks
             .Where(b => b.Kind == RuleKind.Block && b.Status == RuleStatus.Approved &&
-                b.Ecosystem == ecosystem && TrustPattern.Matches(b.PackagePattern, packageName, ecosystem))
+                b.Ecosystem == ecosystem && BlockRulePolicy.MatchesPackage(b.PackagePattern, packageName, ecosystem))
             .OrderBy(b => b.Id)
             .Select(b => new SpectrumBlockBand(b.Id, b.PackagePattern, b.Version, b.Justification))
             .ToList();
@@ -242,27 +243,13 @@ public static class RuleVersionSpectrumBuilder
     {
         if (block.Kind != RuleKind.Block || block.Status != RuleStatus.Approved) return false;
         if (block.Ecosystem != approval.Ecosystem || approval.IsLegacyTemplate) return false;
-        if (!TrustPattern.Matches(block.PackagePattern, approval.PackagePattern, approval.Ecosystem)) return false;
+        if (!BlockRulePolicy.MatchesPackage(block.PackagePattern, approval.PackagePattern, approval.Ecosystem)) return false;
 
-        if (block.Version == "*" || approval.Version == "*") return true;
-
-        var blockWild = block.Version.EndsWith(".*", StringComparison.Ordinal);
-        var approvalWild = approval.Version.EndsWith(".*", StringComparison.Ordinal);
-
-        if (!blockWild && !approvalWild)
-            return TrustPattern.VersionMatches(block.Version, approval.Version, approval.Ecosystem, includePrerelease: true);
-
-        if (blockWild && !approvalWild)
-            return TrustPattern.VersionMatches(block.Version, approval.Version, approval.Ecosystem, includePrerelease: true);
-
-        if (!blockWild && approvalWild)
-            return TrustPattern.VersionMatches(approval.Version, block.Version, approval.Ecosystem, approval.IncludePrerelease);
-
-        var blockPrefix = block.Version[..^2];
-        var approvalPrefix = approval.Version[..^2];
-        return string.Equals(blockPrefix, approvalPrefix, StringComparison.Ordinal) ||
-               blockPrefix.StartsWith(approvalPrefix + ".", StringComparison.Ordinal) ||
-               approvalPrefix.StartsWith(blockPrefix + ".", StringComparison.Ordinal);
+        return VersionRangeMatcher.OverlapsApprovalPattern(
+            block.Version,
+            approval.Version,
+            approval.Ecosystem,
+            approval.IncludePrerelease);
     }
 
     public static Dictionary<int, RuleListSpectrumSignal> BuildRuleListSignals(

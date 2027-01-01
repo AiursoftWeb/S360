@@ -9,11 +9,13 @@ namespace Aiursoft.S360.Services;
 /// <summary>Explains the existing admission decision without changing policy or recording a download.</summary>
 public class PackageStatusService(TrustService trust, IConfiguration configuration) : IScopedDependency
 {
-    public async Task<List<PackageVersionState>> DescribeAsync(IEnumerable<Dependency> dependencies)
+    public async Task<List<PackageVersionState>> DescribeAsync(
+        IEnumerable<Dependency> dependencies,
+        string? repository = null)
     {
         var requested = dependencies.ToList();
         if (requested.Count == 0) return [];
-        var result = await trust.AssessForDisplayAsync(requested);
+        var result = await trust.AssessForDisplayAsync(requested, repository);
         var audit = result.Audit;
         var now = result.EvaluatedAtUtc;
         var auditUncertain = audit?.LastSuccessAtUtc == null || audit.LastSuccessAtUtc <= now.AddHours(-12) ||
@@ -35,7 +37,15 @@ public class PackageStatusService(TrustService trust, IConfiguration configurati
                 AcceptedVulnerabilities = assessment.Accepted,
                 Rules = result.Rules.Where(r => r.Ecosystem == dependency.Ecosystem &&
                     r.Source == TrustPattern.NormalizeSource(dependency.Source) && r.MatchesPackage(dependency.Name)).ToList(),
-                MatchedBlockRule = BlockRulePolicy.Match(result.Blocks, dependency.Ecosystem, dependency.Name, dependency.Version),
+                MatchedBlockRule = BlockRulePolicy.Match(
+                    result.Blocks,
+                    dependency.Ecosystem,
+                    dependency.Name,
+                    dependency.Version,
+                    result.PolicyProfile,
+                    result.Exemptions,
+                    result.Repository,
+                    now),
                 EvaluatedAtUtc = now,
                 VulnerabilityDataAtUtc = audit?.LastSuccessAtUtc
             };

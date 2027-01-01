@@ -16,7 +16,9 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
         ecosystem is "nuget" or "npm" && TrustPattern.IsValid(name) && !name.Contains('*') &&
         name is not ("." or "..") && (ecosystem != "nuget" || !name.Contains('/'));
 
-    public async Task<List<MirrorCandidateDecision>> EvaluateCandidatesAsync(IReadOnlyList<MirrorCandidate> candidates)
+    public async Task<List<MirrorCandidateDecision>> EvaluateCandidatesAsync(
+        IReadOnlyList<MirrorCandidate> candidates,
+        string? repository = null)
     {
         var decisions = await AssessAsync(candidates.Select(c => new Dependency
         {
@@ -24,37 +26,56 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
             Name = c.Name,
             Version = c.Version,
             Source = c.Source
-        }));
+        }), repository);
         return decisions.Select((d, i) => new MirrorCandidateDecision(candidates[i], d.Trusted)).ToList();
     }
 
-    public Task<List<DependencyDecision>> CheckAsync(IEnumerable<Dependency> dependencies) => AssessAsync(dependencies);
+    public Task<List<DependencyDecision>> CheckAsync(IEnumerable<Dependency> dependencies, string? repository = null) =>
+        AssessAsync(dependencies, repository);
 
-    public Task<List<DependencyDecision>> ReviewAsync(IEnumerable<Dependency> dependencies) =>
-        AssessAsync(dependencies);
+    public Task<List<DependencyDecision>> ReviewAsync(IEnumerable<Dependency> dependencies, string? repository = null) =>
+        AssessAsync(dependencies, repository);
 
-    public async Task<List<DependencyDecision>> AssessAsync(IEnumerable<Dependency> dependencies)
+    public async Task<List<DependencyDecision>> AssessAsync(IEnumerable<Dependency> dependencies, string? repository = null)
     {
         var requested = dependencies.ToList();
         if (requested.Count == 0) return [];
-        var result = await VulnerabilityAuditSnapshot.ReadAsync(db, () => AssessSnapshotAsync(requested, includeDetails: false));
+        var result = await VulnerabilityAuditSnapshot.ReadAsync(db,
+            () => AssessSnapshotAsync(requested, includeDetails: false, repository));
         return result.Decisions;
     }
 
-    internal Task<TrustAssessment> AssessForDisplayAsync(IReadOnlyList<Dependency> requested) => requested.Count == 0
-        ? Task.FromResult(new TrustAssessment([], [], [], [], [], null, DateTime.UtcNow))
-        : VulnerabilityAuditSnapshot.ReadAsync(db, () => AssessSnapshotAsync(requested, includeDetails: true));
+    internal Task<TrustAssessment> AssessForDisplayAsync(IReadOnlyList<Dependency> requested, string? repository = null) => requested.Count == 0
+        ? Task.FromResult(new TrustAssessment([], [], [], [], [], null, DateTime.UtcNow, PolicyProfileNames.MitOrB2B, [], null))
+        : VulnerabilityAuditSnapshot.ReadAsync(db, () => AssessSnapshotAsync(requested, includeDetails: true, repository));
 
-    private async Task<TrustAssessment> AssessSnapshotAsync(IReadOnlyList<Dependency> requested, bool includeDetails)
+    private async Task<TrustAssessment> AssessSnapshotAsync(
+        IReadOnlyList<Dependency> requested,
+        bool includeDetails,
+        string? repository)
     {
         var scope = new PolicyPackageNames(requested.Select(d => (d.Ecosystem, d.Name)));
         var nuget = scope.NuGet;
         var npm = scope.Npm;
+        var pypi = scope.PyPi;
+        var normalizedRepo = PolicyProfileNames.NormalizeRepository(repository);
+        var policyProfile = PolicyProfileNames.MitOrB2B;
+        if (!string.IsNullOrEmpty(normalizedRepo))
+        {
+            var storedProfile = await db.RepositoryPolicyProfiles.AsNoTracking()
+                .Where(p => p.Repository == normalizedRepo)
+                .Select(p => p.Profile)
+                .SingleOrDefaultAsync();
+            if (PolicyProfileNames.IsValidRepositoryProfile(storedProfile))
+                policyProfile = storedProfile!;
+        }
+
         var packageRules = db.Rules.AsNoTracking().Where(r =>
             (r.Ecosystem == "nuget" && nuget.Length > 0 &&
              (nuget.Contains(r.PackagePattern.ToLower()) || r.PackagePattern.Contains("*"))) ||
             (r.Ecosystem == "npm" && npm.Length > 0 &&
-             (npm.Contains(r.PackagePattern) || r.PackagePattern.Contains("*"))));
+             (npm.Contains(r.PackagePattern) || r.PackagePattern.Contains("*"))) ||
+            (r.Ecosystem == "pypi" && pypi.Length > 0));
         var approvalQuery = packageRules.Where(r => r.Kind == RuleKind.Approval && r.Status != RuleStatus.Pending);
         var rules = await (includeDetails ? approvalQuery : approvalQuery.Select(r => new PackageRule
         {
@@ -68,9 +89,15 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
             .Where(r => r.Kind == RuleKind.VulnerabilityExclusion && r.ParentRuleId.HasValue &&
                 approvedIds.Contains(r.ParentRuleId.Value)).Include(r => r.Vulnerability).ToListAsync();
         var now = DateTime.UtcNow;
-        var authorization = requested.Select(d => Evaluate(d, rules, blocks, now, exclusions)).ToList();
+        var exemptions = await db.LicenseExemptions.AsNoTracking()
+            .Where(e => e.Status == LicenseExemptionStatus.Active && e.ExpiresAtUtc > now &&
+                (e.Repository == "*" || (normalizedRepo != "" && e.Repository == normalizedRepo)))
+            .ToListAsync();
+        var authorization = requested.Select(d => Evaluate(
+            d, rules, blocks, now, exclusions, policyProfile, exemptions, normalizedRepo)).ToList();
         var targets = includeDetails ? requested : requested.Where((_, index) => authorization[index].Trusted).ToList();
-        if (targets.Count == 0) return new TrustAssessment(authorization, authorization, [], rules, blocks, null, now);
+        if (targets.Count == 0)
+            return new TrustAssessment(authorization, authorization, [], rules, blocks, null, now, policyProfile, exemptions, normalizedRepo);
 
         var vulnerabilities = await VulnerabilityPolicy.LoadAsync(db, now, targets, includeDetails);
         var details = includeDetails ? requested.Select(vulnerabilities.Assess).ToList() : [];
@@ -111,7 +138,7 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
                 Reason = "Current vulnerability data is unavailable for this package. A vulnerability refresh is required."
             };
         }).ToList();
-        return new TrustAssessment(authorization, decisions, details, rules, blocks, audit, now);
+        return new TrustAssessment(authorization, decisions, details, rules, blocks, audit, now, policyProfile, exemptions, normalizedRepo);
     }
 
     private async Task<HashSet<string>> LoadReviewedVersionsAsync(IEnumerable<PackageRule> rules,
@@ -148,10 +175,14 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
 
     public static DependencyDecision Evaluate(Dependency dependency, IEnumerable<PackageRule> rules,
         IEnumerable<PackageRule> blocks, DateTime now,
-        IReadOnlyCollection<PackageRule>? exclusions = null)
+        IReadOnlyCollection<PackageRule>? exclusions = null,
+        string policyProfile = PolicyProfileNames.MitOrB2B,
+        IReadOnlyCollection<LicenseExemption>? exemptions = null,
+        string? repository = null)
     {
         var source = TrustPattern.NormalizeSource(dependency.Source);
-        var block = BlockRulePolicy.Match(blocks, dependency.Ecosystem, dependency.Name, dependency.Version);
+        var block = BlockRulePolicy.Match(blocks, dependency.Ecosystem, dependency.Name, dependency.Version,
+            policyProfile, exemptions, repository, now);
         if (block != null)
             return Decision(false, BlockRulePolicy.Explain(block, dependency.Name, dependency.Version), null);
         var matching = rules.Where(r => r.Ecosystem == dependency.Ecosystem && r.Source == source &&
@@ -192,5 +223,14 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
             dependency.Name, dependency.Version) != RangeRisk.NotAffected);
 }
 
-internal sealed record TrustAssessment(List<DependencyDecision> Authorization, List<DependencyDecision> Decisions,
-    List<VulnerabilityAssessment> Vulnerabilities, List<PackageRule> Rules, List<PackageRule> Blocks, VulnerabilitySyncState? Audit, DateTime EvaluatedAtUtc);
+internal sealed record TrustAssessment(
+    List<DependencyDecision> Authorization,
+    List<DependencyDecision> Decisions,
+    List<VulnerabilityAssessment> Vulnerabilities,
+    List<PackageRule> Rules,
+    List<PackageRule> Blocks,
+    VulnerabilitySyncState? Audit,
+    DateTime EvaluatedAtUtc,
+    string PolicyProfile,
+    List<LicenseExemption> Exemptions,
+    string? Repository);

@@ -1,7 +1,10 @@
+using Aiursoft.Canon.BackgroundJobs;
+using Aiursoft.Canon.TaskQueue;
 using Aiursoft.S360.Authorization;
 using Aiursoft.S360.Entities;
 using Aiursoft.S360.Models.SupplyChainViewModels;
 using Aiursoft.S360.Services;
+using Aiursoft.S360.Services.BackgroundJobs;
 using Aiursoft.S360.Services.Licensing;
 using Aiursoft.UiStack.Navigation;
 using Aiursoft.WebTools.Attributes;
@@ -18,7 +21,10 @@ public class LicenseGovernanceController(
     TemplateDbContext db,
     UserManager<User> users,
     IAuthorizationService authorization,
-    LicensePolicySyncService policySync) : Controller
+    LicensePolicySyncService policySync,
+    LicenseGovernanceOverviewService auditOverview,
+    BackgroundJobRegistry jobs,
+    ServiceTaskQueue taskQueue) : Controller
 {
     [RenderInNavBar(
         NavGroupName = "Supply chain",
@@ -65,6 +71,7 @@ public class LicenseGovernanceController(
             .CountAsync(r => r.Kind == RuleKind.Block && r.Status == RuleStatus.Approved && r.ManagedPolicyKey != null);
 
         var canManage = (await authorization.AuthorizeAsync(User, AppPermissionNames.CanManageBlocklist)).Succeeded;
+        var overview = await auditOverview.BuildAsync();
 
         var model = new LicenseGovernanceViewModel
         {
@@ -81,6 +88,7 @@ public class LicenseGovernanceController(
             ExpiringSoonCount = expiring.Count,
             InactiveExemptionCount = inactive.Count,
             TotalExemptionCount = allExemptions.Count,
+            AuditOverview = overview,
             StatusMessage = TempData["LicenseStatus"] as string,
             ErrorMessage = TempData["LicenseError"] as string
         };
@@ -242,6 +250,16 @@ public class LicenseGovernanceController(
             $"Synchronized built-in license policy v{result.SpecVersion}: " +
             $"{result.RulesCreated} rules added, {result.RulesUpdated} updated, " +
             $"{result.ProfilesCreated} profiles added, {result.ExemptionsCreated} exemptions added.";
+        return RedirectToAction(nameof(Index));
+    }
+
+    [Authorize(Policy = AppPermissionNames.CanManageBlocklist)]
+    [HttpPost, ValidateAntiForgeryToken]
+    public IActionResult TriggerLicenseAudit()
+    {
+        if (!taskQueue.HasPendingOrProcessingTasks(nameof(LicenseAuditJob)))
+            jobs.TriggerNow<LicenseAuditJob>();
+        TempData["LicenseStatus"] = "Queued license metadata audit job against permitted package sources.";
         return RedirectToAction(nameof(Index));
     }
 }

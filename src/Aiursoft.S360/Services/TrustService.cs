@@ -1,6 +1,7 @@
 using Aiursoft.Scanner.Abstractions;
 using Aiursoft.S360.Entities;
 using Aiursoft.S360.SDK;
+using Aiursoft.S360.Services.Licensing;
 using Microsoft.EntityFrameworkCore;
 using Aiursoft.S360.Services.Vulnerability;
 
@@ -46,7 +47,7 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
     }
 
     internal Task<TrustAssessment> AssessForDisplayAsync(IReadOnlyList<Dependency> requested, string? repository = null) => requested.Count == 0
-        ? Task.FromResult(new TrustAssessment([], [], [], [], [], null, DateTime.UtcNow, PolicyProfileNames.MitOrB2B, [], null))
+        ? Task.FromResult(new TrustAssessment([], [], [], [], [], null, DateTime.UtcNow, PolicyProfileNames.MitOrB2B, [], null, []))
         : VulnerabilityAuditSnapshot.ReadAsync(db, () => AssessSnapshotAsync(requested, includeDetails: true, repository));
 
     private async Task<TrustAssessment> AssessSnapshotAsync(
@@ -93,11 +94,28 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
             .Where(e => e.Status == LicenseExemptionStatus.Active && e.ExpiresAtUtc > now &&
                 (e.Repository == "*" || (normalizedRepo != "" && e.Repository == normalizedRepo)))
             .ToListAsync();
-        var authorization = requested.Select(d => Evaluate(
-            d, rules, blocks, now, exclusions, policyProfile, exemptions, normalizedRepo)).ToList();
+        var auditedLicenses = await db.PackageVersions.AsNoTracking()
+            .Where(v => v.LicenseCheckedAtUtc != null &&
+                ((v.Ecosystem == "nuget" && nuget.Length > 0 && nuget.Contains(v.Name.ToLower())) ||
+                 (v.Ecosystem == "npm" && npm.Length > 0 && npm.Contains(v.Name)) ||
+                 (v.Ecosystem == "pypi" && pypi.Length > 0)))
+            .Select(v => new PackageLicenseSnapshot(
+                v.Ecosystem, v.Name, v.Version, v.Source,
+                v.LicenseType, v.LicenseExpression, v.LicenseUrl, v.LicenseCheckedAtUtc))
+            .ToListAsync();
+        var spdxEvaluator = SpdxLicenseEvaluator.BuiltIn;
+        var licenseAssessments = requested.Select(d =>
+        {
+            var normalizedSource = TrustPattern.NormalizeSource(d.Source);
+            return LicenseComplianceEvaluator.Evaluate(
+                d.Ecosystem, d.Name, d.Version, normalizedSource,
+                auditedLicenses, spdxEvaluator, policyProfile, exemptions, normalizedRepo, now);
+        }).ToList();
+        var authorization = requested.Select((d, index) => Evaluate(
+            d, rules, blocks, now, exclusions, policyProfile, exemptions, normalizedRepo, licenseAssessments[index])).ToList();
         var targets = includeDetails ? requested : requested.Where((_, index) => authorization[index].Trusted).ToList();
         if (targets.Count == 0)
-            return new TrustAssessment(authorization, authorization, [], rules, blocks, null, now, policyProfile, exemptions, normalizedRepo);
+            return new TrustAssessment(authorization, authorization, [], rules, blocks, null, now, policyProfile, exemptions, normalizedRepo, licenseAssessments);
 
         var vulnerabilities = await VulnerabilityPolicy.LoadAsync(db, now, targets, includeDetails);
         var details = includeDetails ? requested.Select(vulnerabilities.Assess).ToList() : [];
@@ -138,7 +156,7 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
                 Reason = "Current vulnerability data is unavailable for this package. A vulnerability refresh is required."
             };
         }).ToList();
-        return new TrustAssessment(authorization, decisions, details, rules, blocks, audit, now, policyProfile, exemptions, normalizedRepo);
+        return new TrustAssessment(authorization, decisions, details, rules, blocks, audit, now, policyProfile, exemptions, normalizedRepo, licenseAssessments);
     }
 
     private async Task<HashSet<string>> LoadReviewedVersionsAsync(IEnumerable<PackageRule> rules,
@@ -178,13 +196,16 @@ public class TrustService(TemplateDbContext db) : IScopedDependency
         IReadOnlyCollection<PackageRule>? exclusions = null,
         string policyProfile = PolicyProfileNames.MitOrB2B,
         IReadOnlyCollection<LicenseExemption>? exemptions = null,
-        string? repository = null)
+        string? repository = null,
+        LicenseComplianceAssessment? licenseAssessment = null)
     {
         var source = TrustPattern.NormalizeSource(dependency.Source);
         var block = BlockRulePolicy.Match(blocks, dependency.Ecosystem, dependency.Name, dependency.Version,
             policyProfile, exemptions, repository, now);
         if (block != null)
             return Decision(false, BlockRulePolicy.Explain(block, dependency.Name, dependency.Version), null);
+        if (licenseAssessment is { Verdict: LicenseComplianceVerdict.Blocked })
+            return Decision(false, licenseAssessment.Reason, null);
         var matching = rules.Where(r => r.Ecosystem == dependency.Ecosystem && r.Source == source &&
             r.MatchesPackage(dependency.Name) &&
             TrustPattern.VersionMatches(r.Version, dependency.Version, dependency.Ecosystem, r.IncludePrerelease)).ToList();
@@ -233,4 +254,5 @@ internal sealed record TrustAssessment(
     DateTime EvaluatedAtUtc,
     string PolicyProfile,
     List<LicenseExemption> Exemptions,
-    string? Repository);
+    string? Repository,
+    List<LicenseComplianceAssessment> Licenses);

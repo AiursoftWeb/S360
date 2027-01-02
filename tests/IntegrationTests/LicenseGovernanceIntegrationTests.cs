@@ -30,6 +30,7 @@ public class LicenseGovernanceIntegrationTests : TestBase
             var keyHash = ApiKeyPermissions.Hash(_secret);
             db.ApiKeys.RemoveRange(await db.ApiKeys.Where(k => k.SecretHash == keyHash).ToListAsync());
             db.Rules.RemoveRange(await db.Rules.Where(r => r.Source == _source).ToListAsync());
+            db.PackageVersions.RemoveRange(await db.PackageVersions.Where(v => v.Source == _source).ToListAsync());
             if (_createdBlockId.HasValue)
             {
                 var blockId = _createdBlockId.Value;
@@ -111,6 +112,20 @@ public class LicenseGovernanceIntegrationTests : TestBase
         Http.DefaultRequestHeaders.Add("X-S360-Key", _secret);
     }
 
+    private async Task<CheckResponse> CheckAsync(string repository, string packageName, string version)
+    {
+        using var res = await Http.PostAsJsonAsync("/api/check", new CheckRequest
+        {
+            Project = repository,
+            RunId = Guid.NewGuid().ToString("N"),
+            ScannedProjectCount = 1,
+            Context = new CheckContext { Purpose = "review", Repository = repository },
+            Dependencies = [new Dependency { Ecosystem = "nuget", Name = packageName, Version = version, Source = _source }]
+        });
+        res.EnsureSuccessStatusCode();
+        return (await res.Content.ReadFromJsonAsync<CheckResponse>())!;
+    }
+
     [TestMethod]
     public async Task StartupSeedsBuiltInRedlinePolicyAndMirrorAdmissionEnforcesSemVerCutoffs()
     {
@@ -144,20 +159,6 @@ public class LicenseGovernanceIntegrationTests : TestBase
     public async Task CheckApiRespectsRepositoryProfileAndScopedExemptionLifecycle()
     {
         await AuthorizeAndSeedApprovalsAsync("MySql.Data", "QuestPDF", "FluentAssertions");
-
-        async Task<CheckResponse> CheckAsync(string repository, string packageName, string version)
-        {
-            using var res = await Http.PostAsJsonAsync("/api/check", new CheckRequest
-            {
-                Project = repository,
-                RunId = Guid.NewGuid().ToString("N"),
-                ScannedProjectCount = 1,
-                Context = new CheckContext { Purpose = "review", Repository = repository },
-                Dependencies = [new Dependency { Ecosystem = "nuget", Name = packageName, Version = version, Source = _source }]
-            });
-            res.EnsureSuccessStatusCode();
-            return (await res.Content.ReadFromJsonAsync<CheckResponse>())!;
-        }
 
         // MySql.Data blocked on unlisted mit-or-b2b repo, allowed on seeded os-gpl repo
         var rmsMysql = await CheckAsync("aiursoft/rms", "MySql.Data", "9.6.0");
@@ -338,5 +339,155 @@ public class LicenseGovernanceIntegrationTests : TestBase
             StringAssert.Contains(change.Reason, "[Security, all]");
             StringAssert.Contains(change.Reason, "[LicenseCopyleft, mit-or-b2b]");
         }
+    }
+
+    [TestMethod]
+    public async Task AuditedSpdxRedlineAndCrossMajorLicenseFlipBlockCheckMirrorAndSurfaceAlerts()
+    {
+        await AuthorizeAndSeedApprovalsAsync("RugPullPkg", "AgplPkg", "DualOrPkg", "WeakOrPkg", "SQLite", "UnverifiedFilePkg");
+
+        var now = DateTime.UtcNow;
+        using (var scope = Server!.Services.CreateScope())
+        {
+            var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
+            db.PackageVersions.AddRange(
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "RugPullPkg",
+                    Version = "1.0.0",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.Expression,
+                    LicenseExpression = "MIT",
+                    LicenseCheckedAtUtc = now
+                },
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "RugPullPkg",
+                    Version = "2.0.0",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.File,
+                    LicenseExpression = "COMMERCIAL_LICENSE.md",
+                    LicenseCheckedAtUtc = now
+                },
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "AgplPkg",
+                    Version = "1.0.0",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.Expression,
+                    LicenseExpression = "MIT AND AGPL-3.0-only",
+                    LicenseCheckedAtUtc = now
+                },
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "DualOrPkg",
+                    Version = "1.0.0",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.Expression,
+                    LicenseExpression = "MIT OR GPL-3.0",
+                    LicenseCheckedAtUtc = now
+                },
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "WeakOrPkg",
+                    Version = "1.0.0",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.Expression,
+                    LicenseExpression = "EPL-2.0 OR GPL-3.0",
+                    LicenseCheckedAtUtc = now
+                },
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "SQLite",
+                    Version = "3.53.4",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.File,
+                    LicenseExpression = "LICENSE.txt",
+                    LicenseCheckedAtUtc = now
+                },
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "SQLite",
+                    Version = "4.0.0",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.File,
+                    LicenseExpression = "LICENSE.txt",
+                    LicenseCheckedAtUtc = now
+                },
+                new PackageVersion
+                {
+                    Ecosystem = "nuget",
+                    Name = "UnverifiedFilePkg",
+                    Version = "1.0.0",
+                    Source = _source,
+                    LicenseType = PackageLicenseTypes.File,
+                    LicenseExpression = "LICENSE.txt",
+                    LicenseCheckedAtUtc = now
+                });
+            await db.SaveChangesAsync();
+        }
+
+        // Cross-major license flip: 1.0.0 MIT passes, 2.0.0 file is BLOCKED
+        var rugV1 = await CheckAsync("aiursoft/kahla", "RugPullPkg", "1.0.0");
+        Assert.IsTrue(rugV1.Trusted, rugV1.Decisions.Single().Reason);
+        var rugV2 = await CheckAsync("aiursoft/kahla", "RugPullPkg", "2.0.0");
+        Assert.IsFalse(rugV2.Trusted);
+        StringAssert.Contains(rugV2.Decisions.Single().Reason, "cross-major license flip");
+
+        // SPDX AND contagion (AGPL) blocked even in os-gpl; OR picks permissive (MIT OR GPL-3.0 allowed; EPL-2.0 OR GPL-3.0 P1 allowed)
+        var agplInOsGpl = await CheckAsync("aiursoft/anduinos-2", "AgplPkg", "1.0.0");
+        Assert.IsFalse(agplInOsGpl.Trusted);
+        var dualOr = await CheckAsync("aiursoft/kahla", "DualOrPkg", "1.0.0");
+        Assert.IsTrue(dualOr.Trusted, dualOr.Decisions.Single().Reason);
+        var weakOr = await CheckAsync("aiursoft/kahla", "WeakOrPkg", "1.0.0");
+        Assert.IsTrue(weakOr.Trusted, weakOr.Decisions.Single().Reason);
+
+        // Seed EX-2026-002 allows SQLite 3.53.4 (<license type="file">), blocks SQLite 4.0.0 (cross-major boundary)
+        var sqlite3 = await CheckAsync("aiursoft/kahla", "SQLite", "3.53.4");
+        Assert.IsTrue(sqlite3.Trusted, sqlite3.Decisions.Single().Reason);
+        var sqlite4 = await CheckAsync("aiursoft/kahla", "SQLite", "4.0.0");
+        Assert.IsFalse(sqlite4.Trusted);
+        StringAssert.Contains(sqlite4.Decisions.Single().Reason, "EX-2026-002");
+
+        // Unverified <license type="file"> (not in blocklist, no prior flip) stays P1 warning (admitted, surfaced in review queue)
+        var fileP1 = await CheckAsync("aiursoft/kahla", "UnverifiedFilePkg", "1.0.0");
+        Assert.IsTrue(fileP1.Trusted, fileP1.Decisions.Single().Reason);
+
+        // MirrorAdmission also blocks license flip & AGPL fail-closed
+        var mirrorResponse = await Http.PostAsJsonAsync("/api/artifacts/mirror/candidates", new MirrorCandidateRequest([
+            new("nuget", "RugPullPkg", "1.0.0", _source),
+            new("nuget", "RugPullPkg", "2.0.0", _source),
+            new("nuget", "AgplPkg", "1.0.0", _source),
+            new("nuget", "SQLite", "3.53.4", _source),
+            new("nuget", "SQLite", "4.0.0", _source)
+        ]));
+        Assert.AreEqual(HttpStatusCode.OK, mirrorResponse.StatusCode);
+        var mirrorBody = await mirrorResponse.Content.ReadFromJsonAsync<MirrorCandidateResponse>();
+        Assert.IsNotNull(mirrorBody);
+        CollectionAssert.AreEqual(
+            new[] { true, false, false, true, false },
+            mirrorBody.Decisions.Select(c => c.CanFetch).ToArray());
+
+        // LicenseGovernance & AlertMonitoring UI surface both P0 flips and P1 file-review queue + manual trigger works
+        await LoginAsAdmin();
+        var govHtml = await Http.GetStringAsync("/LicenseGovernance/Index");
+        StringAssert.Contains(govHtml, "RugPullPkg");
+        StringAssert.Contains(govHtml, "Cross-major flip");
+        StringAssert.Contains(govHtml, "UnverifiedFilePkg");
+
+        var alertHtml = await Http.GetStringAsync("/AlertMonitoring/Index");
+        StringAssert.Contains(alertHtml, "License compliance audit alerts");
+        StringAssert.Contains(alertHtml, "RugPullPkg@2.0.0");
+        StringAssert.Contains(alertHtml, "UnverifiedFilePkg@1.0.0");
+
+        using var trigger = await PostForm("/LicenseGovernance/TriggerLicenseAudit", new Dictionary<string, string>(), tokenUrl: "/LicenseGovernance/Index");
+        AssertRedirect(trigger, "/LicenseGovernance");
     }
 }

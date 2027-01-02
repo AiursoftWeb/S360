@@ -1,4 +1,5 @@
 using Aiursoft.S360.Entities;
+using Aiursoft.S360.Services.Licensing;
 using Aiursoft.UiStack.Layout;
 
 namespace Aiursoft.S360.Models.SupplyChainViewModels;
@@ -20,6 +21,7 @@ public class LicenseGovernanceViewModel : UiStackLayoutViewModel
     public int ExpiringSoonCount { get; set; }
     public int InactiveExemptionCount { get; set; }
     public int TotalExemptionCount { get; set; }
+    public LicenseAuditOverview AuditOverview { get; set; } = new(0, 0, [], []);
     public string? StatusMessage { get; set; }
     public string? ErrorMessage { get; set; }
 }

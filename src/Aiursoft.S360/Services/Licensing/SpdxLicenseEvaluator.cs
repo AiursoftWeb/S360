@@ -23,6 +23,8 @@ public sealed class SpdxLicenseEvaluator
     private readonly HashSet<string> _allowedIds;
     private readonly string[] _absoluteBlockedPatterns;
 
+    private static readonly Lazy<SpdxLicenseEvaluator> LazyBuiltIn = new(CreateFromBuiltInPolicy);
+
     private static readonly string[] BuiltInAdditionalBlockPatterns =
     [
         "Fair-Source*",
@@ -31,9 +33,12 @@ public sealed class SpdxLicenseEvaluator
         "Commercial",
         "PROPRIETARY",
         "Proprietary",
+        "UNLICENSED",
         "EULA",
         "LicenseRef-*Commercial*"
     ];
+
+    public static SpdxLicenseEvaluator BuiltIn => LazyBuiltIn.Value;
 
     public SpdxLicenseEvaluator(IEnumerable<string> allowedSpdxIds, IEnumerable<string> absoluteBlockedSpdxPatterns)
     {
@@ -189,13 +194,16 @@ public sealed class SpdxLicenseEvaluator
         {
             return profile switch
             {
+                PolicyProfileNames.OsGpl when id.Equals("GPL-2.0-only", StringComparison.OrdinalIgnoreCase) =>
+                    new SpdxEvaluationResult(SpdxVerdict.Allow, $"GPL license '{full}' allowed under os-gpl profile (verify GPLv2-only compatibility with GPLv3 repositories)."),
                 PolicyProfileNames.OsGpl => new SpdxEvaluationResult(SpdxVerdict.Allow, $"GPL license '{full}' allowed under os-gpl profile."),
                 PolicyProfileNames.InternalTool => new SpdxEvaluationResult(SpdxVerdict.Warn, $"GPL license '{full}' requires internal-only distribution verification under internal-tool profile."),
                 _ => new SpdxEvaluationResult(SpdxVerdict.Block, $"GPL license '{full}' is blocked under mit-or-b2b profile.")
             };
         }
 
-        if (_allowedIds.Contains(id))
+        var allowLookupId = id.EndsWith('+') && id.Length > 1 ? id[..^1] : id;
+        if (_allowedIds.Contains(id) || _allowedIds.Contains(allowLookupId))
         {
             if (exceptionId == null || AllowedPermissiveExceptions.Contains(exceptionId))
                 return new SpdxEvaluationResult(SpdxVerdict.Allow, $"Permissive SPDX license '{full}' is allowed.");

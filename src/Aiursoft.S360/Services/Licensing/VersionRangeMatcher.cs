@@ -47,6 +47,86 @@ public static class VersionRangeMatcher
     }
 
     /// <summary>
+    /// Returns true when <paramref name="rangeExpression"/> has a finite upper version bound and
+    /// <paramref name="concreteVersion"/> lies strictly above that bound (including prereleases of
+    /// an exclusive upper bound such as "4.0.0-alpha.1" against "&lt;4.0.0").
+    /// </summary>
+    public static bool IsStrictlyAboveRange(string? rangeExpression, string concreteVersion, string ecosystem = "nuget")
+    {
+        if (string.IsNullOrWhiteSpace(rangeExpression) || string.IsNullOrWhiteSpace(concreteVersion))
+            return false;
+        var trimmed = rangeExpression.Trim();
+        if (trimmed == "*")
+            return false;
+        if (!OsvRangeMatcher.TryParseComparableVersion(concreteVersion.Trim(), ecosystem, out var candidate) ||
+            candidate == null)
+        {
+            return false;
+        }
+
+        if (!IsComparatorRange(trimmed))
+        {
+            if (trimmed.EndsWith(".*", StringComparison.Ordinal))
+            {
+                var prefixText = trimmed[..^2];
+                var parts = prefixText.Split('.');
+                if (parts.Length > 3 || !OsvRangeMatcher.TryParseComparableVersion(prefixText, ecosystem, out var prefix) ||
+                    prefix == null || prefix.Prerelease != null || prefix.Parts[parts.Length - 1] == int.MaxValue)
+                {
+                    return false;
+                }
+                var upperParts = prefix.Parts.ToArray();
+                upperParts[parts.Length - 1]++;
+                for (var i = parts.Length; i < upperParts.Length; i++) upperParts[i] = 0;
+                var exclusiveUpper = new OsvRangeMatcher.ParsedPackageVersion(upperParts, null, ecosystem == "nuget");
+                return candidate.CompareTo(exclusiveUpper) >= 0 ||
+                       (candidate.Prerelease != null && SameNumericParts(candidate.Parts, exclusiveUpper.Parts));
+            }
+
+            if (!OsvRangeMatcher.TryParseComparableVersion(trimmed, ecosystem, out var exact) || exact == null)
+                return false;
+            return candidate.CompareTo(exact) > 0;
+        }
+
+        if (!TryParseComparators(trimmed, ecosystem, out var comparators))
+            return false;
+
+        OsvRangeMatcher.ParsedPackageVersion? upper = null;
+        var upperInclusive = true;
+        foreach (var c in comparators)
+        {
+            switch (c.Op)
+            {
+                case ComparatorOp.Equal:
+                case ComparatorOp.LessOrEqual:
+                    if (upper == null || c.Version.CompareTo(upper) < 0)
+                    {
+                        upper = c.Version;
+                        upperInclusive = true;
+                    }
+                    break;
+                case ComparatorOp.LessThan:
+                    if (upper == null || c.Version.CompareTo(upper) <= 0)
+                    {
+                        upper = c.Version;
+                        upperInclusive = false;
+                    }
+                    break;
+            }
+        }
+
+        if (upper == null)
+            return false;
+
+        var cmp = candidate.CompareTo(upper);
+        if (upperInclusive)
+            return cmp > 0;
+
+        return cmp >= 0 ||
+               (upper.Prerelease == null && candidate.Prerelease != null && SameNumericParts(candidate.Parts, upper.Parts));
+    }
+
+    /// <summary>
     /// Evaluates whether a concrete version satisfies a pattern or SemVer comparator range.
     /// When <paramref name="excludeUpperBoundPrerelease"/> is true, a strict upper bound like "&lt;5.0.0"
     /// excludes prereleases of 5.0.0 (such as "5.0.0-alpha.1"), preventing major-version prereleases

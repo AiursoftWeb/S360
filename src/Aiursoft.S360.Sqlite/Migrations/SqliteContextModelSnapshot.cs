@@ -498,6 +498,21 @@ namespace Aiursoft.S360.Sqlite.Migrations
                     b.Property<DateTime?>("LastCheckedAtUtc")
                         .HasColumnType("TEXT");
 
+                    b.Property<DateTime?>("LicenseCheckedAtUtc")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("LicenseExpression")
+                        .HasMaxLength(500)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("LicenseType")
+                        .HasMaxLength(32)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("LicenseUrl")
+                        .HasMaxLength(1000)
+                        .HasColumnType("TEXT");
+
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasMaxLength(214)
@@ -514,6 +529,8 @@ namespace Aiursoft.S360.Sqlite.Migrations
                         .HasColumnType("TEXT");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("LicenseCheckedAtUtc");
 
                     b.HasIndex("Ecosystem", "Name", "Version");
 

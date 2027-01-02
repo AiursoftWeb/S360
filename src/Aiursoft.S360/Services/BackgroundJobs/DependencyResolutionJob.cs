@@ -45,7 +45,10 @@ public class DependencyResolutionJob(TemplateDbContext db, PackageResolutionServ
                 }
 
                 if (await SaveResolutionAsync(id, report))
+                {
                     jobs.TriggerNow<VulnerabilityAuditJob>();
+                    jobs.TriggerNow<LicenseAuditJob>();
+                }
             }
             catch (Exception ex)
             {

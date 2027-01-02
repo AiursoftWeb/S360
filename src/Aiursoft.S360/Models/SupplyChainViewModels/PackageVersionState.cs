@@ -1,5 +1,6 @@
 using Aiursoft.S360.Entities;
 using Aiursoft.S360.SDK;
+using Aiursoft.S360.Services.Licensing;
 using Aiursoft.S360.Services.Vulnerability;
 
 namespace Aiursoft.S360.Models.SupplyChainViewModels;
@@ -18,7 +19,9 @@ public class PackageVersionState
     public List<AcceptedVulnerability> AcceptedVulnerabilities { get; init; } = [];
     public List<PackageRule> Rules { get; init; } = [];
     public PackageRule? MatchedBlockRule { get; init; }
-    public bool Blocked => MatchedBlockRule != null;
+    public LicenseComplianceAssessment? License { get; init; }
+    public bool Blocked => MatchedBlockRule != null || License?.Verdict == LicenseComplianceVerdict.Blocked;
+    public bool HasLicenseWarning => License?.Verdict == LicenseComplianceVerdict.ReviewRequired;
     public DateTime EvaluatedAtUtc { get; init; }
     public DateTime? VulnerabilityDataAtUtc { get; init; }
     public bool Authorized => SourcePermitted && Authorization.Trusted;

@@ -36,9 +36,16 @@ public class LicenseAuditAndFlipTests
               </metadata>
             </package>
             """);
+        Assert.IsNotNull(expression);
         Assert.AreEqual(PackageLicenseTypes.Expression, expression.LicenseType);
         Assert.AreEqual("MIT", expression.LicenseExpression);
         Assert.AreEqual("https://licenses.nuget.org/MIT", expression.LicenseUrl);
+
+        var bomExpression = RegistryLicenseMetadataFetcher.ParseNuspec(
+            "\uFEFF<?xml version=\"1.0\" encoding=\"utf-8\"?><package><metadata><license type=\"expression\">Apache-2.0</license></metadata></package>");
+        Assert.IsNotNull(bomExpression);
+        Assert.AreEqual(PackageLicenseTypes.Expression, bomExpression.LicenseType);
+        Assert.AreEqual("Apache-2.0", bomExpression.LicenseExpression);
 
         var file = RegistryLicenseMetadataFetcher.ParseNuspec("""
             <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
@@ -50,6 +57,7 @@ public class LicenseAuditAndFlipTests
               </metadata>
             </package>
             """);
+        Assert.IsNotNull(file);
         Assert.AreEqual(PackageLicenseTypes.File, file.LicenseType);
         Assert.AreEqual("LICENSE.txt", file.LicenseExpression);
         Assert.AreEqual("https://aka.ms/deprecateLicenseUrl", file.LicenseUrl);
@@ -62,6 +70,7 @@ public class LicenseAuditAndFlipTests
               </metadata>
             </package>
             """);
+        Assert.IsNotNull(legacyUrl);
         Assert.AreEqual(PackageLicenseTypes.Url, legacyUrl.LicenseType);
         Assert.IsNull(legacyUrl.LicenseExpression);
         Assert.AreEqual("http://opensource.org/licenses/MIT", legacyUrl.LicenseUrl);
@@ -69,18 +78,81 @@ public class LicenseAuditAndFlipTests
         var none = RegistryLicenseMetadataFetcher.ParseNuspec("""
             <package><metadata><id>NoLicense</id><licenseUrl>javascript:alert(1)</licenseUrl></metadata></package>
             """);
+        Assert.IsNotNull(none);
         Assert.AreEqual(PackageLicenseTypes.None, none.LicenseType);
         Assert.IsNull(none.LicenseExpression);
         Assert.IsNull(none.LicenseUrl);
 
-        // XXE payload must be prohibited safely without throwing
+        // XXE payload and malformed XML must return null (not "none") so callers do not poison the DB for 30 days
         var xxe = RegistryLicenseMetadataFetcher.ParseNuspec("""
             <?xml version="1.0"?>
             <!DOCTYPE package [<!ENTITY xxe SYSTEM "file:///etc/passwd">]>
             <package><metadata><license type="expression">&xxe;</license></metadata></package>
             """);
-        Assert.AreEqual(PackageLicenseTypes.None, xxe.LicenseType);
-        Assert.IsNull(xxe.LicenseExpression);
+        Assert.IsNull(xxe);
+        Assert.IsNull(RegistryLicenseMetadataFetcher.ParseNuspec("<package><metadata><broken"));
+    }
+
+    [TestMethod]
+    public async Task FetcherStripsUtf8BomBytesAndMalformedNuspecDoesNotPoisonDatabase()
+    {
+        const string indexJson = """
+            {"version":"3.0.0","resources":[{"@id":"https://nupkg.aiursoft.com/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0"}]}
+            """;
+        var bomXmlBytes = Encoding.UTF8.GetPreamble()
+            .Concat(Encoding.UTF8.GetBytes("""
+                <?xml version="1.0" encoding="utf-8"?>
+                <package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+                  <metadata>
+                    <id>BomPackage</id>
+                    <version>1.2.3</version>
+                    <license type="expression">Apache-2.0</license>
+                  </metadata>
+                </package>
+                """))
+            .ToArray();
+        var malformedBytes = Encoding.UTF8.GetBytes("<package><metadata><unclosed");
+
+        var rawRoutes = new Dictionary<string, (HttpStatusCode Status, byte[] Body)>(StringComparer.OrdinalIgnoreCase)
+        {
+            [NuGetSource] = (HttpStatusCode.OK, Encoding.UTF8.GetBytes(indexJson)),
+            ["https://nupkg.aiursoft.com/v3-flatcontainer/bompackage/1.2.3/bompackage.nuspec"] = (HttpStatusCode.OK, bomXmlBytes),
+            ["https://nupkg.aiursoft.com/v3-flatcontainer/corruptpkg/1.0.0/corruptpkg.nuspec"] = (HttpStatusCode.OK, malformedBytes)
+        };
+
+        var fetcher = new RegistryLicenseMetadataFetcher(
+            new StubHttpClientFactory(new RawBytesHttpHandler(rawRoutes)),
+            NullLogger<RegistryLicenseMetadataFetcher>.Instance);
+
+        var bomResult = await fetcher.FetchAsync("nuget", "BomPackage", "1.2.3", NuGetSource);
+        Assert.IsNotNull(bomResult);
+        Assert.AreEqual(PackageLicenseTypes.Expression, bomResult.LicenseType);
+        Assert.AreEqual("Apache-2.0", bomResult.LicenseExpression);
+
+        var corruptResult = await fetcher.FetchAsync("nuget", "CorruptPkg", "1.0.0", NuGetSource);
+        Assert.IsNull(corruptResult);
+
+        await using var db = CreateDb();
+        db.PackageVersions.AddRange(
+            new PackageVersion { Ecosystem = "nuget", Name = "BomPackage", Version = "1.2.3", Source = NuGetSource },
+            new PackageVersion { Ecosystem = "nuget", Name = "CorruptPkg", Version = "1.0.0", Source = NuGetSource });
+        await db.SaveChangesAsync();
+
+        var config = new ConfigurationBuilder()
+            .AddInMemoryCollection(new Dictionary<string, string?> { ["SupplyChain:NuGetSources:0"] = NuGetSource })
+            .Build();
+        var job = new LicenseAuditJob(db, fetcher, config, new LicenseAuditFailureBackoff(), NullLogger<LicenseAuditJob>.Instance);
+        var updated = await job.ExecuteAsync(CancellationToken.None);
+        Assert.AreEqual(1, updated);
+
+        var bomRow = await db.PackageVersions.SingleAsync(v => v.Name == "BomPackage");
+        Assert.AreEqual(PackageLicenseTypes.Expression, bomRow.LicenseType);
+        Assert.AreEqual("Apache-2.0", bomRow.LicenseExpression);
+        Assert.IsNotNull(bomRow.LicenseCheckedAtUtc);
+
+        var corruptRow = await db.PackageVersions.SingleAsync(v => v.Name == "CorruptPkg");
+        Assert.IsNull(corruptRow.LicenseType);
+        Assert.IsNull(corruptRow.LicenseCheckedAtUtc);
     }
 
     [TestMethod]
@@ -166,9 +238,32 @@ public class LicenseAuditAndFlipTests
         var oversized = await fetcher.FetchAsync("nuget", "Huge", "1.0.0", NuGetSource);
         Assert.IsNull(oversized);
 
-        // SSRF cross-host/HTTP PackageBaseAddress rejected
+        // SSRF cross-host/HTTP PackageBaseAddress and UserInfo injection rejected
         var ssrf = await fetcher.FetchAsync("nuget", "Victim", "1.0.0", "https://rogue.example/v3/index.json");
         Assert.IsNull(ssrf);
+
+        var userInfoRoutes = new Dictionary<string, (HttpStatusCode Status, string Body)>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["https://userinfo.example/v3/index.json"] = (HttpStatusCode.OK, """
+                {"version":"3.0.0","resources":[{"@id":"https://user:pass@userinfo.example/v3/package","@type":"PackageBaseAddress/3.0.0"}]}
+                """)
+        };
+        var userInfoFetcher = new RegistryLicenseMetadataFetcher(new StubHttpClientFactory(new StubHttpHandler(userInfoRoutes)), NullLogger<RegistryLicenseMetadataFetcher>.Instance);
+        Assert.IsNull(await userInfoFetcher.FetchAsync("nuget", "Victim", "1.0.0", "https://userinfo.example/v3/index.json"));
+
+        // Caller cancellation token must propagate instead of being swallowed
+        using var cts = new CancellationTokenSource();
+        cts.Cancel();
+        var cancelledTriggered = false;
+        try
+        {
+            await fetcher.FetchAsync("nuget", "Npgsql", "10.0.1", NuGetSource, cts.Token);
+        }
+        catch (OperationCanceledException)
+        {
+            cancelledTriggered = true;
+        }
+        Assert.IsTrue(cancelledTriggered, "Caller cancellation token must propagate out of FetchAsync.");
 
         // Scoped npm fallback to packument
         var scoped = await fetcher.FetchAsync("npm", "@types/node", "22.0.0", NpmSource);
@@ -212,7 +307,7 @@ public class LicenseAuditAndFlipTests
             };
         });
 
-        var job = new LicenseAuditJob(db, stubFetcher, config, NullLogger<LicenseAuditJob>.Instance);
+        var job = new LicenseAuditJob(db, stubFetcher, config, new LicenseAuditFailureBackoff(), NullLogger<LicenseAuditJob>.Instance);
         var firstUpdated = await job.ExecuteAsync(CancellationToken.None);
         Assert.AreEqual(3, firstUpdated);
         Assert.IsFalse(fetchedKeys.Any(k => k.Contains("UntrustedPkg", StringComparison.Ordinal)), "Unpermitted source must never be fetched.");
@@ -231,6 +326,58 @@ public class LicenseAuditAndFlipTests
         var secondUpdated = await job.ExecuteAsync(CancellationToken.None);
         Assert.AreEqual(0, secondUpdated);
         Assert.AreEqual(0, fetchedKeys.Count);
+    }
+
+    [TestMethod]
+    public async Task LicenseAuditJobPrioritizesNewestPackagesAndBacksOffFailingEntriesWithoutStarvation()
+    {
+        await using var db = CreateDb();
+        db.PackageVersions.AddRange(
+            new PackageVersion { Ecosystem = "nuget", Name = "OlderValid1", Version = "1.0.0", Source = NuGetSource },
+            new PackageVersion { Ecosystem = "nuget", Name = "OlderValid2", Version = "1.0.0", Source = NuGetSource },
+            new PackageVersion { Ecosystem = "nuget", Name = "Delisted404A", Version = "1.0.0", Source = NuGetSource },
+            new PackageVersion { Ecosystem = "nuget", Name = "Delisted404B", Version = "1.0.0", Source = NuGetSource },
+            new PackageVersion { Ecosystem = "nuget", Name = "NewestValid", Version = "2.0.0", Source = NuGetSource });
+        await db.SaveChangesAsync();
+
+        var config = new ConfigurationBuilder()
+            .AddInMemoryCollection(new Dictionary<string, string?>
+            {
+                ["SupplyChain:NuGetSources:0"] = NuGetSource
+            })
+            .Build();
+
+        var attempts = new List<string>();
+        var stubFetcher = new DelegateLicenseFetcher((_, name, _, _) =>
+        {
+            lock (attempts) attempts.Add(name);
+            return name.StartsWith("Delisted", StringComparison.Ordinal)
+                ? null
+                : new FetchedPackageLicenseMetadata(PackageLicenseTypes.Expression, "MIT", null);
+        });
+
+        var backoff = new LicenseAuditFailureBackoff();
+        var job = new LicenseAuditJob(db, stubFetcher, config, backoff, NullLogger<LicenseAuditJob>.Instance);
+
+        // Batch 1 (size 2): picks newest 2 (NewestValid + Delisted404B) — NewestValid succeeds, Delisted404B enters 6h cooldown
+        var run1 = await job.ExecuteAsync(CancellationToken.None, maxBatchSize: 2);
+        Assert.AreEqual(1, run1);
+        Assert.IsNotNull((await db.PackageVersions.SingleAsync(v => v.Name == "NewestValid")).LicenseCheckedAtUtc);
+        Assert.IsNull((await db.PackageVersions.SingleAsync(v => v.Name == "Delisted404B")).LicenseCheckedAtUtc);
+
+        // Batch 2 (size 2): Delisted404B is skipped due to cooldown; picks Delisted404A (fails -> cooldown) + OlderValid2 (succeeds)
+        var run2 = await job.ExecuteAsync(CancellationToken.None, maxBatchSize: 2);
+        Assert.AreEqual(1, run2);
+        Assert.IsNotNull((await db.PackageVersions.SingleAsync(v => v.Name == "OlderValid2")).LicenseCheckedAtUtc);
+
+        // Batch 3 (size 2): both Delisted packages are in cooldown so OlderValid1 is audited cleanly without starvation
+        var run3 = await job.ExecuteAsync(CancellationToken.None, maxBatchSize: 2);
+        Assert.AreEqual(1, run3);
+        Assert.IsNotNull((await db.PackageVersions.SingleAsync(v => v.Name == "OlderValid1")).LicenseCheckedAtUtc);
+
+        // Verify delisted packages were each attempted only once (not repeatedly hammering the registry)
+        Assert.AreEqual(1, attempts.Count(a => a == "Delisted404A"));
+        Assert.AreEqual(1, attempts.Count(a => a == "Delisted404B"));
     }
 
     [TestMethod]
@@ -437,6 +584,22 @@ public class LicenseAuditAndFlipTests
                 return Task.FromResult(new HttpResponseMessage(entry.Status)
                 {
                     Content = new StringContent(entry.Body, Encoding.UTF8, "text/plain")
+                });
+            }
+            return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound));
+        }
+    }
+
+    private sealed class RawBytesHttpHandler(Dictionary<string, (HttpStatusCode Status, byte[] Body)> routes) : HttpMessageHandler
+    {
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            var url = request.RequestUri?.AbsoluteUri ?? string.Empty;
+            if (routes.TryGetValue(url, out var entry))
+            {
+                return Task.FromResult(new HttpResponseMessage(entry.Status)
+                {
+                    Content = new ByteArrayContent(entry.Body)
                 });
             }
             return Task.FromResult(new HttpResponseMessage(HttpStatusCode.NotFound));

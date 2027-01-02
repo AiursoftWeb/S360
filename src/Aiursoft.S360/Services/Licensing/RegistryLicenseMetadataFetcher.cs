@@ -100,7 +100,12 @@ public sealed class RegistryLicenseMetadataFetcher(
 
             var body = await ReadBoundedStringAsync(client, nuspecUrl, MaxNuspecBytes, cancellationToken);
             if (body != null)
-                return ParseNuspec(body);
+            {
+                var parsed = ParseNuspec(body);
+                if (parsed == null)
+                    logger.LogWarning("Failed to parse NuGet .nuspec XML license metadata from {Url}.", nuspecUrl);
+                return parsed;
+            }
         }
 
         return null;
@@ -230,9 +235,11 @@ public sealed class RegistryLicenseMetadataFetcher(
                 memory.Write(buffer, 0, read);
             }
 
-            return Encoding.UTF8.GetString(memory.ToArray());
+            memory.Position = 0;
+            using var reader = new StreamReader(memory, Encoding.UTF8, detectEncodingFromByteOrderMarks: true);
+            return (await reader.ReadToEndAsync(cancellationToken)).TrimStart('\uFEFF');
         }
-        catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or OperationCanceledException)
+        catch (Exception ex) when (ex is HttpRequestException || (ex is TaskCanceledException && !cancellationToken.IsCancellationRequested))
         {
             logger.LogDebug(ex, "License metadata fetch failed for {Url}.", url);
             return null;
@@ -241,11 +248,16 @@ public sealed class RegistryLicenseMetadataFetcher(
 
     /// <summary>
     /// XXE-safe parser for NuGet .nuspec XML license metadata.
+    /// Returns null on malformed/unparseable XML so callers never cache parse failures as "none".
     /// </summary>
-    public static FetchedPackageLicenseMetadata ParseNuspec(string nuspecXml)
+    public static FetchedPackageLicenseMetadata? ParseNuspec(string nuspecXml)
     {
         if (string.IsNullOrWhiteSpace(nuspecXml))
-            return new FetchedPackageLicenseMetadata(PackageLicenseTypes.None, null, null);
+            return null;
+
+        var cleaned = nuspecXml.TrimStart('\uFEFF');
+        if (string.IsNullOrWhiteSpace(cleaned))
+            return null;
 
         try
         {
@@ -256,12 +268,12 @@ public sealed class RegistryLicenseMetadataFetcher(
                 MaxCharactersFromEntities = 0,
                 MaxCharactersInDocument = 1_000_000
             };
-            using var stringReader = new StringReader(nuspecXml);
+            using var stringReader = new StringReader(cleaned);
             using var xmlReader = XmlReader.Create(stringReader, settings);
             var doc = XDocument.Load(xmlReader);
             var metadata = doc.Root?.Elements().FirstOrDefault(e => e.Name.LocalName.Equals("metadata", StringComparison.OrdinalIgnoreCase));
             if (metadata == null)
-                return new FetchedPackageLicenseMetadata(PackageLicenseTypes.None, null, null);
+                return null;
 
             var licenseElement = metadata.Elements().FirstOrDefault(e => e.Name.LocalName.Equals("license", StringComparison.OrdinalIgnoreCase));
             var licenseUrlElement = metadata.Elements().FirstOrDefault(e => e.Name.LocalName.Equals("licenseUrl", StringComparison.OrdinalIgnoreCase));
@@ -286,7 +298,7 @@ public sealed class RegistryLicenseMetadataFetcher(
         }
         catch (XmlException)
         {
-            return new FetchedPackageLicenseMetadata(PackageLicenseTypes.None, null, null);
+            return null;
         }
     }
 
@@ -299,9 +311,13 @@ public sealed class RegistryLicenseMetadataFetcher(
         if (string.IsNullOrWhiteSpace(json))
             return null;
 
+        var cleaned = json.TrimStart('\uFEFF');
+        if (string.IsNullOrWhiteSpace(cleaned))
+            return null;
+
         try
         {
-            using var doc = JsonDocument.Parse(json);
+            using var doc = JsonDocument.Parse(cleaned);
             var root = doc.RootElement;
             if (root.ValueKind != JsonValueKind.Object)
                 return null;
@@ -409,6 +425,7 @@ public sealed class RegistryLicenseMetadataFetcher(
     private static bool IsSameOriginHttps(Uri sourceUri, string candidateUrl) =>
         Uri.TryCreate(candidateUrl, UriKind.Absolute, out var candidateUri) &&
         string.Equals(candidateUri.Scheme, Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase) &&
+        string.IsNullOrEmpty(candidateUri.UserInfo) &&
         string.Equals(candidateUri.Host, sourceUri.Host, StringComparison.OrdinalIgnoreCase) &&
         candidateUri.Port == sourceUri.Port;
 
@@ -448,6 +465,7 @@ public sealed class RegistryLicenseMetadataFetcher(
             return null;
         var trimmed = raw.Trim();
         if (Uri.TryCreate(trimmed, UriKind.Absolute, out var uri) &&
+            string.IsNullOrEmpty(uri.UserInfo) &&
             (string.Equals(uri.Scheme, Uri.UriSchemeHttp, StringComparison.OrdinalIgnoreCase) ||
              string.Equals(uri.Scheme, Uri.UriSchemeHttps, StringComparison.OrdinalIgnoreCase)))
         {
